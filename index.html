@@ -1,0 +1,1547 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#48684f"><title>OSR RE:CARE | 재난복지 통합지원</title><style>
+:root{--ink:#182b36;--muted:#607480;--nav:#143a4b;--accent:#167c70;--bg:#f2f6f7;--line:#dbe4e8;--red:#a52b35;--amber:#9a5a08}*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,-apple-system,'Malgun Gothic',sans-serif;color:var(--ink);background:var(--bg)}button,input,select,textarea{font:inherit}button{cursor:pointer;border:1px solid var(--line);border-radius:10px;background:white;padding:10px 14px;color:var(--ink);font-weight:650}button:hover{border-color:var(--accent)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #68c7b9;outline-offset:2px}button.primary{background:var(--accent);color:white;border-color:var(--accent)}button.danger{color:var(--red)}button.small{padding:6px 10px;font-size:13px}header{background:var(--nav);color:white;padding:19px max(18px,calc((100vw - 1140px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px}header h1{font-size:23px;line-height:1.1;margin:0;letter-spacing:.05em}header p{font-size:12px;margin:6px 0 0;color:#c7d9df}.pill{display:inline-block;border-radius:20px;padding:4px 10px;background:#eaf1f1;color:#34545c;font-size:12px;font-weight:700;white-space:nowrap}.pill.hot{background:#fce5e5;color:var(--red)}.pill.warn{background:#fff0d7;color:var(--amber)}.pill.good{background:#dcf3e9;color:#17604c}.topnote{background:#fff5de;color:#73501c;padding:9px 18px;text-align:center;font-size:13px}.shell{max-width:1180px;margin:auto;padding:20px}.tabs{display:flex;gap:8px;margin-bottom:16px}.tabs button{flex:1;padding:14px}.tabs .on{background:var(--nav);color:white;border-color:var(--nav)}.layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px}.side{align-self:start;display:grid;gap:5px}.side button{text-align:left;background:transparent;border-color:transparent}.side button.on{background:#dfeceb;color:#15594f}.card{background:white;border:1px solid var(--line);border-radius:15px;padding:20px;margin-bottom:14px;box-shadow:0 2px 8px #143a4b06}.hero{background:linear-gradient(125deg,#153c4c,#216e6b);color:white;border:0;padding:26px}.hero p{color:#dcecec;margin-bottom:0}.hero .pill{background:#ffffff24;color:white}.hero h2{font-size:25px}h2,h3,h4,p{margin-top:0}h2{font-size:22px;line-height:1.3;margin-bottom:12px}h3{font-size:17px;margin-bottom:12px}h4{font-size:15px;margin-bottom:6px}.muted,small{color:var(--muted)}.hero small{color:#dcecec}.flex{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.stat{border:1px solid var(--line);border-radius:12px;padding:15px;background:#fff}.stat strong{display:block;font-size:27px;line-height:1.25}.stat small{font-size:12px}.booths{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:10px}.booth{border:1px solid var(--line);border-radius:12px;padding:14px;text-align:left;background:white;display:block;width:100%;font-weight:400}.booth b{display:block;margin:5px 0}.booth .symbol{font-size:23px}.booth:hover{background:#eef8f6}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}label{display:block;font-weight:650;font-size:14px}label span{display:block;margin-bottom:5px}input,select,textarea{border:1px solid #c9d7dc;background:#fff;border-radius:9px;padding:10px;width:100%;color:var(--ink)}textarea{resize:vertical;min-height:86px}.wide{grid-column:1/-1}.record{padding:12px 0;border-bottom:1px solid var(--line)}.record:last-child{border-bottom:0}.record p{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0}.tablewrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left;white-space:nowrap}th,td{padding:11px 9px;border-bottom:1px solid var(--line)}th{font-size:13px;color:var(--muted);background:#f5f8f9}td{font-size:14px}.empty{color:var(--muted);padding:18px 0}.notice{background:#e9f6f3;border-left:4px solid var(--accent);padding:13px;border-radius:5px;margin:10px 0}.urgent{background:#fff1f1;border-left-color:var(--red);color:#84272f}.progress{height:8px;background:#e5eeee;border-radius:10px;overflow:hidden}.progress div{height:100%;background:var(--accent)}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);z-index:9;background:#163d4b;color:white;padding:12px 18px;border-radius:10px;max-width:90vw;box-shadow:0 4px 18px #0003}.mono{font-family:ui-monospace,monospace;overflow-wrap:anywhere}.qr{background:white;padding:10px;display:inline-block;border:1px solid var(--line);border-radius:10px}footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}.tag{font-size:12px;color:var(--muted);letter-spacing:.06em}.residentwrap{max-width:820px;margin:auto}.callout{font-size:13px;color:var(--muted);margin:8px 0}.sr{position:absolute;left:-9999px}@media(max-width:700px){header{padding:16px}.shell{padding:12px}.layout{grid-template-columns:1fr}.side{display:flex;overflow-x:auto;gap:4px;padding-bottom:4px}.side button{white-space:nowrap;background:white}.card{padding:15px}.formgrid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.booths{grid-template-columns:repeat(2,minmax(0,1fr))}.booth{padding:11px}.hero h2{font-size:22px}.tabs button{font-size:14px}.wide{grid-column:auto}}@media(max-width:365px){.booths{grid-template-columns:1fr}}
+
+:root{--ink:#303c34;--muted:#5e6e61;--nav:#405e4b;--accent:#47734f;--bg:#faf6ee;--line:#e4dbcd;--red:#a12c38;--amber:#88561d}body{font-size:16px;background:var(--bg)}header{background:#405e4b;border-bottom:3px solid #c68b69}header p{color:#f2e9db}.topnote{background:#f6e8d5;color:#67492c}.shell{max-width:1280px}.tabs{background:#eee6d8;border-radius:16px;padding:5px;position:sticky;top:0;z-index:4;box-shadow:0 3px 8px #4b39210b}.tabs button{min-height:48px;background:transparent;border:0}.tabs .on{background:#405e4b}.card{background:#fffdfa;border-radius:19px;padding:22px;box-shadow:0 3px 12px #55432b08}.hero{background:linear-gradient(120deg,#405e4b,#5d7d60);color:#fff}.hero p,.hero small{color:#f2f1e7}.welcome{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#f4e5d2;border:1px solid #e7d4b8;overflow:hidden;min-height:174px}.welcome>div{flex:1;min-width:0}.welcome h2{font-size:clamp(23px,3vw,34px);letter-spacing:-.04em;margin:8px 0 12px;color:#334b39}.welcome p{margin:0;color:#5c6655}.welcome .tag{color:#77543b;font-weight:700}.welcome-art{width:39%;max-width:240px;flex:none;border-radius:14px}.widebtn{width:100%;min-height:52px}.booth{background:#fffdf7;border-radius:15px;min-height:122px;border-color:#e4dacc}.booth:nth-child(3n+1){background:#f0f4e9}.booth:nth-child(3n+2){background:#fbefe2}.booth:nth-child(3n){background:#f6eee9}.booth:hover{background:#e7efdf}.booth .symbol{font-size:27px}.boothloc{display:block;color:#78634f;margin-top:5px}.side{background:#fffaf2;border:1px solid var(--line);border-radius:16px;padding:9px;position:sticky;top:72px}.side button{padding:10px 11px}.side button.on{background:#e2ebdd;color:#35573d}.navlabel{font-size:11px;font-weight:700;color:#6a745d;padding:8px}.layout{grid-template-columns:218px minmax(0,1fr)}.stat{background:#fffaf2;border-color:#e5dbcb}.stat strong{color:#405e4b}.notice{background:#edf3e9;border-left-color:#47734f}.notice.urgent{background:#fcebed;border-left-color:#a12c38;color:#84272f}.pill{background:#eaece4;color:#405e4b}.pill.good{background:#e1efdf;color:#34593d}.pill.hot{background:#fce5e5;color:#a12c38}.pill.warn{background:#fff0d7;color:#88561d}.quickbar{margin:10px 0 15px}.quickbar button{min-height:44px}.checkgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-top:8px}.check{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:10px;background:#fffaf2}.check input{width:20px;height:20px;accent-color:#47734f}input,select,textarea{min-height:44px;border-color:#d9d1c1}button{min-height:42px;border-radius:12px}button.small{min-height:36px}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #b67b5d}hr{border:0;border-top:1px solid var(--line);margin:18px 0}th{background:#f1ebdf}.record{overflow-wrap:anywhere}details summary{cursor:pointer;font-weight:700;padding:6px 0}details form{padding:12px 0}.large-text{font-size:20px}.large-text button,.large-text input,.large-text textarea,.large-text select,.large-text label,.large-text small,.large-text .tag,.large-text .callout{font-size:1em}.large-text h3{font-size:1.2em}.large-text .booths{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}.wall-mode .tabs,.wall-mode header,.wall-mode footer{display:none}.wall-mode .shell{max-width:1600px}.wallgrid .stat strong{font-size:clamp(28px,5vw,56px)}.wallgrid .stat{min-height:100px}.toast{background:#405e4b}.callout{color:#5e6e61}footer{color:#5e6e61}.residentwrap{max-width:880px} @media(max-width:700px){.shell{padding:12px}.layout{grid-template-columns:1fr}.side{position:static;display:flex;overflow-x:auto;padding:7px}.side .navlabel{display:none}.card{padding:16px}.welcome{min-height:150px}.welcome-art{width:33%}.booth{min-height:125px}.tabs{position:static}.large-text .booths{grid-template-columns:1fr}.wide{grid-column:1/-1}} @media print{header,.topnote,.tabs,.side,button,footer,.toast{display:none!important}.layout{display:block}.shell{max-width:none;padding:0}.card{box-shadow:none;break-inside:avoid}.hero{background:white;color:black}.hero p,.hero small{color:black}body{background:white}}
+
+.person-fields{min-width:0;border:1px solid var(--line,#d6d9cd);border-radius:14px;padding:14px;margin:0 0 12px;background:#fffdf8}.person-fields legend{font-weight:800;color:#405e4b;padding:0 8px}.person-fields small input[type=checkbox]{width:auto;display:inline;min-height:0}.person-fields label{min-width:0}.person-fields input,.person-fields select{max-width:100%}.person-fields .formgrid{margin-bottom:8px}#people-fields{min-width:0}details summary{cursor:pointer;padding:10px 0;font-weight:700}
+.pet-section{background:#f2eee3;border:1px solid #dbd9c8;padding:14px;border-radius:12px}.pet-section h3{margin:0 0 8px;color:#405e4b}
+/* V1.2 responsive navigation */
+[hidden]{display:none!important}.navgroup{border:1px solid var(--line);border-radius:12px;background:#fffaf3;padding:6px;margin:3px 0}.navgroup summary{padding:9px;font-weight:750;cursor:pointer}.navgroup button{display:block;width:100%;padding:9px 10px}.workrow{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:13px 0;overflow-wrap:anywhere}.workrow p{margin:4px 0}.workrow small{display:block}.alertlink{width:100%;text-align:left;padding:12px;border-radius:8px;margin:5px 0}.alertlink strong{font-size:24px;color:#88561d}.kpi{text-align:left}.steps12{display:flex;gap:6px;justify-content:space-between;margin-bottom:12px}.steps12 span{padding:10px;border-radius:9px;background:#eee6d8;flex:1;text-align:center;font-weight:700}.steps12 .current{background:#405e4b;color:#fff}.resident-bottom{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;background:#faf6ee;padding:8px;border:1px solid var(--line);border-radius:14px;box-shadow:0 -3px 14px #405e4b17;z-index:5;max-width:820px;margin:12px auto}.resident-bottom button{padding:10px 4px;font-size:13px}.resident-bottom .on{background:#405e4b;color:white}.contrast12{--ink:#111;--muted:#333;--bg:#fff;--line:#555;--accent:#23442b}.contrast12 .card{border:2px solid #444}.contrast12 .muted{color:#222}@media(max-width:700px){.side{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));overflow:visible;gap:4px}.navgroup{min-width:0}.navgroup button{white-space:normal}.navgroup summary{font-size:13px}.workrow{align-items:flex-start}.workrow>div{min-width:0}.steps12 span{font-size:12px;padding:8px}.resident-bottom button{font-size:12px}}
+</style><style>.intake-health,.intake-services{padding:13px;border:1px solid #ded8c9;border-radius:12px;background:#fffcf5;margin:12px 0}.intake-health summary,.intake-services summary{cursor:pointer;font-weight:700;color:#405e4b;padding:5px}.intake-health details{padding:8px 0;border-bottom:1px solid #e4dbcd}.intake-checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:7px;margin:9px 0}.checktile{display:flex;align-items:center;gap:8px;background:white;border:1px solid #ddd5c6;border-radius:10px;padding:10px;cursor:pointer;min-height:45px}.checktile input{width:19px;height:19px;flex:none;accent-color:#47734f}.checktile span{margin:0;overflow-wrap:anywhere}.checktile:has(input:checked){background:#e7efe1;border-color:#69866a}.service-ticket{padding:14px;margin:10px 0;border:1px solid #ded8c9;border-radius:13px;background:#fffdf7}.service-ticket.called{border:2px solid #a12c38;background:#fff2e8}.ticket-number{font-size:23px;font-weight:750;color:#405e4b;margin:7px 0;overflow-wrap:anywhere}.service-ticket p{margin:5px 0}.service-ticket .formgrid{width:100%}.intake-health [hidden]{display:none!important}@media(max-width:600px){.intake-checks{grid-template-columns:repeat(2,minmax(0,1fr))}.checktile{font-size:13px;padding:8px}.ticket-number{font-size:20px}}</style></head><body><header><div><h1>OSR RE:CARE</h1><p>한국아웃도어안전연구소 · 재난복지 통합지원 플랫폼</p></div><span class="pill">V1.2 · TRAINING</span></header><div class="topnote">훈련 전용 · 가상정보만 입력 · 이 기기에만 저장 · 실제 인증 및 기기 간 동기화 미적용</div><main class="shell"><nav class="tabs" aria-label="사용자 선택"><button id="tab-res" data-act="mode" data-val="resident">이재민용</button><button id="tab-staff" data-act="mode" data-val="staff">지원팀용</button></nav><div id="app"></div></main><footer>OSR · Record / Care / Recover · REACT 2026 대구 7개 전문부스 기반 · 훈련용 프로토타입</footer><div id="toast" role="status" aria-live="polite"></div><script>
+/* QRCode by Kazuhiko Arase, MIT license; see QR-LICENSE.txt */
+(function(){var modules={'./QR8bitByte':function(module,exports,require){
+var QRMode = require('./QRMode');
+
+function QR8bitByte(data) {
+	this.mode = QRMode.MODE_8BIT_BYTE;
+	this.data = data;
+}
+
+QR8bitByte.prototype = {
+
+	getLength : function() {
+		return this.data.length;
+	},
+	
+	write : function(buffer) {
+		for (var i = 0; i < this.data.length; i++) {
+			// not JIS ...
+			buffer.put(this.data.charCodeAt(i), 8);
+		}
+	}
+};
+
+module.exports = QR8bitByte;
+
+},'./QRBitBuffer':function(module,exports,require){
+function QRBitBuffer() {
+	this.buffer = [];
+	this.length = 0;
+}
+
+QRBitBuffer.prototype = {
+
+	get : function(index) {
+		var bufIndex = Math.floor(index / 8);
+		return ( (this.buffer[bufIndex] >>> (7 - index % 8) ) & 1) == 1;
+	},
+	
+	put : function(num, length) {
+		for (var i = 0; i < length; i++) {
+			this.putBit( ( (num >>> (length - i - 1) ) & 1) == 1);
+		}
+	},
+	
+	getLengthInBits : function() {
+		return this.length;
+	},
+	
+	putBit : function(bit) {
+	
+		var bufIndex = Math.floor(this.length / 8);
+		if (this.buffer.length <= bufIndex) {
+			this.buffer.push(0);
+		}
+	
+		if (bit) {
+			this.buffer[bufIndex] |= (0x80 >>> (this.length % 8) );
+		}
+	
+		this.length++;
+	}
+};
+
+module.exports = QRBitBuffer;
+
+},'./QRErrorCorrectLevel':function(module,exports,require){
+module.exports = {
+	L : 1,
+	M : 0,
+	Q : 3,
+	H : 2
+};
+
+
+},'./QRMaskPattern':function(module,exports,require){
+module.exports = {
+	PATTERN000 : 0,
+	PATTERN001 : 1,
+	PATTERN010 : 2,
+	PATTERN011 : 3,
+	PATTERN100 : 4,
+	PATTERN101 : 5,
+	PATTERN110 : 6,
+	PATTERN111 : 7
+};
+
+},'./QRMath':function(module,exports,require){
+var QRMath = {
+
+	glog : function(n) {
+	
+		if (n < 1) {
+			throw new Error("glog(" + n + ")");
+		}
+		
+		return QRMath.LOG_TABLE[n];
+	},
+	
+	gexp : function(n) {
+	
+		while (n < 0) {
+			n += 255;
+		}
+	
+		while (n >= 256) {
+			n -= 255;
+		}
+	
+		return QRMath.EXP_TABLE[n];
+	},
+	
+	EXP_TABLE : new Array(256),
+	
+	LOG_TABLE : new Array(256)
+
+};
+	
+for (var i = 0; i < 8; i++) {
+	QRMath.EXP_TABLE[i] = 1 << i;
+}
+for (var i = 8; i < 256; i++) {
+	QRMath.EXP_TABLE[i] = QRMath.EXP_TABLE[i - 4]
+		^ QRMath.EXP_TABLE[i - 5]
+		^ QRMath.EXP_TABLE[i - 6]
+		^ QRMath.EXP_TABLE[i - 8];
+}
+for (var i = 0; i < 255; i++) {
+	QRMath.LOG_TABLE[QRMath.EXP_TABLE[i] ] = i;
+}
+
+module.exports = QRMath;
+
+},'./QRMode':function(module,exports,require){
+module.exports = {
+    MODE_NUMBER :       1 << 0,
+    MODE_ALPHA_NUM :    1 << 1,
+    MODE_8BIT_BYTE :    1 << 2,
+    MODE_KANJI :        1 << 3
+};
+
+},'./QRPolynomial':function(module,exports,require){
+var QRMath = require('./QRMath');
+
+function QRPolynomial(num, shift) {
+	if (num.length === undefined) {
+		throw new Error(num.length + "/" + shift);
+	}
+
+	var offset = 0;
+
+	while (offset < num.length && num[offset] === 0) {
+		offset++;
+	}
+
+	this.num = new Array(num.length - offset + shift);
+	for (var i = 0; i < num.length - offset; i++) {
+		this.num[i] = num[i + offset];
+	}
+}
+
+QRPolynomial.prototype = {
+
+	get : function(index) {
+		return this.num[index];
+	},
+	
+	getLength : function() {
+		return this.num.length;
+	},
+	
+	multiply : function(e) {
+	
+		var num = new Array(this.getLength() + e.getLength() - 1);
+	
+		for (var i = 0; i < this.getLength(); i++) {
+			for (var j = 0; j < e.getLength(); j++) {
+				num[i + j] ^= QRMath.gexp(QRMath.glog(this.get(i) ) + QRMath.glog(e.get(j) ) );
+			}
+		}
+	
+		return new QRPolynomial(num, 0);
+	},
+	
+	mod : function(e) {
+	
+		if (this.getLength() - e.getLength() < 0) {
+			return this;
+		}
+	
+		var ratio = QRMath.glog(this.get(0) ) - QRMath.glog(e.get(0) );
+	
+		var num = new Array(this.getLength() );
+		
+		for (var i = 0; i < this.getLength(); i++) {
+			num[i] = this.get(i);
+		}
+		
+		for (var x = 0; x < e.getLength(); x++) {
+			num[x] ^= QRMath.gexp(QRMath.glog(e.get(x) ) + ratio);
+		}
+	
+		// recursive call
+		return new QRPolynomial(num, 0).mod(e);
+	}
+};
+
+module.exports = QRPolynomial;
+
+},'./QRRSBlock':function(module,exports,require){
+var QRErrorCorrectLevel = require('./QRErrorCorrectLevel');
+
+function QRRSBlock(totalCount, dataCount) {
+	this.totalCount = totalCount;
+	this.dataCount  = dataCount;
+}
+
+QRRSBlock.RS_BLOCK_TABLE = [
+
+	// L
+	// M
+	// Q
+	// H
+
+	// 1
+	[1, 26, 19],
+	[1, 26, 16],
+	[1, 26, 13],
+	[1, 26, 9],
+	
+	// 2
+	[1, 44, 34],
+	[1, 44, 28],
+	[1, 44, 22],
+	[1, 44, 16],
+
+	// 3
+	[1, 70, 55],
+	[1, 70, 44],
+	[2, 35, 17],
+	[2, 35, 13],
+
+	// 4		
+	[1, 100, 80],
+	[2, 50, 32],
+	[2, 50, 24],
+	[4, 25, 9],
+	
+	// 5
+	[1, 134, 108],
+	[2, 67, 43],
+	[2, 33, 15, 2, 34, 16],
+	[2, 33, 11, 2, 34, 12],
+	
+	// 6
+	[2, 86, 68],
+	[4, 43, 27],
+	[4, 43, 19],
+	[4, 43, 15],
+	
+	// 7		
+	[2, 98, 78],
+	[4, 49, 31],
+	[2, 32, 14, 4, 33, 15],
+	[4, 39, 13, 1, 40, 14],
+	
+	// 8
+	[2, 121, 97],
+	[2, 60, 38, 2, 61, 39],
+	[4, 40, 18, 2, 41, 19],
+	[4, 40, 14, 2, 41, 15],
+	
+	// 9
+	[2, 146, 116],
+	[3, 58, 36, 2, 59, 37],
+	[4, 36, 16, 4, 37, 17],
+	[4, 36, 12, 4, 37, 13],
+	
+	// 10		
+	[2, 86, 68, 2, 87, 69],
+	[4, 69, 43, 1, 70, 44],
+	[6, 43, 19, 2, 44, 20],
+	[6, 43, 15, 2, 44, 16],
+
+	// 11
+	[4, 101, 81],
+	[1, 80, 50, 4, 81, 51],
+	[4, 50, 22, 4, 51, 23],
+	[3, 36, 12, 8, 37, 13],
+
+	// 12
+	[2, 116, 92, 2, 117, 93],
+	[6, 58, 36, 2, 59, 37],
+	[4, 46, 20, 6, 47, 21],
+	[7, 42, 14, 4, 43, 15],
+
+	// 13
+	[4, 133, 107],
+	[8, 59, 37, 1, 60, 38],
+	[8, 44, 20, 4, 45, 21],
+	[12, 33, 11, 4, 34, 12],
+
+	// 14
+	[3, 145, 115, 1, 146, 116],
+	[4, 64, 40, 5, 65, 41],
+	[11, 36, 16, 5, 37, 17],
+	[11, 36, 12, 5, 37, 13],
+
+	// 15
+	[5, 109, 87, 1, 110, 88],
+	[5, 65, 41, 5, 66, 42],
+	[5, 54, 24, 7, 55, 25],
+	[11, 36, 12],
+
+	// 16
+	[5, 122, 98, 1, 123, 99],
+	[7, 73, 45, 3, 74, 46],
+	[15, 43, 19, 2, 44, 20],
+	[3, 45, 15, 13, 46, 16],
+
+	// 17
+	[1, 135, 107, 5, 136, 108],
+	[10, 74, 46, 1, 75, 47],
+	[1, 50, 22, 15, 51, 23],
+	[2, 42, 14, 17, 43, 15],
+
+	// 18
+	[5, 150, 120, 1, 151, 121],
+	[9, 69, 43, 4, 70, 44],
+	[17, 50, 22, 1, 51, 23],
+	[2, 42, 14, 19, 43, 15],
+
+	// 19
+	[3, 141, 113, 4, 142, 114],
+	[3, 70, 44, 11, 71, 45],
+	[17, 47, 21, 4, 48, 22],
+	[9, 39, 13, 16, 40, 14],
+
+	// 20
+	[3, 135, 107, 5, 136, 108],
+	[3, 67, 41, 13, 68, 42],
+	[15, 54, 24, 5, 55, 25],
+	[15, 43, 15, 10, 44, 16],
+
+	// 21
+	[4, 144, 116, 4, 145, 117],
+	[17, 68, 42],
+	[17, 50, 22, 6, 51, 23],
+	[19, 46, 16, 6, 47, 17],
+
+	// 22
+	[2, 139, 111, 7, 140, 112],
+	[17, 74, 46],
+	[7, 54, 24, 16, 55, 25],
+	[34, 37, 13],
+
+	// 23
+	[4, 151, 121, 5, 152, 122],
+	[4, 75, 47, 14, 76, 48],
+	[11, 54, 24, 14, 55, 25],
+	[16, 45, 15, 14, 46, 16],
+
+	// 24
+	[6, 147, 117, 4, 148, 118],
+	[6, 73, 45, 14, 74, 46],
+	[11, 54, 24, 16, 55, 25],
+	[30, 46, 16, 2, 47, 17],
+
+	// 25
+	[8, 132, 106, 4, 133, 107],
+	[8, 75, 47, 13, 76, 48],
+	[7, 54, 24, 22, 55, 25],
+	[22, 45, 15, 13, 46, 16],
+
+	// 26
+	[10, 142, 114, 2, 143, 115],
+	[19, 74, 46, 4, 75, 47],
+	[28, 50, 22, 6, 51, 23],
+	[33, 46, 16, 4, 47, 17],
+
+	// 27
+	[8, 152, 122, 4, 153, 123],
+	[22, 73, 45, 3, 74, 46],
+	[8, 53, 23, 26, 54, 24],
+	[12, 45, 15, 28, 46, 16],
+
+	// 28
+	[3, 147, 117, 10, 148, 118],
+	[3, 73, 45, 23, 74, 46],
+	[4, 54, 24, 31, 55, 25],
+	[11, 45, 15, 31, 46, 16],
+
+	// 29
+	[7, 146, 116, 7, 147, 117],
+	[21, 73, 45, 7, 74, 46],
+	[1, 53, 23, 37, 54, 24],
+	[19, 45, 15, 26, 46, 16],
+
+	// 30
+	[5, 145, 115, 10, 146, 116],
+	[19, 75, 47, 10, 76, 48],
+	[15, 54, 24, 25, 55, 25],
+	[23, 45, 15, 25, 46, 16],
+
+	// 31
+	[13, 145, 115, 3, 146, 116],
+	[2, 74, 46, 29, 75, 47],
+	[42, 54, 24, 1, 55, 25],
+	[23, 45, 15, 28, 46, 16],
+
+	// 32
+	[17, 145, 115],
+	[10, 74, 46, 23, 75, 47],
+	[10, 54, 24, 35, 55, 25],
+	[19, 45, 15, 35, 46, 16],
+
+	// 33
+	[17, 145, 115, 1, 146, 116],
+	[14, 74, 46, 21, 75, 47],
+	[29, 54, 24, 19, 55, 25],
+	[11, 45, 15, 46, 46, 16],
+
+	// 34
+	[13, 145, 115, 6, 146, 116],
+	[14, 74, 46, 23, 75, 47],
+	[44, 54, 24, 7, 55, 25],
+	[59, 46, 16, 1, 47, 17],
+
+	// 35
+	[12, 151, 121, 7, 152, 122],
+	[12, 75, 47, 26, 76, 48],
+	[39, 54, 24, 14, 55, 25],
+	[22, 45, 15, 41, 46, 16],
+
+	// 36
+	[6, 151, 121, 14, 152, 122],
+	[6, 75, 47, 34, 76, 48],
+	[46, 54, 24, 10, 55, 25],
+	[2, 45, 15, 64, 46, 16],
+
+	// 37
+	[17, 152, 122, 4, 153, 123],
+	[29, 74, 46, 14, 75, 47],
+	[49, 54, 24, 10, 55, 25],
+	[24, 45, 15, 46, 46, 16],
+
+	// 38
+	[4, 152, 122, 18, 153, 123],
+	[13, 74, 46, 32, 75, 47],
+	[48, 54, 24, 14, 55, 25],
+	[42, 45, 15, 32, 46, 16],
+
+	// 39
+	[20, 147, 117, 4, 148, 118],
+	[40, 75, 47, 7, 76, 48],
+	[43, 54, 24, 22, 55, 25],
+	[10, 45, 15, 67, 46, 16],
+
+	// 40
+	[19, 148, 118, 6, 149, 119],
+	[18, 75, 47, 31, 76, 48],
+	[34, 54, 24, 34, 55, 25],
+	[20, 45, 15, 61, 46, 16]
+];
+
+QRRSBlock.getRSBlocks = function(typeNumber, errorCorrectLevel) {
+	
+	var rsBlock = QRRSBlock.getRsBlockTable(typeNumber, errorCorrectLevel);
+	
+	if (rsBlock === undefined) {
+		throw new Error("bad rs block @ typeNumber:" + typeNumber + "/errorCorrectLevel:" + errorCorrectLevel);
+	}
+
+	var length = rsBlock.length / 3;
+	
+	var list = [];
+	
+	for (var i = 0; i < length; i++) {
+
+		var count = rsBlock[i * 3 + 0];
+		var totalCount = rsBlock[i * 3 + 1];
+		var dataCount  = rsBlock[i * 3 + 2];
+
+		for (var j = 0; j < count; j++) {
+			list.push(new QRRSBlock(totalCount, dataCount) );	
+		}
+	}
+	
+	return list;
+};
+
+QRRSBlock.getRsBlockTable = function(typeNumber, errorCorrectLevel) {
+
+	switch(errorCorrectLevel) {
+	case QRErrorCorrectLevel.L :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 0];
+	case QRErrorCorrectLevel.M :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 1];
+	case QRErrorCorrectLevel.Q :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 2];
+	case QRErrorCorrectLevel.H :
+		return QRRSBlock.RS_BLOCK_TABLE[(typeNumber - 1) * 4 + 3];
+	default :
+		return undefined;
+	}
+};
+
+module.exports = QRRSBlock;
+
+},'./QRUtil':function(module,exports,require){
+var QRMode = require('./QRMode');
+var QRPolynomial = require('./QRPolynomial');
+var QRMath = require('./QRMath');
+var QRMaskPattern = require('./QRMaskPattern');
+
+var QRUtil = {
+
+    PATTERN_POSITION_TABLE : [
+        [],
+        [6, 18],
+        [6, 22],
+        [6, 26],
+        [6, 30],
+        [6, 34],
+        [6, 22, 38],
+        [6, 24, 42],
+        [6, 26, 46],
+        [6, 28, 50],
+        [6, 30, 54],        
+        [6, 32, 58],
+        [6, 34, 62],
+        [6, 26, 46, 66],
+        [6, 26, 48, 70],
+        [6, 26, 50, 74],
+        [6, 30, 54, 78],
+        [6, 30, 56, 82],
+        [6, 30, 58, 86],
+        [6, 34, 62, 90],
+        [6, 28, 50, 72, 94],
+        [6, 26, 50, 74, 98],
+        [6, 30, 54, 78, 102],
+        [6, 28, 54, 80, 106],
+        [6, 32, 58, 84, 110],
+        [6, 30, 58, 86, 114],
+        [6, 34, 62, 90, 118],
+        [6, 26, 50, 74, 98, 122],
+        [6, 30, 54, 78, 102, 126],
+        [6, 26, 52, 78, 104, 130],
+        [6, 30, 56, 82, 108, 134],
+        [6, 34, 60, 86, 112, 138],
+        [6, 30, 58, 86, 114, 142],
+        [6, 34, 62, 90, 118, 146],
+        [6, 30, 54, 78, 102, 126, 150],
+        [6, 24, 50, 76, 102, 128, 154],
+        [6, 28, 54, 80, 106, 132, 158],
+        [6, 32, 58, 84, 110, 136, 162],
+        [6, 26, 54, 82, 110, 138, 166],
+        [6, 30, 58, 86, 114, 142, 170]
+    ],
+
+    G15 : (1 << 10) | (1 << 8) | (1 << 5) | (1 << 4) | (1 << 2) | (1 << 1) | (1 << 0),
+    G18 : (1 << 12) | (1 << 11) | (1 << 10) | (1 << 9) | (1 << 8) | (1 << 5) | (1 << 2) | (1 << 0),
+    G15_MASK : (1 << 14) | (1 << 12) | (1 << 10)    | (1 << 4) | (1 << 1),
+
+    getBCHTypeInfo : function(data) {
+        var d = data << 10;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) >= 0) {
+            d ^= (QRUtil.G15 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G15) ) );    
+        }
+        return ( (data << 10) | d) ^ QRUtil.G15_MASK;
+    },
+
+    getBCHTypeNumber : function(data) {
+        var d = data << 12;
+        while (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) >= 0) {
+            d ^= (QRUtil.G18 << (QRUtil.getBCHDigit(d) - QRUtil.getBCHDigit(QRUtil.G18) ) );    
+        }
+        return (data << 12) | d;
+    },
+
+    getBCHDigit : function(data) {
+
+        var digit = 0;
+
+        while (data !== 0) {
+            digit++;
+            data >>>= 1;
+        }
+
+        return digit;
+    },
+
+    getPatternPosition : function(typeNumber) {
+        return QRUtil.PATTERN_POSITION_TABLE[typeNumber - 1];
+    },
+
+    getMask : function(maskPattern, i, j) {
+        
+        switch (maskPattern) {
+            
+        case QRMaskPattern.PATTERN000 : return (i + j) % 2 === 0;
+        case QRMaskPattern.PATTERN001 : return i % 2 === 0;
+        case QRMaskPattern.PATTERN010 : return j % 3 === 0;
+        case QRMaskPattern.PATTERN011 : return (i + j) % 3 === 0;
+        case QRMaskPattern.PATTERN100 : return (Math.floor(i / 2) + Math.floor(j / 3) ) % 2 === 0;
+        case QRMaskPattern.PATTERN101 : return (i * j) % 2 + (i * j) % 3 === 0;
+        case QRMaskPattern.PATTERN110 : return ( (i * j) % 2 + (i * j) % 3) % 2 === 0;
+        case QRMaskPattern.PATTERN111 : return ( (i * j) % 3 + (i + j) % 2) % 2 === 0;
+
+        default :
+            throw new Error("bad maskPattern:" + maskPattern);
+        }
+    },
+
+    getErrorCorrectPolynomial : function(errorCorrectLength) {
+
+        var a = new QRPolynomial([1], 0);
+
+        for (var i = 0; i < errorCorrectLength; i++) {
+            a = a.multiply(new QRPolynomial([1, QRMath.gexp(i)], 0) );
+        }
+
+        return a;
+    },
+
+    getLengthInBits : function(mode, type) {
+
+        if (1 <= type && type < 10) {
+
+            // 1 - 9
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 10;
+            case QRMode.MODE_ALPHA_NUM  : return 9;
+            case QRMode.MODE_8BIT_BYTE  : return 8;
+            case QRMode.MODE_KANJI      : return 8;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 27) {
+
+            // 10 - 26
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 12;
+            case QRMode.MODE_ALPHA_NUM  : return 11;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 10;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else if (type < 41) {
+
+            // 27 - 40
+
+            switch(mode) {
+            case QRMode.MODE_NUMBER     : return 14;
+            case QRMode.MODE_ALPHA_NUM  : return 13;
+            case QRMode.MODE_8BIT_BYTE  : return 16;
+            case QRMode.MODE_KANJI      : return 12;
+            default :
+                throw new Error("mode:" + mode);
+            }
+
+        } else {
+            throw new Error("type:" + type);
+        }
+    },
+
+    getLostPoint : function(qrCode) {
+        
+        var moduleCount = qrCode.getModuleCount();
+        var lostPoint = 0;
+        var row = 0; 
+        var col = 0;
+
+        
+        // LEVEL1
+        
+        for (row = 0; row < moduleCount; row++) {
+
+            for (col = 0; col < moduleCount; col++) {
+
+                var sameCount = 0;
+                var dark = qrCode.isDark(row, col);
+
+                for (var r = -1; r <= 1; r++) {
+
+                    if (row + r < 0 || moduleCount <= row + r) {
+                        continue;
+                    }
+
+                    for (var c = -1; c <= 1; c++) {
+
+                        if (col + c < 0 || moduleCount <= col + c) {
+                            continue;
+                        }
+
+                        if (r === 0 && c === 0) {
+                            continue;
+                        }
+
+                        if (dark === qrCode.isDark(row + r, col + c) ) {
+                            sameCount++;
+                        }
+                    }
+                }
+
+                if (sameCount > 5) {
+                    lostPoint += (3 + sameCount - 5);
+                }
+            }
+        }
+
+        // LEVEL2
+
+        for (row = 0; row < moduleCount - 1; row++) {
+            for (col = 0; col < moduleCount - 1; col++) {
+                var count = 0;
+                if (qrCode.isDark(row,     col    ) ) count++;
+                if (qrCode.isDark(row + 1, col    ) ) count++;
+                if (qrCode.isDark(row,     col + 1) ) count++;
+                if (qrCode.isDark(row + 1, col + 1) ) count++;
+                if (count === 0 || count === 4) {
+                    lostPoint += 3;
+                }
+            }
+        }
+
+        // LEVEL3
+
+        for (row = 0; row < moduleCount; row++) {
+            for (col = 0; col < moduleCount - 6; col++) {
+                if (qrCode.isDark(row, col) && 
+                        !qrCode.isDark(row, col + 1) && 
+                         qrCode.isDark(row, col + 2) && 
+                         qrCode.isDark(row, col + 3) && 
+                         qrCode.isDark(row, col + 4) && 
+                        !qrCode.isDark(row, col + 5) && 
+                         qrCode.isDark(row, col + 6) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount - 6; row++) {
+                if (qrCode.isDark(row, col) &&
+                        !qrCode.isDark(row + 1, col) &&
+                         qrCode.isDark(row + 2, col) &&
+                         qrCode.isDark(row + 3, col) &&
+                         qrCode.isDark(row + 4, col) &&
+                        !qrCode.isDark(row + 5, col) &&
+                         qrCode.isDark(row + 6, col) ) {
+                    lostPoint += 40;
+                }
+            }
+        }
+
+        // LEVEL4
+        
+        var darkCount = 0;
+
+        for (col = 0; col < moduleCount; col++) {
+            for (row = 0; row < moduleCount; row++) {
+                if (qrCode.isDark(row, col) ) {
+                    darkCount++;
+                }
+            }
+        }
+        
+        var ratio = Math.abs(100 * darkCount / moduleCount / moduleCount - 50) / 5;
+        lostPoint += ratio * 10;
+
+        return lostPoint;       
+    }
+
+};
+
+module.exports = QRUtil;
+
+},'./index':function(module,exports,require){
+//---------------------------------------------------------------------
+// QRCode for JavaScript
+//
+// Copyright (c) 2009 Kazuhiko Arase
+//
+// URL: http://www.d-project.com/
+//
+// Licensed under the MIT license:
+//   http://www.opensource.org/licenses/mit-license.php
+//
+// The word "QR Code" is registered trademark of 
+// DENSO WAVE INCORPORATED
+//   http://www.denso-wave.com/qrcode/faqpatent-e.html
+//
+//---------------------------------------------------------------------
+// Modified to work in node for this project (and some refactoring)
+//---------------------------------------------------------------------
+
+var QR8bitByte = require('./QR8bitByte');
+var QRUtil = require('./QRUtil');
+var QRPolynomial = require('./QRPolynomial');
+var QRRSBlock = require('./QRRSBlock');
+var QRBitBuffer = require('./QRBitBuffer');
+
+function QRCode(typeNumber, errorCorrectLevel) {
+	this.typeNumber = typeNumber;
+	this.errorCorrectLevel = errorCorrectLevel;
+	this.modules = null;
+	this.moduleCount = 0;
+	this.dataCache = null;
+	this.dataList = [];
+}
+
+QRCode.prototype = {
+	
+	addData : function(data) {
+		var newData = new QR8bitByte(data);
+		this.dataList.push(newData);
+		this.dataCache = null;
+	},
+	
+	isDark : function(row, col) {
+		if (row < 0 || this.moduleCount <= row || col < 0 || this.moduleCount <= col) {
+			throw new Error(row + "," + col);
+		}
+		return this.modules[row][col];
+	},
+
+	getModuleCount : function() {
+		return this.moduleCount;
+	},
+	
+	make : function() {
+		// Calculate automatically typeNumber if provided is < 1
+		if (this.typeNumber < 1 ){
+			var typeNumber = 1;
+			for (typeNumber = 1; typeNumber < 40; typeNumber++) {
+				var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, this.errorCorrectLevel);
+
+				var buffer = new QRBitBuffer();
+				var totalDataCount = 0;
+				for (var i = 0; i < rsBlocks.length; i++) {
+					totalDataCount += rsBlocks[i].dataCount;
+				}
+
+				for (var x = 0; x < this.dataList.length; x++) {
+					var data = this.dataList[x];
+					buffer.put(data.mode, 4);
+					buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+					data.write(buffer);
+				}
+				if (buffer.getLengthInBits() <= totalDataCount * 8)
+					break;
+			}
+			this.typeNumber = typeNumber;
+		}
+		this.makeImpl(false, this.getBestMaskPattern() );
+	},
+	
+	makeImpl : function(test, maskPattern) {
+		
+		this.moduleCount = this.typeNumber * 4 + 17;
+		this.modules = new Array(this.moduleCount);
+		
+		for (var row = 0; row < this.moduleCount; row++) {
+			
+			this.modules[row] = new Array(this.moduleCount);
+			
+			for (var col = 0; col < this.moduleCount; col++) {
+				this.modules[row][col] = null;//(col + row) % 3;
+			}
+		}
+	
+		this.setupPositionProbePattern(0, 0);
+		this.setupPositionProbePattern(this.moduleCount - 7, 0);
+		this.setupPositionProbePattern(0, this.moduleCount - 7);
+		this.setupPositionAdjustPattern();
+		this.setupTimingPattern();
+		this.setupTypeInfo(test, maskPattern);
+		
+		if (this.typeNumber >= 7) {
+			this.setupTypeNumber(test);
+		}
+	
+		if (this.dataCache === null) {
+			this.dataCache = QRCode.createData(this.typeNumber, this.errorCorrectLevel, this.dataList);
+		}
+	
+		this.mapData(this.dataCache, maskPattern);
+	},
+
+	setupPositionProbePattern : function(row, col)  {
+		
+		for (var r = -1; r <= 7; r++) {
+			
+			if (row + r <= -1 || this.moduleCount <= row + r) continue;
+			
+			for (var c = -1; c <= 7; c++) {
+				
+				if (col + c <= -1 || this.moduleCount <= col + c) continue;
+				
+				if ( (0 <= r && r <= 6 && (c === 0 || c === 6) ) || 
+                     (0 <= c && c <= 6 && (r === 0 || r === 6) ) || 
+                     (2 <= r && r <= 4 && 2 <= c && c <= 4) ) {
+					this.modules[row + r][col + c] = true;
+				} else {
+					this.modules[row + r][col + c] = false;
+				}
+			}		
+		}		
+	},
+	
+	getBestMaskPattern : function() {
+	
+		var minLostPoint = 0;
+		var pattern = 0;
+	
+		for (var i = 0; i < 8; i++) {
+			
+			this.makeImpl(true, i);
+	
+			var lostPoint = QRUtil.getLostPoint(this);
+	
+			if (i === 0 || minLostPoint >  lostPoint) {
+				minLostPoint = lostPoint;
+				pattern = i;
+			}
+		}
+	
+		return pattern;
+	},
+	
+	createMovieClip : function(target_mc, instance_name, depth) {
+	
+		var qr_mc = target_mc.createEmptyMovieClip(instance_name, depth);
+		var cs = 1;
+	
+		this.make();
+
+		for (var row = 0; row < this.modules.length; row++) {
+			
+			var y = row * cs;
+			
+			for (var col = 0; col < this.modules[row].length; col++) {
+	
+				var x = col * cs;
+				var dark = this.modules[row][col];
+			
+				if (dark) {
+					qr_mc.beginFill(0, 100);
+					qr_mc.moveTo(x, y);
+					qr_mc.lineTo(x + cs, y);
+					qr_mc.lineTo(x + cs, y + cs);
+					qr_mc.lineTo(x, y + cs);
+					qr_mc.endFill();
+				}
+			}
+		}
+		
+		return qr_mc;
+	},
+
+	setupTimingPattern : function() {
+		
+		for (var r = 8; r < this.moduleCount - 8; r++) {
+			if (this.modules[r][6] !== null) {
+				continue;
+			}
+			this.modules[r][6] = (r % 2 === 0);
+		}
+	
+		for (var c = 8; c < this.moduleCount - 8; c++) {
+			if (this.modules[6][c] !== null) {
+				continue;
+			}
+			this.modules[6][c] = (c % 2 === 0);
+		}
+	},
+	
+	setupPositionAdjustPattern : function() {
+	
+		var pos = QRUtil.getPatternPosition(this.typeNumber);
+		
+		for (var i = 0; i < pos.length; i++) {
+		
+			for (var j = 0; j < pos.length; j++) {
+			
+				var row = pos[i];
+				var col = pos[j];
+				
+				if (this.modules[row][col] !== null) {
+					continue;
+				}
+				
+				for (var r = -2; r <= 2; r++) {
+				
+					for (var c = -2; c <= 2; c++) {
+					
+						if (Math.abs(r) === 2 || 
+                            Math.abs(c) === 2 ||
+                            (r === 0 && c === 0) ) {
+							this.modules[row + r][col + c] = true;
+						} else {
+							this.modules[row + r][col + c] = false;
+						}
+					}
+				}
+			}
+		}
+	},
+	
+	setupTypeNumber : function(test) {
+	
+		var bits = QRUtil.getBCHTypeNumber(this.typeNumber);
+        var mod;
+	
+		for (var i = 0; i < 18; i++) {
+			mod = (!test && ( (bits >> i) & 1) === 1);
+			this.modules[Math.floor(i / 3)][i % 3 + this.moduleCount - 8 - 3] = mod;
+		}
+	
+		for (var x = 0; x < 18; x++) {
+			mod = (!test && ( (bits >> x) & 1) === 1);
+			this.modules[x % 3 + this.moduleCount - 8 - 3][Math.floor(x / 3)] = mod;
+		}
+	},
+	
+	setupTypeInfo : function(test, maskPattern) {
+	
+		var data = (this.errorCorrectLevel << 3) | maskPattern;
+		var bits = QRUtil.getBCHTypeInfo(data);
+        var mod;
+	
+		// vertical		
+		for (var v = 0; v < 15; v++) {
+	
+			mod = (!test && ( (bits >> v) & 1) === 1);
+	
+			if (v < 6) {
+				this.modules[v][8] = mod;
+			} else if (v < 8) {
+				this.modules[v + 1][8] = mod;
+			} else {
+				this.modules[this.moduleCount - 15 + v][8] = mod;
+			}
+		}
+	
+		// horizontal
+		for (var h = 0; h < 15; h++) {
+	
+			mod = (!test && ( (bits >> h) & 1) === 1);
+			
+			if (h < 8) {
+				this.modules[8][this.moduleCount - h - 1] = mod;
+			} else if (h < 9) {
+				this.modules[8][15 - h - 1 + 1] = mod;
+			} else {
+				this.modules[8][15 - h - 1] = mod;
+			}
+		}
+	
+		// fixed module
+		this.modules[this.moduleCount - 8][8] = (!test);
+	
+	},
+	
+	mapData : function(data, maskPattern) {
+		
+		var inc = -1;
+		var row = this.moduleCount - 1;
+		var bitIndex = 7;
+		var byteIndex = 0;
+		
+		for (var col = this.moduleCount - 1; col > 0; col -= 2) {
+	
+			if (col === 6) col--;
+	
+			while (true) {
+	
+				for (var c = 0; c < 2; c++) {
+					
+					if (this.modules[row][col - c] === null) {
+						
+						var dark = false;
+	
+						if (byteIndex < data.length) {
+							dark = ( ( (data[byteIndex] >>> bitIndex) & 1) === 1);
+						}
+	
+						var mask = QRUtil.getMask(maskPattern, row, col - c);
+	
+						if (mask) {
+							dark = !dark;
+						}
+						
+						this.modules[row][col - c] = dark;
+						bitIndex--;
+	
+						if (bitIndex === -1) {
+							byteIndex++;
+							bitIndex = 7;
+						}
+					}
+				}
+								
+				row += inc;
+	
+				if (row < 0 || this.moduleCount <= row) {
+					row -= inc;
+					inc = -inc;
+					break;
+				}
+			}
+		}
+		
+	}
+
+};
+
+QRCode.PAD0 = 0xEC;
+QRCode.PAD1 = 0x11;
+
+QRCode.createData = function(typeNumber, errorCorrectLevel, dataList) {
+	
+	var rsBlocks = QRRSBlock.getRSBlocks(typeNumber, errorCorrectLevel);
+	
+	var buffer = new QRBitBuffer();
+	
+	for (var i = 0; i < dataList.length; i++) {
+		var data = dataList[i];
+		buffer.put(data.mode, 4);
+		buffer.put(data.getLength(), QRUtil.getLengthInBits(data.mode, typeNumber) );
+		data.write(buffer);
+	}
+
+	// calc num max data.
+	var totalDataCount = 0;
+	for (var x = 0; x < rsBlocks.length; x++) {
+		totalDataCount += rsBlocks[x].dataCount;
+	}
+
+	if (buffer.getLengthInBits() > totalDataCount * 8) {
+		throw new Error("code length overflow. (" + 
+            buffer.getLengthInBits() + 
+            ">" +  
+            totalDataCount * 8 + 
+            ")");
+	}
+
+	// end code
+	if (buffer.getLengthInBits() + 4 <= totalDataCount * 8) {
+		buffer.put(0, 4);
+	}
+
+	// padding
+	while (buffer.getLengthInBits() % 8 !== 0) {
+		buffer.putBit(false);
+	}
+
+	// padding
+	while (true) {
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD0, 8);
+		
+		if (buffer.getLengthInBits() >= totalDataCount * 8) {
+			break;
+		}
+		buffer.put(QRCode.PAD1, 8);
+	}
+
+	return QRCode.createBytes(buffer, rsBlocks);
+};
+
+QRCode.createBytes = function(buffer, rsBlocks) {
+
+	var offset = 0;
+	
+	var maxDcCount = 0;
+	var maxEcCount = 0;
+	
+	var dcdata = new Array(rsBlocks.length);
+	var ecdata = new Array(rsBlocks.length);
+	
+	for (var r = 0; r < rsBlocks.length; r++) {
+
+		var dcCount = rsBlocks[r].dataCount;
+		var ecCount = rsBlocks[r].totalCount - dcCount;
+
+		maxDcCount = Math.max(maxDcCount, dcCount);
+		maxEcCount = Math.max(maxEcCount, ecCount);
+		
+		dcdata[r] = new Array(dcCount);
+		
+		for (var i = 0; i < dcdata[r].length; i++) {
+			dcdata[r][i] = 0xff & buffer.buffer[i + offset];
+		}
+		offset += dcCount;
+		
+		var rsPoly = QRUtil.getErrorCorrectPolynomial(ecCount);
+		var rawPoly = new QRPolynomial(dcdata[r], rsPoly.getLength() - 1);
+
+		var modPoly = rawPoly.mod(rsPoly);
+		ecdata[r] = new Array(rsPoly.getLength() - 1);
+		for (var x = 0; x < ecdata[r].length; x++) {
+            var modIndex = x + modPoly.getLength() - ecdata[r].length;
+			ecdata[r][x] = (modIndex >= 0)? modPoly.get(modIndex) : 0;
+		}
+
+	}
+	
+	var totalCodeCount = 0;
+	for (var y = 0; y < rsBlocks.length; y++) {
+		totalCodeCount += rsBlocks[y].totalCount;
+	}
+
+	var data = new Array(totalCodeCount);
+	var index = 0;
+
+	for (var z = 0; z < maxDcCount; z++) {
+		for (var s = 0; s < rsBlocks.length; s++) {
+			if (z < dcdata[s].length) {
+				data[index++] = dcdata[s][z];
+			}
+		}
+	}
+
+	for (var xx = 0; xx < maxEcCount; xx++) {
+		for (var t = 0; t < rsBlocks.length; t++) {
+			if (xx < ecdata[t].length) {
+				data[index++] = ecdata[t][xx];
+			}
+		}
+	}
+
+	return data;
+
+};
+
+module.exports = QRCode;
+
+}},cache={};function require(k){k=k.replace(/\.js$/,"");if(cache[k])return cache[k].exports;if(!modules[k])throw Error(k);var m=cache[k]={exports:{}};modules[k](m,m.exports,require);return m.exports;}window.OSRQRCode=function(text){var Q=require("./index");var q=new Q(-1,require("./QRErrorCorrectLevel").M);q.addData(text);q.make();return q;};})();
+</script><script>
+'use strict';
+const BOOTHS=[{id:'B01',name:'글로벌가족센터',icon:'🌐',items:['다국어 안내','통역·의사소통','가족 지원','기관 연계']},{id:'B02',name:'아동돌봄쉼터',icon:'🧸',items:['아동 보호·돌봄','놀이·안정','보호자 연계','돌봄 물품']},{id:'B03',name:'정신보건부스',icon:'🤝',items:['심리적 안정','초기 상담','전문기관 연계','후속 확인']},{id:'B04',name:'청소년쉼터',icon:'🎨',items:['청소년 보호','상담·활동','생활 지원','보호자·기관 연계']},{id:'B05',name:'장애인지원부스',icon:'♿',items:['이동·보장구','의사소통','충전·전원','돌봄·화장실','감각 쉼','의료 연계']},{id:'B06',name:'노인지원부스',icon:'🪑',items:['상태 확인','수분·영양','휴식·안정','활동·말벗','생활용품·위생','가족·정보·연계']},{id:'B07',name:'반려동물쉼터',icon:'🐾',items:['임시 보호','사료·용품','위생 관리','보호자 연계']}];
+const COMMON={id:'C00',name:'공통 운영지원',icon:'🏠',items:['입·퇴소','급식·식수','구호물품','공간·시설','행정·정보','기타']};const ALL=[...BOOTHS,COMMON];const STATUS=['접수','배정','지원 중','기관 연계','완료','보류'];const PRIORITY=['일반','우선','긴급'];const KEY='osr.recare.training.v1';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const now=()=>new Date().toISOString();const time=x=>new Date(x).toLocaleString('ko-KR',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'});const id=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);const booth=x=>ALL.find(b=>b.id===x)||COMMON;const $=s=>document.querySelector(s);const demoTime=(m)=>new Date(Date.now()-m*60000).toISOString();
+function seed(){return {version:1,event:'REACT 2026 대구 모의훈련',shelter:'제1 임시주거시설',base:'',seq:3,residents:[{id:'A-0001',birth:'1985-04-10',sex:'여성',relation:'본인',phone:'',phoneState:'없음·미확인',alias:'훈련 참가자 01',group:'H-01',area:'A구역',state:'체류',created:demoTime(65)},{id:'A-0002',birth:'2017-08-20',sex:'남성',relation:'자녀',phone:'',phoneState:'없음·미확인',alias:'훈련 참가자 02',group:'H-01',area:'A구역',state:'체류',created:demoTime(64)},{id:'A-0003',birth:'1950-03-15',sex:'여성',relation:'본인',phone:'',phoneState:'없음·미확인',alias:'훈련 참가자 03',group:'H-02',area:'B구역',state:'외출',created:demoTime(55)}],requests:[{id:'R-DEMO-1',resident:'A-0001',booth:'B05',category:'이동·보장구',detail:'휠체어 이용 지원 요청 (가상)',priority:'우선',status:'배정',assignee:'장애인지원팀',created:demoTime(42),updated:demoTime(35)},{id:'R-DEMO-2',resident:'A-0002',booth:'B02',category:'놀이·안정',detail:'아동 쉼 공간 이용 문의 (가상)',priority:'일반',status:'완료',assignee:'아동돌봄팀',created:demoTime(50),updated:demoTime(30)},{id:'R-DEMO-3',resident:'A-0003',booth:'B06',category:'수분·영양',detail:'식사 지원 확인 (가상)',priority:'일반',status:'접수',assignee:'',created:demoTime(25),updated:demoTime(25)}],records:[{id:'S-DEMO-1',resident:'A-0002',booth:'B02',kind:'지원',category:'놀이·안정',detail:'쉼 공간 안내 완료 (가상)',publicNote:'쉼 공간 안내 완료',request:'R-DEMO-2',actor:'훈련 지원팀',created:demoTime(30)},{id:'C-DEMO-1',resident:'A-0001',booth:'B05',kind:'상담',category:'이동·보장구',detail:'이동 보조 필요 확인 (가상)',publicNote:'이동 지원팀 연계 중',request:'R-DEMO-1',actor:'훈련 상담팀',created:demoTime(40)}],notices:[{id:'N-DEMO',title:'훈련 안내',body:'모의훈련입니다. 실제 개인정보를 입력하지 마세요. 지원 요청은 각 전문부스에서 접수합니다.',created:demoTime(90)}],logs:[]}}
+let storageOK=true;let db;try{let raw=localStorage.getItem(KEY);db=raw?JSON.parse(raw):seed();if(db.version!==1||!Array.isArray(db.residents)||!Array.isArray(db.requests)||!Array.isArray(db.records))throw Error('invalid')}catch(e){db=seed();storageOK=false}function persist(){try{localStorage.setItem(KEY,JSON.stringify(db));storageOK=true}catch(e){storageOK=false;toast('저장 실패: 현재 화면에서만 유지됩니다. JSON 백업을 권장합니다.')}}
+let mode='resident',page='home',rid='',staffPage='dash',filter='ALL',selected='',reqFilter='open',search='',requestBooth='B01',recordBooth='B01',recordKind='상담',recordResident='',linkReq='',staffName='훈련 지원팀',staffBooth='ALL';
+function toast(msg){const el=$('#toast');el.innerHTML='<div class="toast">'+esc(msg)+'</div>';clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.innerHTML='',3200)}function log(action,note){db.logs.unshift({id:id(),action,note,actor:mode==='staff'?staffName:rid||'이재민 등록',created:now()});persist()}
+function btn(t,a,v='',cls=''){return `<button type="button" class="${cls}" data-act="${esc(a)}" data-val="${esc(v)}">${esc(t)}</button>`}function pill(t,cls=''){return `<span class="pill ${cls}">${esc(t)}</span>`}function stat(n,t){return `<div class="stat"><strong>${esc(n)}</strong><small>${esc(t)}</small></div>`}function options(values,val){return values.map(x=>`<option value="${esc(x)}" ${x===val?'selected':''}>${esc(x)}</option>`).join('')}function bopts(val,all=false){return (all?[{id:'ALL',name:'전체 부스'},...ALL]:ALL).map(x=>`<option value="${x.id}" ${x.id===val?'selected':''}>${esc(x.name)}</option>`).join('')}function ropts(val){return '<option value="">대상자 선택</option>'+db.residents.map(r=>`<option value="${r.id}" ${r.id===val?'selected':''}>${esc(r.id+' · '+r.alias)}</option>`).join('')}function status(s){return pill(s,s==='완료'?'good':s==='접수'||s==='보류'?'warn':'')}function priority(s){return pill(s,s==='긴급'?'hot':s==='우선'?'warn':'')}function empty(t='등록된 기록이 없습니다.'){return `<div class="empty">${esc(t)}</div>`}function card(t,body){return `<section class="card"><h3>${esc(t)}</h3>${body}</section>`}function note(t,cls=''){return `<div class="notice ${cls}">${esc(t)}</div>`}function getResident(x){return db.residents.find(r=>r.id===x)}function openReq(q){return q.status!=='완료'}function allowed(b){return staffBooth==='ALL'||staffBooth===b}function scope(a){return a.filter(x=>allowed(x.booth))}function setMode(m){mode=m;page='home';staffPage='dash';render()}function navigate(p){page=p;render()}function staffNav(p){staffPage=p;render()}
+function registration(){return `<section class="card"><h2>이재민 등록</h2><p class="muted">훈련용 별칭과 세대코드만 입력합니다. 개인별로 각각 등록해 주세요.</p><form id="register-form" class="formgrid"><label class="wide"><span>훈련용 별칭 (필수)</span><input name="alias" required maxlength="35" placeholder="예: 훈련 참가자 04"></label><label><span>세대코드 (선택)</span><input name="group" maxlength="20" placeholder="예: H-03"></label><label><span>생활구역 (선택)</span><select name="area">${options(['미배정','A구역','B구역','C구역'],'미배정')}</select></label><div class="wide">${note('생명·신체에 즉각적인 위험이 있으면 온라인 신청을 기다리지 말고 현장 안전요원 또는 119에 연락하세요.','urgent')}</div><div class="wide"><button class="primary" type="submit">훈련 등록 완료</button> ${btn('돌아가기',mode==='staff'?'staff-nav':'nav',mode==='staff'?'residents':'home')}</div></form></section>`}
+function boothsUI(){return `<div class="booths">${ALL.map(b=>`<button class="booth" data-act="new-request" data-val="${b.id}"><span class="symbol" aria-hidden="true">${b.icon}</span> <span class="tag">${b.id}</span><b>${esc(b.name)}</b><small>${esc(b.items.slice(0,3).join(' · '))}</small></button>`).join('')}</div>`}
+function residentHome(){let r=getResident(rid);if(!r)return `<div class="residentwrap"><section class="card hero"><span class="pill">이재민용 · 훈련</span><h2>안전한 일상 복귀를 함께 지원합니다.</h2><p>${esc(db.event)} · ${esc(db.shelter)}</p></section><section class="card"><h3>대피소에 처음 오셨나요?</h3>${btn('신규 등록 (NFC/QR 접속 시 이 화면으로 이동)','nav','register','primary')}<hr style="border:0;border-top:1px solid var(--line);margin:20px 0"><form id="resident-login"><label><span>기존 훈련 등록번호</span><input name="rid" placeholder="A-0001" required></label><p class="callout">모의 접속: A-0001, A-0002, A-0003 사용 가능. 본인인증 기능은 아직 없습니다.</p><button class="primary">등록정보 열기</button></form></section>${card('전문 지원부스',`<div class="booths">${BOOTHS.map(b=>`<div class="booth"><span class="symbol">${b.icon}</span><b>${esc(b.name)}</b><small>${esc(b.items.join(' · '))}</small></div>`).join('')}</div>`)}</div>`;
+let qs=db.requests.filter(q=>q.resident===rid);return `<div class="residentwrap"><section class="card hero"><div class="flex between"><span class="pill">이재민 등록정보</span>${btn('등록번호 전환','logout','','small')}</div><h2>${esc(r.alias)} · ${esc(r.id)}</h2><p>${esc(db.shelter)} / ${esc(r.area)} / ${esc(r.state)}</p></section><div class="grid" style="margin-bottom:14px">${stat(qs.filter(openReq).length,'진행 중 요청')}${stat(qs.filter(q=>q.status==='완료'&&!q.cancelled).length,'완료 요청')}${stat(db.records.filter(x=>x.resident===rid&&x.kind==='지원').length,'지원기록')}</div>${card('어떤 지원이 필요하신가요?',boothsUI())}<div class="flex card">${btn('내 요청 및 지원내역','nav','history','primary')}${btn('나의 인식표','nav','identity')}${btn('대피소 안내','nav','notices')}${btn('퇴소·외출 요청','new-request','C00')}</div>${note('긴급상황: 현장 안전요원에게 즉시 알리거나 119에 연락하세요. 온라인 요청은 구조·응급신고를 대체하지 않습니다.','urgent')}</div>`}
+function requestForm(){let b=booth(requestBooth);return `<div class="residentwrap">${card('지원 요청 등록',`<form id="request-form" class="formgrid">${mode==='staff'?`<label class="wide"><span>이재민</span><select name="resident" required>${ropts(recordResident)}</select></label>`:''}<label class="wide"><span>지원부스</span><select id="request-booth" name="booth">${bopts(b.id)}</select></label><label><span>지원 종류</span><select name="category">${options(b.items,b.items[0])}</select></label><label><span>요청 우선도 (담당자 확인 전)</span><select name="priority">${options(PRIORITY,'일반')}</select></label><label class="wide"><span>요청 내용 (가상 상황)</span><textarea name="detail" required maxlength="400" placeholder="예: 이동을 위한 휠체어 지원이 필요합니다."></textarea></label><div class="wide">${note('긴급 위험 시 온라인 요청과 별개로 즉시 현장 지원팀 또는 119에 연락하세요.','urgent')}<button type="submit" class="primary">지원 요청 접수</button> ${btn('취소',mode==='staff'?'staff-nav':'nav',mode==='staff'?'requests':'home')}</div></form>`)}</div>`}
+function requestLine(q,staff=false){return `<div class="record"><div class="flex between"><b>${esc(booth(q.booth).name)} · ${esc(q.category)}</b><div class="flex">${priority(q.priority)}${status(q.status)}</div></div><small>${esc(q.resident)} · ${time(q.created)} · ${esc(q.assignee||'담당 미배정')}</small><p>${esc(q.detail)}</p>${staff?btn('처리 및 배정','edit-request',q.id,'small'):''}</div>`}
+function residentHistory(){let qs=db.requests.filter(q=>q.resident===rid).sort((a,b)=>b.created.localeCompare(a.created));let rs=db.records.filter(r=>r.resident===rid&&r.publicNote).sort((a,b)=>b.created.localeCompare(a.created));return `<div class="residentwrap">${btn('← 홈','nav','home','small')}${card('나의 지원 요청',qs.map(q=>requestLine(q)).join('')||empty())}${card('지원팀 안내 및 처리내역',rs.map(r=>`<div class="record"><b>${esc(booth(r.booth).name)} · ${esc(r.kind)}</b><small> · ${time(r.created)}</small><p>${esc(r.publicNote)}</p></div>`).join('')||empty('공개된 지원 안내가 없습니다.'))}</div>`}
+function identity(){let r=getResident(rid);return `<div class="residentwrap">${card('나의 훈련용 인식표',`<div class="tag">개인 등록번호</div><h2 class="mono" style="font-size:40px">${esc(r.id)}</h2><div id="resident-qr" class="qr"></div><p>QR에는 등록번호만 포함합니다. 신원 인증이나 접근권한을 부여하지 않습니다.</p><p class="muted">${esc(r.area)} · ${esc(r.state)}</p>${btn('홈','nav','home')}`)}</div>`}
+function notices(){return `<div class="residentwrap">${btn('← 홈','nav','home','small')}${card('대피소 안내',db.notices.map(n=>`<div class="record"><b>${esc(n.title)}</b><small> · ${time(n.created)}</small><p>${esc(n.body)}</p></div>`).join('')||empty())}</div>`}
+function dashboard(){let qs=scope(db.requests);let unresolved=qs.filter(openReq);return `<section class="card hero"><div class="flex between"><span class="pill">지원팀 · 훈련상황판</span><small>${esc(staffName)} / ${esc(staffBooth==='ALL'?'전체 운영':booth(staffBooth).name)}</small></div><h2>${esc(db.event)}</h2><p>${esc(db.shelter)} · 7개 전문부스 + 공통 운영지원 세분화</p></section><div class="grid" style="margin-bottom:14px">${stat(db.residents.length,'누적 등록 인원')}${stat(db.residents.filter(r=>r.state==='체류').length,'현재 체류')}${stat(db.residents.filter(r=>r.state==='외출').length,'외출 중')}${stat(unresolved.length,'미해결 요구')}${stat(unresolved.filter(q=>q.priority==='긴급').length,'긴급 요구')}${stat(qs.filter(q=>q.status==='완료'&&!q.cancelled).length,'완료 요청')}</div>${card('부스별 지원 현황',`<div class="booths">${ALL.filter(b=>allowed(b.id)).map(b=>{let a=qs.filter(q=>q.booth===b.id),c=a.filter(q=>q.status==='완료'&&!q.cancelled).length;return `<button class="booth" data-act="booth-filter" data-val="${b.id}"><span class="symbol">${b.icon}</span> <span class="tag">${b.id}</span><b>${esc(b.name)}</b><div class="flex between"><small>미해결 ${a.length-c}건</small><small>완료 ${c}/${a.length}</small></div><div class="progress"><div style="width:${a.length?100*c/a.length:0}%"></div></div></button>`}).join('')}</div>`)}${card('우선 처리 및 교대 인계',unresolved.sort((a,b)=>PRIORITY.indexOf(b.priority)-PRIORITY.indexOf(a.priority)||a.created.localeCompare(b.created)).slice(0,8).map(q=>requestLine(q,true)).join('')||empty('미해결 요구사항이 없습니다.'))}`}
+function residents(){let a=db.residents.filter(r=>[r.id,r.alias,r.group,r.area].join(' ').toLowerCase().includes(search.toLowerCase()));return card('이재민 관리',`<div class="flex between"><div style="flex:1;min-width:180px"><input id="search" aria-label="등록번호·별칭 검색" placeholder="등록번호 · 별칭 · 세대 검색" value="${esc(search)}"></div>${btn('대리 등록','staff-nav','register','primary')}</div><div class="tablewrap"><table><thead><tr><th>등록번호</th><th>훈련 별칭</th><th>세대</th><th>구역</th><th>상태</th><th>상세</th></tr></thead><tbody>${a.map(r=>`<tr><td>${esc(r.id)}</td><td>${esc(r.alias)}</td><td>${esc(r.group||'-')}</td><td>${esc(r.area)}</td><td>${status(r.state)}</td><td>${btn('사례 보기','case',r.id,'small')}</td></tr>`).join('')}</tbody></table></div>${a.length?'':empty('검색 결과 없음')}`)}
+function caseView(){let r=getResident(selected);if(!r)return residents();let qs=scope(db.requests.filter(q=>q.resident===r.id));let rs=scope(db.records.filter(x=>x.resident===r.id));return `${btn('← 이재민 목록','staff-nav','residents','small')}${card(r.id+' · '+r.alias,`<form id="state-form" class="formgrid"><label><span>체류 상태</span><select name="state">${options(['체류','외출','퇴소','타 대피소 이동'],r.state)}</select></label><label><span>생활구역</span><select name="area">${options(['미배정','A구역','B구역','C구역'],r.area)}</select></label><div class="wide"><button class="primary">상태 저장</button></div></form><p class="callout">퇴소 처리 시 미해결 요구는 자동 종결되지 않습니다.</p><div class="flex">${btn('상담기록 작성','case-record','상담','primary')}${btn('지원기록 작성','case-record','지원')}${btn('대리 요청 등록','case-request')}</div>`)}${card('요구사항',qs.map(q=>requestLine(q,true)).join('')||empty())}${card('상담·지원 타임라인',rs.sort((a,b)=>b.created.localeCompare(a.created)).map(recordLine).join('')||empty())}`}
+function recordLine(r){return `<div class="record"><div class="flex between"><b>${esc(r.resident)} · ${esc(booth(r.booth).name)} · ${esc(r.kind)}</b>${pill(r.category)}</div><small>${time(r.created)} · ${esc(r.actor)}${r.request?' · 연결 요청 '+esc(r.request.slice(0,12)):''}</small><p>${esc(r.detail)}</p>${r.publicNote?`<p class="muted">이재민 공개 안내: ${esc(r.publicNote)}</p>`:''}</div>`}
+function requests(){let qs=scope(db.requests).filter(q=>(filter==='ALL'||q.booth===filter)&&(reqFilter==='all'||(reqFilter==='open'?openReq(q):q.status==='완료'&&!q.cancelled))).sort((a,b)=>PRIORITY.indexOf(b.priority)-PRIORITY.indexOf(a.priority)||a.created.localeCompare(b.created));return card('요구사항 관리',`<div class="formgrid"><label><span>지원부스</span><select id="booth-filter">${bopts(filter,true)}</select></label><label><span>처리상태</span><select id="req-filter"><option value="open" ${reqFilter==='open'?'selected':''}>미해결</option><option value="all" ${reqFilter==='all'?'selected':''}>전체</option><option value="done" ${reqFilter==='done'?'selected':''}>완료</option></select></label></div><div class="flex" style="margin:12px 0">${btn('대리 요청 등록','staff-request','','primary')}</div>${qs.map(q=>requestLine(q,true)).join('')||empty('해당 요청이 없습니다.')}`)}
+function editRequest(){let q=db.requests.find(x=>x.id===linkReq);if(!q||!allowed(q.booth))return requests();let linked=db.records.filter(r=>r.request===q.id);return `${btn('← 요구사항 목록','staff-nav','requests','small')}${card('요구사항 처리',requestLine(q)+`<form id="edit-request-form" class="formgrid"><label><span>우선순위</span><select name="priority">${options(PRIORITY,q.priority)}</select></label><label><span>처리상태</span><select name="status">${options(STATUS,q.status)}</select></label><label class="wide"><span>담당자 / 팀 (가상)</span><input name="assignee" value="${esc(q.assignee)}" maxlength="45"></label><div class="wide"><button class="primary">처리상태 저장</button></div></form><p class="callout">완료 처리하려면 먼저 연결된 지원기록을 작성해 주세요.</p><div class="flex">${btn('연결 상담기록 작성','linked-record','상담')}${btn('연결 지원기록 작성','linked-record','지원','primary')}</div>`)}${card('연결된 기록',linked.map(recordLine).join('')||empty())}`}
+function records(){let a=scope(db.records).filter(r=>r.kind===recordKind&&(filter==='ALL'||r.booth===filter)).sort((a,b)=>b.created.localeCompare(a.created));return card(recordKind+'기록 관리',`<div class="flex between"><div style="flex:1"><select id="booth-filter" aria-label="지원부스 필터">${bopts(filter,true)}</select></div>${btn(recordKind+'기록 작성','new-record',recordKind,'primary')}</div>${a.map(recordLine).join('')||empty()}`)}
+function recordForm(){let b=booth(recordBooth);let q=db.requests.find(x=>x.id===linkReq);return card(recordKind+'기록 작성',`<form id="record-form" class="formgrid"><label class="wide"><span>이재민</span><select name="resident" required ${q?'disabled':''}>${ropts(recordResident)}</select></label><label><span>부스</span><select name="booth" id="record-booth" ${q?'disabled':''}>${bopts(b.id)}</select></label><label><span>지원 분류</span><select name="category">${options(b.items,b.items[0])}</select></label><label class="wide"><span>연결 요구사항 (선택)</span><select name="request" id="record-request" ${q?'disabled':''}><option value="">독립 기록</option>${scope(db.requests).filter(x=>!recordResident||x.resident===recordResident).map(x=>`<option value="${esc(x.id)}" ${x.id===linkReq?'selected':''}>${esc(x.resident+' · '+booth(x.booth).name+' · '+x.category+' · '+x.status)}</option>`).join('')}</select></label><label class="wide"><span>지원팀 내부 기록 (가상 내용)</span><textarea name="detail" required maxlength="600"></textarea></label><label class="wide"><span>이재민에게 공개할 처리 안내 (선택)</span><textarea name="publicNote" maxlength="300" placeholder="예: 담당 부스에서 이동 지원을 안내했습니다."></textarea></label>${recordKind==='지원'&&q?`<label class="wide"><input name="finish" type="checkbox" value="yes" style="width:auto"> 지원 완료 및 연결 요구사항 종결</label>`:''}<div class="wide"><button type="submit" class="primary">기록 저장</button> ${btn('취소','staff-nav',q?'edit-request':'records')}</div></form><p class="callout">내부 기록은 이재민 화면에 표시되지 않습니다. 다만 현재는 접근통제가 없는 로컬 훈련용입니다.</p>`)}
+function settings(){let link=registrationURL();return `${card('훈련 환경 설정',`<form id="settings-form" class="formgrid"><label class="wide"><span>훈련명</span><input name="event" required maxlength="80" value="${esc(db.event)}"></label><label class="wide"><span>대피소명</span><input name="shelter" required maxlength="80" value="${esc(db.shelter)}"></label><label class="wide"><span>배포된 HTTPS 웹앱 주소 (NFC/QR용)</span><input name="base" type="url" placeholder="https://example.org/recare/" value="${esc(db.base)}"></label><div class="wide"><button class="primary">환경 저장</button></div></form>`)}${card('NFC / QR 등록 안내판',link?`<div class="qr" id="entry-qr"></div><p class="mono">${esc(link)}</p>${btn('접속 주소 복사','copy',link,'primary')}<p class="callout">NFC 태그에 위 주소를 NDEF URL로 기록하세요. 태그에 개인정보를 저장하지 않습니다. QR과 NFC는 동일한 등록 화면으로 연결됩니다.</p>`:note('배포 주소가 아직 설정되지 않았습니다. HTTPS 주소를 저장하면 등록용 QR과 NFC 입력 주소가 생성됩니다. 로컬 파일에서는 다른 휴대전화가 접속할 수 없습니다.'))}${card('지원팀 훈련 역할',`<form id="role-form" class="formgrid"><label><span>훈련 담당자 별칭</span><input name="name" value="${esc(staffName)}" maxlength="45" required></label><label><span>부스 업무 범위 (화면 필터)</span><select name="booth">${bopts(staffBooth,true)}</select></label><div class="wide"><button class="primary">훈련 역할 적용</button></div></form><p class="callout">이 설정은 실제 계정 또는 보안 권한이 아닙니다.</p>`)}${card('데이터 관리',`<div class="flex">${btn('훈련 JSON 백업','export-json')}${btn('요구사항 CSV','export-csv')}${btn('샘플 초기화','reset','','danger')}</div><p class="callout">현재 브라우저에만 저장됩니다. 다른 기기와 동기화되지 않습니다.</p>${!storageOK?note('브라우저 저장이 제한되어 있습니다.','urgent'):''}`)}`}
+function registrationURL(){let base=db.base||(/^https:\/\//i.test(location.href)?location.href.split('#')[0]: '');if(!base)return '';try{let u=new URL(base);if(u.protocol!=='https:')return '';u.hash='register';return u.href}catch{return ''}}
+function handoff(){return `${card('교대근무 인계 · 미해결 요구사항',scope(db.requests).filter(openReq).map(q=>requestLine(q,true)).join('')||empty('미해결 요구 없음'))}${card('최근 운영 기록',db.logs.slice(0,30).map(x=>`<div class="record"><b>${esc(x.action)}</b><small> · ${time(x.created)} · ${esc(x.actor)}</small><p>${esc(x.note)}</p></div>`).join('')||empty('아직 새 활동이 없습니다.'))}`}
+function noticeAdmin(){return `${card('대피소 공지 등록',`<form id="notice-form" class="formgrid"><label class="wide"><span>제목</span><input name="title" maxlength="80" required></label><label class="wide"><span>공지 내용</span><textarea name="body" required maxlength="500"></textarea></label><div class="wide"><button class="primary">공지 게시</button></div></form>`)}${notices()}`}
+const staffMenu=[['dash','통합 상황판'],['residents','이재민 관리'],['requests','요구사항 관리'],['consult','상담기록'],['support','지원기록'],['handoff','교대 인계'],['notice','대피소 공지'],['settings','NFC·환경 설정']];
+function qrDraw(target,value){let el=$(target);if(!el||!value)return;try{let qr=window.OSRQRCode(value),n=qr.getModuleCount(),s=4;let svg=`<svg xmlns="http://www.w3.org/2000/svg" width="${Math.min(244,(n+8)*s)}" height="${Math.min(244,(n+8)*s)}" viewBox="0 0 ${n+8} ${n+8}" role="img" aria-label="QR 코드" shape-rendering="crispEdges"><rect width="100%" height="100%" fill="white"/>`;for(let y=0;y<n;y++)for(let x=0;x<n;x++)if(qr.isDark(y,x))svg+=`<rect x="${x+4}" y="${y+4}" width="1" height="1" fill="#000"/>`;el.innerHTML=svg+'</svg>'}catch(e){el.textContent='QR 생성 불가: 주소 길이를 확인하세요.'}}
+function render(){ $('#tab-res').classList.toggle('on',mode==='resident');$('#tab-staff').classList.toggle('on',mode==='staff');let html='';if(mode==='resident'){if(!getResident(rid)&&!['register','home'].includes(page))page='home';html=page==='register'?`<div class="residentwrap">${registration()}</div>`:page==='request'?requestForm():page==='history'?residentHistory():page==='identity'?identity():page==='notices'?notices():residentHome()}else{let v=staffPage==='dash'?dashboard():staffPage==='residents'?residents():staffPage==='case'?caseView():staffPage==='register'?registration():staffPage==='requests'?requests():staffPage==='request'?requestForm():staffPage==='edit-request'?editRequest():staffPage==='records'?records():staffPage==='record-form'?recordForm():staffPage==='handoff'?handoff():staffPage==='notice'?noticeAdmin():settings();html=`<div class="layout"><nav class="side" aria-label="지원팀 메뉴">${staffMenu.map(([p,t])=>btn(t,'staff-nav',p,(p===staffPage||(staffPage==='records'&&p===(recordKind==='상담'?'consult':'support')))?'on':'')).join('')}</nav><div>${v}</div></div>`}$('#app').innerHTML=html;if(mode==='resident'&&page==='identity')qrDraw('#resident-qr',rid);if(mode==='staff'&&staffPage==='settings')qrDraw('#entry-qr',registrationURL());}
+function download(name,content,type){let a=document.createElement('a'),url=URL.createObjectURL(new Blob([content],{type}));a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}function csvCell(x){let s=String(x??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-act]');if(!b)return;let a=b.dataset.act,v=b.dataset.val;if(a==='mode')setMode(v);else if(a==='nav')navigate(v);else if(a==='logout'){rid='';navigate('home')}else if(a==='staff-nav'){if(v==='consult'||v==='support'){recordKind=v==='consult'?'상담':'지원';filter='ALL';staffNav('records')}else{if(v==='requests')filter='ALL';staffNav(v)}}else if(a==='new-request'){if(!rid){navigate('register');return}requestBooth=v;navigate('request')}else if(a==='case'){selected=v;staffNav('case')}else if(a==='booth-filter'){filter=v;reqFilter='all';staffNav('requests')}else if(a==='edit-request'){linkReq=v;staffNav('edit-request')}else if(a==='staff-request'||a==='case-request'){recordResident=a==='case-request'?selected:'';requestBooth=staffBooth==='ALL'?'B01':staffBooth;staffNav('request')}else if(a==='new-record'||a==='case-record'||a==='linked-record'){recordKind=v;let q=a==='linked-record'?db.requests.find(x=>x.id===linkReq):null;linkReq=q?q.id:'';recordResident=q?q.resident:a==='case-record'?selected:'';recordBooth=q?q.booth:staffBooth==='ALL'?'B01':staffBooth;staffNav('record-form')}else if(a==='copy'){if(navigator.clipboard?.writeText)navigator.clipboard.writeText(v).then(()=>toast('주소 복사 완료')).catch(()=>prompt('주소를 복사하세요.',v));else prompt('주소를 복사하세요.',v)}else if(a==='export-json'){download('OSR-RECARE-training.json',JSON.stringify(db,null,2),'application/json')}else if(a==='export-csv'){let rows=[['등록번호','부스','분류','요구내용','우선도','상태','담당','접수일시','수정일시'],...scope(db.requests).map(q=>[q.resident,booth(q.booth).name,q.category,q.detail,q.priority,q.status,q.assignee,q.created,q.updated])];download('OSR-RECARE-requests.csv','\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8')}else if(a==='reset'){if(confirm('현재 브라우저의 모든 훈련 기록을 삭제하고 샘플을 복원할까요?')){db=seed();rid='';persist();toast('샘플 초기화 완료');render()}}});
+document.addEventListener('change',e=>{let t=e.target;if(t.id==='request-booth'){requestBooth=t.value;let cat=t.form.elements.category;cat.innerHTML=options(booth(t.value).items,booth(t.value).items[0])}else if(t.id==='record-booth'){recordBooth=t.value;t.form.elements.category.innerHTML=options(booth(t.value).items,booth(t.value).items[0])}else if(t.id==='booth-filter'){filter=t.value;render()}else if(t.id==='req-filter'){reqFilter=t.value;render()}else if(t.id==='record-request'&&t.value){let q=db.requests.find(x=>x.id===t.value);if(q){linkReq=q.id;recordResident=q.resident;recordBooth=q.booth;render()}}});
+document.addEventListener('input',e=>{if(e.target.id==='search'){search=e.target.value;let pos=e.target.selectionStart;render();let el=$('#search');el.focus();el.setSelectionRange(pos,pos)}});
+document.addEventListener('submit',e=>{e.preventDefault();let f=e.target,d=Object.fromEntries(new FormData(f)),t=f.id;
+if(t==='register-form'){let alias=d.alias.trim();if(!alias)return toast('별칭을 입력하세요.');let r={id:'A-'+String(++db.seq).padStart(4,'0'),alias,group:d.group.trim(),area:d.area,state:'체류',created:now()};db.residents.push(r);log('입소 등록',r.id);if(mode==='resident'){rid=r.id;navigate('home')}else{selected=r.id;staffNav('case')}toast('등록 완료: '+r.id)}
+else if(t==='resident-login'){let x=d.rid.trim().toUpperCase();if(!getResident(x))return toast('등록번호를 확인하세요.');rid=x;navigate('home')}
+else if(t==='request-form'){let resident=mode==='resident'?rid:d.resident;if(!getResident(resident)||!d.detail.trim())return toast('대상자와 요청 내용을 확인하세요.');if(mode==='staff'&&!allowed(d.booth))return toast('현재 훈련 부스 범위를 확인하세요.');let q={id:id(),resident,booth:d.booth,category:d.category,detail:d.detail.trim(),priority:d.priority,status:'접수',assignee:'',created:now(),updated:now()};db.requests.push(q);log('요구사항 접수',resident+' · '+booth(d.booth).name);toast('지원 요청 접수 완료');mode==='resident'?navigate('history'):staffNav('requests')}
+else if(t==='state-form'){let r=getResident(selected);if(!r)return;let before=r.state;r.state=d.state;r.area=d.area;log('체류상태 변경',r.id+' · '+before+' → '+r.state);toast('상태 저장 완료');render()}
+else if(t==='edit-request-form'){let q=db.requests.find(x=>x.id===linkReq);if(!q||!allowed(q.booth))return;if(d.status==='완료'&&!db.records.some(r=>r.request===q.id&&r.kind==='지원'))return toast('연결 지원기록을 먼저 작성하세요.');if(['배정','지원 중','기관 연계'].includes(d.status)&&!d.assignee.trim())return toast('담당자 또는 팀을 입력하세요.');Object.assign(q,{priority:d.priority,status:d.status,assignee:d.assignee.trim(),updated:now()});log('요구사항 상태 변경',q.resident+' · '+q.category+' · '+q.status);toast('처리상태 저장 완료');render()}
+else if(t==='record-form'){let q=db.requests.find(x=>x.id===linkReq||x.id===d.request);let resident=q?q.resident:d.resident,b=q?q.booth:d.booth;if(!getResident(resident)||!allowed(b)||!d.detail.trim())return toast('대상자, 담당 부스, 기록 내용을 확인하세요.');if(q&&((d.resident&&d.resident!==q.resident)||(d.booth&&d.booth!==q.booth)))return toast('연결 요구사항의 대상자와 부스가 일치해야 합니다.');let r={id:id(),resident,booth:b,kind:recordKind,category:d.category,detail:d.detail.trim(),publicNote:d.publicNote.trim(),request:q?q.id:'',actor:staffName,created:now()};db.records.push(r);if(q&&recordKind==='지원'&&d.finish==='yes'){q.status='완료';q.assignee=q.assignee||staffName;q.updated=now()}log(recordKind+'기록 작성',resident+' · '+booth(b).name);toast('기록 저장 완료');if(q){linkReq=q.id;staffNav('edit-request')}else{filter='ALL';staffNav('records')}}
+else if(t==='settings-form'){if(!d.event.trim()||!d.shelter.trim())return toast('훈련명과 대피소명을 입력하세요.');if(d.base){try{if(new URL(d.base).protocol!=='https:')throw Error()}catch{return toast('HTTPS 배포 주소를 입력하세요.')}}Object.assign(db,{event:d.event.trim(),shelter:d.shelter.trim(),base:d.base.trim()});log('훈련 환경 변경',db.event);toast('환경 저장 완료');render()}
+else if(t==='role-form'){staffName=d.name.trim()||'훈련 지원팀';staffBooth=d.booth;filter='ALL';toast('훈련 역할 적용 완료');render()}
+else if(t==='notice-form'){if(!d.title.trim()||!d.body.trim())return toast('제목과 내용을 입력하세요.');db.notices.unshift({id:id(),title:d.title.trim(),body:d.body.trim(),created:now()});log('공지 게시',d.title.trim());toast('공지 게시 완료');render()}});
+function handleHash(){}
+/* V1.1 local training extension */
+const V11='1.1', NEWKEY='osr.recare.training.v1.2';
+function enrich(x){x.version=1;x.extra=x.extra||{};let a=x.extra;for(let k of ['referrals','handoffs','staff','stock','evaluations','incidents','archive'])if(!Array.isArray(a[k]))a[k]=[];a.booths=a.booths||ALL.map(b=>({...b,enabled:true,location:'미지정',team:'',hours:''}));a.scenario=a.scenario||'집중호우';a.start=a.start||'';a.sla=Number(a.sla)||60;a.large=!!a.large;return x}
+// Use a separate storage key so the previous release remains untouched.
+try{const raw=localStorage.getItem(NEWKEY)||localStorage.getItem('osr.recare.training.v1.1.4')||localStorage.getItem('osr.recare.training.v1.1.3')||localStorage.getItem('osr.recare.training.v1.1.2')||localStorage.getItem('osr.recare.training.v1.1.1')||localStorage.getItem('osr.recare.training.v1.1');db=enrich(raw?JSON.parse(raw):db)}catch{db=enrich(seed())}
+function syncBooths(){ALL.splice(0,ALL.length,...db.extra.booths);BOOTHS.splice(0,BOOTHS.length,...ALL.filter(b=>b.id!=='C00'))}
+syncBooths();
+persist=function(){try{localStorage.setItem(NEWKEY,JSON.stringify(db));storageOK=true}catch{storageOK=false;toast('저장 실패 · JSON 백업을 내려받으세요.')}};persist();
+let role='관리자', alertFilter='all', scanTarget='case', qrChoice='register', timerHandle=null;
+try{rid=sessionStorage.getItem('osr-v111-rid')||''}catch{}
+const X=()=>db.extra;
+const field=(t,n,v='',more='')=>`<label><span>${esc(t)}</span><input name="${n}" value="${esc(v)}" ${more}></label>`;
+const sel=(t,n,arr,v='')=>`<label><span>${esc(t)}</span><select name="${n}">${options(arr,v)}</select></label>`;
+const area=(t,n,placeholder='',required=false)=>`<label class="wide"><span>${esc(t)}</span><textarea name="${n}" maxlength="600" placeholder="${esc(placeholder)}" ${required?'required':''}></textarea></label>`;
+const submit=(t='저장')=>`<div class="wide"><button class="primary">${esc(t)}</button></div>`;
+const form=(n,html)=>`<form id="${n}" class="formgrid">${html}</form>`;
+const activeBooths=()=>ALL.filter(b=>b.enabled!==false);
+const pending=()=>db.requests.filter(openReq);
+const overdue=q=>openReq(q)&&Date.now()-new Date(q.created).getTime()>X().sla*60000;
+const ratio=(a,b)=>b?Math.round(a/b*100)+'%':'—';
+const isAdmin=()=>role==='관리자';const canWrite=()=>['관리자','부스 담당자'].includes(role);
+const original={registration,residentHome,residentHistory,requestLine,caseView,editRequest,dashboard,settings,render,requestForm,notices};
+function calmArt(){return `<svg class="welcome-art" viewBox="0 0 240 150" aria-hidden="true"><circle cx="188" cy="37" r="25" fill="#f1c78a"/><path d="M0 110 Q60 63 125 110 T240 100 V150 H0" fill="#dce9d9"/><path d="M0 131 Q75 93 147 130 T240 124 V150 H0" fill="#b9d1bc"/><path d="M73 101 V61 L112 33 151 61 V101 Z" fill="#fff7e9" stroke="#b67b5d" stroke-width="3"/><path d="M65 65 L112 29 159 65" stroke="#a86a50" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="103" y="73" width="18" height="28" rx="3" fill="#d2a47d"/><path d="M179 101 C160 89 160 75 170 75 Q177 75 179 82 Q184 72 192 76 C203 83 191 94 179 101Z" fill="#c47b62"/><path d="M39 105 V69 M39 87 Q19 86 21 74 Q36 74 39 87 M39 91 Q56 74 62 80 Q60 94 39 91" stroke="#6c9272" stroke-width="3" fill="#91b294" stroke-linecap="round"/></svg>`}
+registration=function(){return `<section class="card"><h2>편안하게 등록하세요</h2><p class="muted">훈련용 별칭만 사용합니다. 가족은 각각 별도의 인식번호가 발급됩니다.</p>${form('family-form',field('대표 별칭 (필수)','alias','','required maxlength="35"')+field('기존 세대코드 (선택)','group','','maxlength="20"')+sel('생활구역','area',['미배정','A구역','B구역','C구역'],'미배정')+area('동반 가족 별칭 (한 줄에 한 명)','members','훈련 가족 2\n훈련 가족 3')+`<div class="wide">${note('긴급 위험 시 등록보다 현장 안전요원 또는 119 연락이 우선입니다.','urgent')}</div>`+submit('등록 완료'))}${btn('돌아가기',mode==='staff'?'staff-nav':'nav',mode==='staff'?'residents':'home')}</section>`};
+boothsUI=function(){return `<div class="booths">${activeBooths().map(b=>`<button class="booth" data-act="new-request" data-val="${esc(b.id)}"><span class="symbol">${b.icon}</span><b>${esc(b.name)}</b><small>${esc(b.items.slice(0,3).join(' · '))}</small><small class="boothloc">${esc(b.location||'위치 미지정')}</small></button>`).join('')}</div>`};
+residentHome=function(){let r=getResident(rid);let top=`<section class="card welcome"><div><span class="tag">함께하는 안전한 회복</span><h2>${r?esc(r.alias)+'님, 무엇을 도와드릴까요?':'안전한 곳에 오셨습니다.'}</h2><p>필요한 도움을 편하게 요청하세요.<br>${esc(db.shelter)} · ${esc(db.event)}</p></div>${calmArt()}</section>`;let tools=`<div class="flex quickbar">${btn('대피소 생활 안내','nav','guide')}${btn('공지사항','nav','notices')}${btn(X().large?'기본 글씨':'큰 글씨','x-large')}</div>`;if(!r)return `<div class="residentwrap">${top}<section class="card"><h3>처음 방문하셨나요?</h3>${btn('신규·가족 등록','nav','register','primary widebtn')}<hr><form id="resident-login"><label><span>이미 등록하신 분 · 훈련 등록번호</span><input name="rid" required placeholder="A-0001"></label><p class="callout">가상 번호 A-0001 ~ A-0003 · 인증 없음</p><button class="widebtn">등록정보 열기</button></form></section>${tools}${card('어떤 도움을 받을 수 있나요?',`<div class="booths">${activeBooths().map(b=>`<div class="booth"><span class="symbol">${b.icon}</span><b>${esc(b.name)}</b><small>${esc(b.items.join(' · '))}</small></div>`).join('')}</div>`)}${note('긴급상황: 현장 지원팀 또는 119에 직접 연락하세요.','urgent')}</div>`;let q=db.requests.filter(q=>q.resident===rid);return `<div class="residentwrap">${top}${card('나의 대피소 생활',`<div class="flex between"><div><b>${esc(r.id)} · ${esc(r.area)}</b><p>${esc(r.state)} · ${esc(r.group)}</p></div>${btn('나의 QR 인식표','nav','identity','primary')}</div><div class="grid">${stat(q.filter(openReq).length,'진행 중')}${stat(q.filter(q=>q.status==='완료'&&!q.cancelled).length,'지원 완료')}</div><div class="flex quickbar">${btn('내 지원내역','nav','history','primary')}${btn('나의 가족','nav','family')}${btn('외출·퇴소 요청','x-exit')}${btn('등록자 전환','logout')}</div>`)}${tools}${card('필요한 지원을 선택하세요',boothsUI())}${note('긴급 위험은 온라인 요청을 기다리지 말고 현장 지원팀 또는 119에 연락하세요.','urgent')}</div>`};
+notices=function(){return `<div class="residentwrap">${mode==='resident'?btn('← 홈','nav','home','small'):''}${card('공지사항',db.notices.map(n=>`<div class="record"><b>${esc(n.title)}</b><small> · ${time(n.created)}</small><p>${esc(n.body)}</p></div>`).join('')||empty())}</div>`};
+function guide(){return `<div class="residentwrap">${btn('← 홈','nav','home','small')}${card('대피소 생활 안내',`<p>운영지원 부스에서 급식·식수·화장실·휴식공간·이동을 안내받을 수 있습니다.</p>${activeBooths().map(b=>`<div class="record"><b>${b.icon} ${esc(b.name)}</b><p>${esc(b.location||'위치 미지정')} · ${esc(b.hours||'운영시간 현장 문의')}</p><small>${esc(b.items.join(' · '))}</small></div>`).join('')}`)}${note('현장 안내가 우선이며 긴급상황은 119에 연락하세요.','urgent')}</div>`}
+function family(){let r=getResident(rid);if(!r)return residentHome();return card('나의 세대 · 훈련용',`<p class="muted">개인별 번호만 표시합니다. 다른 가족의 상담·지원 내용은 표시하지 않습니다.</p>${db.residents.filter(x=>x.group===r.group).map(x=>`<div class="record"><b>${esc(x.alias)}</b> · ${esc(x.id)}</div>`).join('')}${btn('← 홈','nav','home')}`)}
+requestLine=function(q,staff=false){let base=original.requestLine(q,staff);let extra=staff?(overdue(q)?pill('목표시간 초과','warn'):'')+(!q.assignee&&openReq(q)?pill('미배정','warn'):''):q.status==='완료'?`<div class="flex">${q.feedback?pill(q.feedback,'good'):btn('해결 확인','x-confirm',q.id,'small')}${btn('추가 지원 요청','x-reopen',q.id,'small')}</div>`:'';return base.replace(/<\/div>$/,extra+'</div>')};
+residentHistory=function(){return original.residentHistory()+card('안내','<p>완료된 요청은 해결 확인 또는 추가 지원 요청으로 이어갈 수 있습니다.</p>')};
+requestForm=function(){return original.requestForm().replace('요청 내용 (가상 상황)','요청 내용 (가상 상황)').replace('required maxlength="400"','maxlength="400"')};
+function alerts(){let qs=scope(pending()).filter(q=>alertFilter==='urgent'?q.priority==='긴급':alertFilter==='unassigned'?!q.assignee:alertFilter==='late'?overdue(q):alertFilter==='exit'?['퇴소','타 대피소 이동'].includes(getResident(q.resident)?.state):true);return card('통합 알림센터',`<div class="flex">${[['all','전체'],['urgent','긴급'],['unassigned','미배정'],['late','목표시간 초과'],['exit','퇴소·이동 미해결']].map(([v,t])=>btn(t,'x-alert',v,alertFilter===v?'primary':'small')).join('')}</div>${qs.map(q=>requestLine(q,true)).join('')||empty('해당 사항 없음')}`)}
+dashboard=function(){let qs=scope(pending());return `<div class="flex quickbar">${btn('나의 부스 업무','staff-nav','booth','primary')}${btn('통합 알림','staff-nav','alerts')}${btn('상황판 전체화면','x-wall')}${btn('역할 설정','staff-nav','settings')}</div>${original.dashboard()}<div class="grid">${stat(qs.filter(q=>!q.assignee).length,'담당 미배정')}${stat(qs.filter(overdue).length,'목표시간 초과')}${stat(X().referrals.filter(x=>x.status!=='완료').length,'미완료 연계')}</div>${alerts()}`};
+function boothWork(){return card(staffBooth==='ALL'?'전체 지원팀 · 빠른 업무':booth(staffBooth).name+' · 전용 업무',`<div class="grid">${stat(scope(pending()).length,'미해결')}${stat(scope(pending()).filter(q=>q.priority==='긴급').length,'긴급')}</div><div class="flex quickbar">${btn('등록번호·QR 확인','staff-nav','scan','primary')}${btn('통합 지원기록','x-quick')}${btn('부스 간 연계','staff-nav','referrals')}${btn('교대근무 인계','staff-nav','handoff')}</div>${scope(pending()).map(q=>requestLine(q,true)).join('')||empty()}`)}
+caseView=function(){let r=getResident(selected);if(!r)return original.caseView();let qs=scope(db.requests.filter(q=>q.resident===r.id)),rs=scope(db.records.filter(q=>q.resident===r.id));return card('개인별 통합 지원카드',`<h2>${esc(r.id)} · ${esc(r.alias)}</h2><p>${esc(r.group)} · ${esc(r.state)} · ${esc(r.area)}</p><div class="grid">${stat(rs.filter(x=>x.kind==='상담').length,'상담')}${stat(rs.filter(x=>x.kind==='지원').length,'지원')}${stat(qs.filter(openReq).length,'미해결')}</div><div class="flex quickbar">${btn('원스톱 기록','x-quick',r.id,'primary')}${btn('부스 간 연계','x-referral',r.id)}${btn('역할카드 인쇄','x-print-card',r.id)}</div><div class="grid">${ALL.filter(b=>allowed(b.id)).map(b=>`<div class="stat"><small>${esc(b.name)}</small><b>${qs.some(q=>q.booth===b.id&&openReq(q))?'지원 진행':qs.some(q=>q.booth===b.id)||rs.some(q=>q.booth===b.id)?'이용 기록':'미이용'}</b></div>`).join('')}</div>`)+original.caseView()};
+editRequest=function(){let q=db.requests.find(x=>x.id===linkReq);return q?card('빠른 업무',`<div class="flex">${btn('원스톱 통합기록','x-quick-linked',q.id,'primary')}${btn('타 부스 연계','x-referral',q.resident)}</div>`)+original.editRequest():original.editRequest()};
+let quickPid='',quickQ='',quickB='B01',referPid='';
+function quickForm(){let q=db.requests.find(x=>x.id===quickQ);let b=booth(q?.booth||quickB);return card('원스톱 통합 지원기록',form('quick-form',`<label class="wide"><span>대상자</span><select name="resident" required ${q?'disabled':''}>${ropts(q?.resident||quickPid)}</select></label><label><span>부스</span><select name="booth" id="quick-booth" ${q?'disabled':''}>${(q?[b]:activeBooths().filter(b=>allowed(b.id))).map(x=>`<option value="${esc(x.id)}" ${x.id===b.id?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label>${sel('기록 유형','kind',['상담','지원','요구사항'],'지원')}<div class="wide"><span class="tag">지원 항목 (복수 선택)</span><div id="quick-items" class="checkgrid">${quickChecks(b)}</div></div>${area('내부 기록 (선택)','detail','훈련용 특이사항')}${area('이재민 공개 안내 (선택)','publicNote','민감정보 제외')}${sel('처리 결과','result',['지원 완료','지속 지원','타 부스 연계','외부기관 연계'],'지원 완료')}${submit('기록 저장')}`.replace(/`$/,''))) }
+function quickChecks(b){return b.items.map(s=>`<label class="check"><input type="checkbox" name="items" value="${esc(s)}">${esc(s)}</label>`).join('')}
+function referralView(){return card('부스 간 연계',form('referral-form',`<label class="wide"><span>대상자</span><select name="resident" required>${ropts(referPid)}</select></label><label><span>보내는 부스</span><select name="from">${bopts(staffBooth==='ALL'?'B01':staffBooth)}</select></label><label><span>받는 부스</span><select name="to">${bopts('B05')}</select></label>${area('연계 사유 · 최소 정보','detail','필요한 후속지원만 기록',true)}${submit('연계 요청')}`))+card('연계 접수 · 수락 · 완료',X().referrals.filter(r=>staffBooth==='ALL'||[r.from,r.to].includes(staffBooth)).map(r=>`<div class="record"><b>${esc(r.resident)} · ${esc(booth(r.from).name)} → ${esc(booth(r.to).name)}</b> ${status(r.status)}<p>${esc(r.detail)}</p><small>${time(r.created)}</small><div class="flex">${r.status==='접수'&&allowed(r.to)?btn('수락','x-accept',r.id,'small'):''}${r.status==='수락'&&allowed(r.to)?btn('연계 완료','x-ref-done',r.id,'small'):''}</div></div>`).join('')||empty())}
+function handoffPlus(){return card('교대근무 인계 확인',form('handoff-form',field('인계자','from',staffName,'required')+field('인수자','to','','required')+area('인계사항','detail','미해결 요구 및 특이사항',true)+submit('인계 등록'))+X().handoffs.map(h=>`<div class="record"><b>${esc(h.from)} → ${esc(h.to)}</b> ${pill(h.done?'인수 확인':'확인 대기',h.done?'good':'warn')}<p>${esc(h.detail)}</p><small>${h.requests.length}건의 미해결 요청 · ${time(h.created)}</small>${h.done?'':btn('인수 확인','x-handoff',h.id,'small')}</div>`).join(''))+handoff()}
+function configPlus(){return original.settings()+card('훈련 역할 선택 · 보안 인증 아님',form('x-role-form',sel('화면 역할','role',['관리자','부스 담당자','옵저버','평가위원'],role)+field('담당자 별칭','name',staffName,'required')+`<label><span>업무 부스</span><select name="booth">${bopts(staffBooth,true)}</select></label>`+submit('역할 적용')))+card('부스·운영환경 설정',form('booth-add',field('새 부스명','name','','required maxlength="40"')+field('지원 항목 (쉼표 구분)','items','','required')+submit('부스 추가'))+ALL.map(b=>`<details class="record"><summary>${esc(b.name)} · ${b.enabled===false?'중지':'운영'}</summary>${form('booth-update',`<input type="hidden" name="id" value="${esc(b.id)}">`+field('부스명','name',b.name,'required')+field('담당기관','team',b.team||'')+field('위치','location',b.location||'')+field('운영시간','hours',b.hours||'')+field('지원항목 (쉼표 구분)','items',b.items.join(','),'required')+sel('운영 상태','enabled',['운영','중지'],b.enabled===false?'중지':'운영')+submit('변경 저장'))}</details>`).join(''))+card('재난·대피소 훈련 환경',`<p class="muted">새 환경을 만들면 현재 데이터는 별도 JSON 백업 후 교체합니다. 동시 운영 서버 기능은 아닙니다.</p>${form('event-new',field('훈련명','event','','required')+field('대피소명','shelter','','required')+sel('재난 유형','scenario',['집중호우','산불','지진','화재','태풍','기타'])+submit('새 훈련 환경 만들기'))}`)+card('데이터 백업·복원',`<p>복원 전 구조, 참조 관계, 중복 ID를 검사합니다. 현재 자료는 먼저 백업하세요.</p><input id="restore-file" type="file" accept=".json,application/json">${btn('선택 파일 검증 및 복원','x-restore','','primary')}`)}
+function metrics(){let q=db.requests,r=X().referrals,h=X().handoffs;return [['등록 인원',db.residents.length],['현재 체류',db.residents.filter(r=>r.state==='체류').length],['요구사항 처리율',ratio(q.filter(x=>x.status==='완료'&&!x.cancelled).length,q.length)],['담당 배정률',ratio(q.filter(x=>x.assignee).length,q.length)],['연계 완료율',ratio(r.filter(x=>x.status==='완료').length,r.length)],['인계 확인율',ratio(h.filter(x=>x.done).length,h.length)],['목표시간 초과',pending().filter(overdue).length],['퇴소·이동 미해결',pending().filter(x=>['퇴소','타 대피소 이동'].includes(getResident(x.resident)?.state)).length]]}
+function reports(){return card('일일 상황보고 · 훈련 결과',`<p>${esc(db.event)} · ${esc(db.shelter)} · ${time(now())}</p><div class="grid">${metrics().map(([t,v])=>stat(v,t)).join('')}</div><h3 style="margin-top:18px">부스별 집계</h3><div class="tablewrap"><table><tr><th>부스</th><th>접수</th><th>완료</th><th>미해결</th></tr>${ALL.map(b=>{let a=db.requests.filter(q=>q.booth===b.id);return `<tr><td>${esc(b.name)}</td><td>${a.length}</td><td>${a.filter(q=>q.status==='완료'&&!q.cancelled).length}</td><td>${a.filter(openReq).length}</td></tr>`}).join('')}</table></div><div class="flex quickbar">${btn('상황보고 CSV','x-report-csv')}${btn('인쇄 / PDF 저장','x-print')}${btn('요구사항 CSV','export-csv')}</div><p class="muted">시간 기반 등록·기록 소요시간과 지원 누락률은 별도 현장 관찰이 필요합니다.</p>`)+card('디브리핑 · AAR',X().evaluations.map(e=>`<div class="record"><b>${esc(e.title)}</b><p>${esc(e.detail)}</p><small>개선과제: ${esc(e.action)} · ${esc(e.owner)}</small></div>`).join('')||empty())}
+function scenario(){return card('훈련 시나리오 및 가상 이재민',form('scenario-form',sel('재난 유형','scenario',['집중호우','산불','지진','화재','태풍','기타'],X().scenario)+field('요청 목표시간 (분)','sla',X().sla,'type="number" min="1" max="1440" required')+submit('시나리오 설정'))+form('generate-form',sel('추가 가상 이재민','count',['10','30','50','100','200'],'30')+submit('가상 사례 일괄 생성'))+`<p class="muted">기존 기록에 추가됩니다. 가상 요구와 역할카드를 함께 생성합니다.</p><div class="flex">${btn(X().start?'훈련 타이머 재시작':'훈련 타이머 시작','x-start')}${btn('타이머 종료','x-stop')}${btn('역할카드 CSV','x-role-csv')}</div><p id="train-clock">${X().start?'훈련 진행 중':'훈련 대기'}</p>`)+card('돌발상황 기록',form('incident-form',field('상황 제목','title','','required')+area('상황 내용','detail','예: 구호물품 부족, 통신 장애',true)+submit('상황 부여'))+X().incidents.map(i=>`<div class="record"><b>${esc(i.title)}</b><p>${esc(i.detail)}</p><small>${time(i.created)}</small></div>`).join(''))+evaluation()}
+function evaluation(){return card('평가위원 · AAR 기록',form('evaluation-form',field('평가 항목','title','','required')+sel('평가 결과','grade',['우수','보통','개선 필요'],'보통')+area('관찰 내용','detail','훈련에서 관찰한 사실',true)+field('개선과제','action','','required')+field('담당·기한','owner','','required')+submit('평가 기록 저장'))+X().evaluations.map(e=>`<div class="record"><b>${esc(e.title)} · ${esc(e.grade)}</b><p>${esc(e.detail)}</p><small>${esc(e.action)} · ${esc(e.owner)}</small></div>`).join(''))}
+function resources(){return card('구호자원 및 지원인력',form('stock-form',field('물품명','name','','required')+field('수량 (+입고 / -출고)','qty','','type="number" required')+submit('입출고 기록'))+Object.entries(X().stock.reduce((a,x)=>(a[x.name]=(a[x.name]||0)+x.qty,a),Object.create(null))).map(([n,q])=>`<div class="record"><b>${esc(n)}</b> · ${q}개</div>`).join(''))+card('지원인력 배치 (훈련용)',form('staff-form',field('담당자 별칭','name','','required')+`<label><span>부스</span><select name="booth">${bopts('C00')}</select></label>`+field('근무조·시간','shift','','required')+submit('배치 등록'))+X().staff.map(s=>`<div class="record"><b>${esc(s.name)}</b> · ${esc(booth(s.booth).name)} · ${esc(s.shift)}</div>`).join(''))}
+function qrValue(){let u=registrationURL();if(qrChoice==='register')return u; if(ALL.some(b=>b.id===qrChoice))return u?u.replace(/#.*$/,'')+'#booth='+encodeURIComponent(qrChoice):'';if(qrChoice==='staff')return u?u.replace(/#.*$/,'')+'#staff':'';return ''}
+function scanPage(){return card('등록번호 / QR 확인',form('scan-form',field('등록번호 또는 QR 스캐너 입력','code','','required placeholder="A-0001"')+submit('개인 지원카드 열기'))+`<p class="muted">스마트폰 NFC 인식표 또는 외부 QR 스캐너에서 읽은 등록번호를 입력할 수 있습니다. 카메라 인식은 지원 브라우저에서만 제공됩니다.</p>${btn('카메라 QR 스캔','x-camera')}${btn('카메라 종료','x-camera-stop')}<video id="scan-video" playsinline muted style="width:100%;max-width:360px;display:none"></video>`)+card('NFC · QR 안내판 제작',`<label><span>태그 유형</span><select id="qr-choice"><option value="register">대피소 등록</option>${activeBooths().map(b=>`<option value="${esc(b.id)}" ${qrChoice===b.id?'selected':''}>${esc(b.name)}</option>`).join('')}<option value="staff" ${qrChoice==='staff'?'selected':''}>지원팀 접속</option></select></label>${qrValue()?`<div id="v11-qr" class="qr"></div><p class="mono">${esc(qrValue())}</p>${btn('NFC 주소 복사','copy',qrValue(),'primary')}${btn('안내판 인쇄','x-print')}`:note('환경 설정에서 HTTPS 배포 주소를 입력하세요.')}`)}
+let cameraStream=null,cameraLoop=null;function stopCamera(){if(cameraLoop)clearInterval(cameraLoop);cameraLoop=null;cameraStream?.getTracks().forEach(t=>t.stop());cameraStream=null}
+async function startCamera(){if(!('BarcodeDetector' in window)||!navigator.mediaDevices?.getUserMedia)return toast('이 브라우저는 카메라 QR 인식을 지원하지 않습니다. 수동 입력을 이용하세요.');try{stopCamera();let video=$('#scan-video');cameraStream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'environment'}});video.srcObject=cameraStream;video.style.display='block';await video.play();let detector=new BarcodeDetector({formats:['qr_code']});cameraLoop=setInterval(async()=>{try{let a=await detector.detect(video);if(a.length){stopCamera();openScan(a[0].rawValue)}}catch{}},500)}catch{stopCamera();toast('카메라 접근 실패 · 수동 입력을 이용하세요.')}}
+function openScan(v){let s=String(v).trim().toUpperCase();if(!getResident(s))return toast('훈련 등록번호를 확인하세요.');selected=s;staffNav('case')}
+function wall(){return `<section class="card hero"><h2>${esc(db.event)} · 통합 상황판</h2><p>${esc(db.shelter)} · 개인 정보 없는 집계 화면</p></section>${card('운영 현황',`<div class="grid wallgrid">${metrics().map(([t,v])=>stat(v,t)).join('')}</div><div class="flex quickbar">${btn('상황판 종료','x-wall-exit')}</div>`)}${card('전문부스별 미해결 요청',`<div class="grid">${ALL.map(b=>stat(pending().filter(q=>q.booth===b.id).length,b.name)).join('')}</div>`)}`}
+let wallMode=false;
+const menus=[['dash','통합 상황관리'],['booth','나의 부스 업무'],['alerts','통합 알림'],['scan','NFC·QR 인식'],['residents','이재민·세대 관리'],['pets','반려동물 관리'],['requests','요구사항 관리'],['quick','통합 지원기록'],['consult','상담기록'],['support','지원기록'],['referrals','전문부스 연계'],['resources','자원·인력 관리'],['handoff','교대근무 인계'],['notice','대피소 공지'],['scenario','훈련·평가'],['reports','통계·보고서'],['settings','환경·권한·백업']];
+render=function(){stopCamera();document.body.classList.toggle('large-text',X().large);document.body.classList.toggle('wall-mode',wallMode);$('#tab-res').classList.toggle('on',mode==='resident');$('#tab-staff').classList.toggle('on',mode==='staff');let html='';if(mode==='resident'){if(!getResident(rid)&&!['register','home','guide','notices'].includes(page))page='home';html=page==='guide'?guide():page==='family'?family():page==='register'?`<div class="residentwrap">${registration()}</div>`:page==='request'?requestForm():page==='history'?residentHistory():page==='identity'?identity():page==='notices'?notices():residentHome();try{sessionStorage.setItem('osr-v111-rid',rid)}catch{}}else{if(wallMode)html=wall();else if(role==='옵저버'||role==='평가위원'){html=card('훈련용 '+role,`<p>개인별 기록이 없는 통계 화면입니다. 실제 인증이 아닙니다.</p>${btn('역할 변경','x-role-reset')}`)+wall()+(role==='평가위원'?evaluation():'')}else{let views={inbox:()=>'',daily:()=>'',search12:()=>'',safety12:()=>'',omissions12:()=>'',allocation:operationsPage,supply:supplyPage,callboard:callboard,dash:dashboard,booth:boothWork,alerts,scan:scanPage,residents,pets:petStaffPage,case:caseView,register:registration,requests,request:requestForm,'edit-request':editRequest,records,'record-form':recordForm,quick:quickForm,referrals:referralView,resources,handoff:handoffPlus,notice:noticeAdmin,scenario,reports,settings:configPlus};let view=views[staffPage]||dashboard;html=`<div class="layout"><nav class="side" aria-label="지원팀 메뉴"><div class="navlabel">${esc(role)} · ${esc(staffBooth==='ALL'?'전체 부스':booth(staffBooth).name)}</div>${menus.map(([p,t])=>btn(t,'staff-nav',p,(p===staffPage||(staffPage==='records'&&p===(recordKind==='상담'?'consult':'support')))?'on':'')).join('')}</nav><div>${view()}</div></div>`}}$('#app').innerHTML=html;if(mode==='resident'&&page==='identity')qrDraw('#resident-qr',rid);if(mode==='staff'&&staffPage==='settings')qrDraw('#entry-qr',registrationURL());if(mode==='staff'&&staffPage==='scan')qrDraw('#v11-qr',qrValue());if(!storageOK)$('#app').insertAdjacentHTML('afterbegin',note('브라우저 저장 제한 · 데이터 백업을 권장합니다.','urgent'))};
+function addResident(alias,group,area){let r={id:'A-'+String(++db.seq).padStart(4,'0'),alias,group,area,state:'체류',created:now()};db.residents.push(r);return r}
+function addRequest(r,b,c,d,p='일반'){let q={id:id(),resident:r,booth:b,category:c,detail:d,priority:p,status:'접수',assignee:'',created:now(),updated:now()};db.requests.push(q);return q}
+function validBackup(x){if(!x||x.version!==1||!Number.isSafeInteger(x.seq)||x.seq<0||typeof x.event!=='string'||typeof x.shelter!=='string'||!['residents','requests','records','notices','logs'].every(k=>Array.isArray(x[k]))||x.residents.length>50000)return false;let unique=a=>a.every(y=>y&&typeof y.id==='string')&&new Set(a.map(y=>y.id)).size===a.length;let str=(o,ks)=>ks.every(k=>typeof o[k]==='string');if(!['residents','requests','records','notices','logs'].every(k=>unique(x[k])))return false;let rr=new Set(x.residents.map(r=>r.id)),qq=new Set(x.requests.map(q=>q.id));let bs=x.extra?.booths||ALL;if(!Array.isArray(bs)||!unique(bs)||!bs.every(b=>str(b,['id','name','icon'])&&Array.isArray(b.items)&&b.items.length&&b.items.every(i=>typeof i==='string')))return false;let bb=new Set(bs.map(b=>b.id));if(!bb.has('C00')||!['B01','B02','B03','B04','B05','B06','B07'].every(k=>bb.has(k)))return false;if(x.extra){for(let k of ['referrals','handoffs','staff','stock','evaluations','incidents','archive'])if(x.extra[k]!==undefined&&(!Array.isArray(x.extra[k])||!unique(x.extra[k])))return false;if((x.extra.referrals||[]).some(r=>!rr.has(r.resident)||!bb.has(r.from)||!bb.has(r.to)||!str(r,['detail','status','created'])||!['접수','수락','완료'].includes(r.status)||r.request&&!qq.has(r.request)))return false;if((x.extra.handoffs||[]).some(r=>!str(r,['from','to','detail','created'])||!Array.isArray(r.requests)||!r.requests.every(q=>qq.has(q))))return false;if((x.extra.stock||[]).some(r=>typeof r.name!=='string'||!Number.isSafeInteger(r.qty)))return false;if((x.extra.evaluations||[]).some(r=>!str(r,['title','grade','detail','action','owner','created'])))return false;if((x.extra.incidents||[]).some(r=>!str(r,['title','detail','created'])))return false;if((x.extra.staff||[]).some(r=>!str(r,['name','shift','booth'])||!bb.has(r.booth)))return false;}let max=Math.max(0,...x.residents.map(r=>Number(r.id.replace(/^A-/,''))||0));return x.seq>=max&&x.residents.every(r=>str(r,['alias','group','area','state','created']))&&x.requests.every(q=>str(q,['resident','booth','category','detail','priority','status','assignee','created','updated'])&&rr.has(q.resident)&&bb.has(q.booth)&&STATUS.includes(q.status)&&PRIORITY.includes(q.priority))&&x.records.every(r=>str(r,['resident','booth','kind','category','detail','publicNote','request','actor','created'])&&rr.has(r.resident)&&bb.has(r.booth)&&(!r.request||qq.has(r.request)))&&x.notices.every(n=>str(n,['title','body','created']))&&x.logs.every(l=>str(l,['action','note','actor','created']))}
+async function restore(){let f=$('#restore-file')?.files[0];if(!f)return toast('JSON 파일을 선택하세요.');if(f.size>20*1024*1024)return toast('20MB 이하 백업만 지원합니다.');try{let x=JSON.parse(await f.text());if(!validBackup(x))throw Error();if(!confirm('검증 완료. 현재 훈련자료를 교체하시겠습니까?'))return;db=enrich(x);syncBooths();rid='';log('백업 복원','검증된 훈련 백업');render();toast('복원 완료')}catch{toast('복원 거부: 백업 구조 또는 참조 관계 오류')}}
+const csv=(name,rows)=>download(name,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8');
+function printCard(r){if(!r)return;let w=window.open('','_blank');if(!w)return toast('팝업 차단 · 역할카드 CSV를 사용하세요.');w.document.write(`<meta charset="utf-8"><title>OSR 역할카드</title><style>body{font:18px sans-serif;padding:40px}h1{color:#496b54}</style><h1>OSR RE:CARE · 훈련 역할카드</h1><h2>${esc(r.id)} · ${esc(r.alias)}</h2><p>${esc(db.event)} / ${esc(r.group)}</p><p>${esc(db.requests.filter(q=>q.resident===r.id).map(q=>booth(q.booth).name+' : '+q.detail).join(' / ')||'일반 대피소 이용')}</p>`);w.document.close();w.print()}
+document.addEventListener('click',e=>{let b=e.target.closest('[data-act]');if(!b)return;let a=b.dataset.act,v=b.dataset.val;if(!a.startsWith('x-')){if(a==='staff-nav'&&v==='quick'){quickQ='';quickPid='';quickB=staffBooth==='ALL'?'B01':staffBooth;}if(a==='mode'){wallMode=false;if(v==='staff'&&role==='부스 담당자'){e.stopImmediatePropagation();mode='staff';staffNav('booth');return}}if(a==='reset'){e.stopImmediatePropagation();if(confirm('현재 훈련 기록을 초기화할까요?')){db=enrich(seed());syncBooths();rid='';persist();render()}return}return}e.stopImmediatePropagation();let q=db.requests.find(x=>x.id===v);if(a==='x-large'){X().large=!X().large;persist();render()}else if(a==='x-exit'){requestBooth='C00';navigate('request');let f=$('#request-form');if(f){f.elements.category.value='입·퇴소';f.elements.detail.placeholder='외출·귀가·퇴소 요청 내용을 입력하세요.'}}else if(a==='x-confirm'&&q&&q.resident===rid){q.feedback='해결 확인';log('이재민 해결 확인',q.id);render()}else if(a==='x-reopen'&&q&&q.resident===rid){if(confirm('같은 지원에 대한 추가 요청을 접수할까요?')){let n=addRequest(rid,q.booth,q.category,'후속 요청: '+q.detail);n.previous=q.id;log('후속 요청',n.id);render()}}else if(a==='x-alert'){alertFilter=v;staffNav('alerts')}else if(a==='x-wall'){wallMode=true;render();document.documentElement.requestFullscreen?.().catch(()=>{})}else if(a==='x-wall-exit'){wallMode=false;if(document.fullscreenElement)document.exitFullscreen?.().catch(()=>{});render()}else if(a==='x-role-reset'){role='관리자';staffBooth='ALL';staffNav('settings')}else if(a==='x-quick'||a==='x-quick-linked'){quickQ=a==='x-quick-linked'?v:'';quickPid=quickQ?(q?.resident||''):v;quickB=q?.booth||(staffBooth==='ALL'?'B01':staffBooth);staffNav('quick')}else if(a==='x-referral'){referPid=v;staffNav('referrals')}else if(a==='x-accept'||a==='x-ref-done'){let r=X().referrals.find(x=>x.id===v);if(r&&allowed(r.to)){if(a==='x-accept'&&r.status==='접수'){r.status='수락';r.accepted=now();let q=addRequest(r.resident,r.to,booth(r.to).items[0],r.detail,'우선');q.referral=r.id;r.request=q.id}else if(a==='x-ref-done'&&r.status==='수락'){if(db.requests.find(x=>x.id===r.request)?.status!=='완료')return toast('연계된 지원요청을 먼저 완료하세요.');r.status='완료';r.completed=now()}log('부스 연계 '+r.status,r.id);render()}}else if(a==='x-handoff'){let h=X().handoffs.find(x=>x.id===v);if(h){h.done=true;h.confirmed=now();log('인수 확인',h.id);render()}}else if(a==='x-restore')restore();else if(a==='x-camera')startCamera();else if(a==='x-camera-stop')stopCamera();else if(a==='x-start'){X().start=now();log('훈련 시작',db.event);render()}else if(a==='x-stop'){X().start='';log('훈련 종료',db.event);render()}else if(a==='x-print')window.print();else if(a==='x-print-card')printCard(getResident(v));else if(a==='x-report-csv')csv('OSR-상황보고.csv',[['재난',db.event],['대피소',db.shelter],['집계시각',now()],['지표','값'],...metrics(),['부스','전체','완료','미해결'],...ALL.map(b=>{let a=db.requests.filter(q=>q.booth===b.id);return [b.name,a.length,a.filter(q=>q.status==='완료'&&!q.cancelled).length,a.filter(openReq).length]})]);else if(a==='x-role-csv')csv('OSR-역할카드.csv',[['번호','별칭','세대','가상 요구'],...db.residents.map(r=>[r.id,r.alias,r.group,db.requests.filter(q=>q.resident===r.id).map(q=>booth(q.booth).name+': '+q.detail).join(' / ')])])},true);
+document.addEventListener('change',e=>{let t=e.target;if(t.id==='quick-booth'){quickB=t.value;$('#quick-items').innerHTML=quickChecks(booth(t.value))}else if(t.id==='qr-choice'){qrChoice=t.value;render()}},true);
+const customForms=new Set(['family-form','quick-form','referral-form','handoff-form','x-role-form','booth-add','booth-update','event-new','scenario-form','generate-form','incident-form','evaluation-form','stock-form','staff-form','scan-form','request-form']);
+document.addEventListener('submit',e=>{let f=e.target,t=f.id;if(!customForms.has(t))return;e.preventDefault();e.stopImmediatePropagation();let fd=new FormData(f),d=Object.fromEntries(fd),trim=s=>String(s||'').trim();if(t==='family-form'){let a=trim(d.alias),members=trim(d.members).split(/\n+/).map(trim).filter(Boolean);if(!a||members.length>29||members.some(x=>x.length>35))return toast('대표 및 가족 별칭을 확인하세요 (최대 30명).');let g=trim(d.group)||'H-'+id().slice(0,8);if(new Set([a,...members]).size!==members.length+1)return toast('가족 별칭을 구분해 주세요.');if(db.residents.some(x=>x.group===g&&[a,...members].includes(x.alias)))return toast('같은 세대에 이미 등록된 별칭이 있습니다.');let r=addResident(a,g,d.area);members.forEach(n=>addResident(n,g,d.area));log('세대 등록',g+' · '+(members.length+1)+'명');if(mode==='resident'){rid=r.id;navigate(location.hash.startsWith('#booth=')?'request':'home')}else{selected=r.id;staffNav('case')}toast('등록 완료: '+r.id);return}if(t==='request-form'){let r=mode==='resident'?rid:d.resident,b=booth(d.booth);if(!getResident(r)||b.enabled===false||(mode==='staff'&&!allowed(b.id)))return toast('대상자 또는 부스를 확인하세요.');let q=addRequest(r,b.id,d.category,trim(d.detail)||d.category+' 지원 요청',d.priority);log('요구사항 접수',q.id);mode==='resident'?navigate('history'):staffNav('requests');toast('지원 요청 접수 완료');return}if(t==='quick-form'){let q=db.requests.find(x=>x.id===quickQ),r=q?.resident||d.resident,b=q?.booth||d.booth,items=fd.getAll('items'),detail=[items.join(' · '),trim(d.detail)].filter(Boolean).join('\n');if(!getResident(r)||!allowed(b)||!detail)return toast('대상자와 기록 내용을 확인하세요.');if(d.kind==='요구사항'){q=addRequest(r,b,items[0]||booth(b).items[0],detail)}else{if(!q&&d.result!=='지원 완료')q=addRequest(r,b,items[0]||booth(b).items[0],detail);db.records.push({id:id(),resident:r,booth:b,kind:d.kind,category:items.join(' · ')||booth(b).items[0],detail,publicNote:trim(d.publicNote),request:q?.id||'',actor:staffName,created:now()});if(q){q.assignee=q.assignee||staffName;if(d.kind==='지원'&&d.result==='지원 완료')q.status='완료';else if(d.result==='외부기관 연계')q.status='기관 연계';else q.status='지원 중';q.updated=now()}}log('통합기록 '+d.kind,r);if(d.result==='타 부스 연계'){referPid=r;staffNav('referrals')}else{selected=r;staffNav('case')}toast('통합 기록 저장 완료');return}if(t==='referral-form'){if(!getResident(d.resident)||d.from===d.to||!allowed(d.from)||!trim(d.detail)||booth(d.to).enabled===false)return toast('연계 대상 및 부스를 확인하세요.');X().referrals.push({id:id(),resident:d.resident,from:d.from,to:d.to,detail:trim(d.detail),status:'접수',created:now()});log('부스 연계 요청',d.resident)}else if(t==='handoff-form'){X().handoffs.unshift({id:id(),from:trim(d.from),to:trim(d.to),detail:trim(d.detail),requests:scope(pending()).map(q=>q.id),done:false,created:now()});log('교대 인계 등록',d.to)}else if(t==='x-role-form'){role=d.role;staffName=trim(d.name);staffBooth=role==='부스 담당자'?(d.booth==='ALL'?'B01':d.booth):'ALL';staffNav(role==='부스 담당자'?'booth':'dash');return}else if(t==='booth-add'||t==='booth-update'){let items=trim(d.items).split(',').map(trim).filter(Boolean);if(!trim(d.name)||!items.length)return toast('부스명과 지원항목을 입력하세요.');if(t==='booth-add')X().booths.push({id:'X'+id().slice(0,8),name:trim(d.name),items,icon:'🤲',enabled:true});else{let b=X().booths.find(b=>b.id===d.id);if(!b)return;Object.assign(b,{name:trim(d.name),items,team:trim(d.team),location:trim(d.location),hours:trim(d.hours),enabled:d.enabled==='운영'})}syncBooths();log('부스 설정 변경',d.name)}else if(t==='event-new'){if(!confirm('현재 훈련을 JSON으로 백업하고 새 환경을 시작할까요?'))return;download('OSR-previous-training.json',JSON.stringify(db,null,2),'application/json');let oldBooths=X().booths,base=db.base;db=enrich(seed());Object.assign(db,{event:trim(d.event),shelter:trim(d.shelter),base,seq:0,residents:[],requests:[],records:[],notices:[],logs:[]});db.extra.booths=oldBooths;db.extra.scenario=d.scenario;syncBooths();rid='';log('새 훈련 환경',db.event)}else if(t==='scenario-form'){X().scenario=d.scenario;X().sla=Number(d.sla);log('시나리오 설정',d.scenario)}else if(t==='generate-form'){let n=Number(d.count);if(![10,30,50,100,200].includes(n))return;let bs=activeBooths();if(!bs.length)return toast('운영 중인 부스를 먼저 설정하세요.');for(let i=0;i<n;i++){let r=addResident('가상 참가자 '+(db.seq+1),'H-SIM-'+(db.seq+1),['A구역','B구역','C구역'][i%3]),b=bs[i%bs.length],c=b.items[i%b.items.length];addRequest(r.id,b.id,c,'훈련 역할: '+c+' 지원 요청',i%11===0?'우선':'일반')}log('가상 사례 생성',n+'명')}else if(t==='incident-form'){X().incidents.unshift({id:id(),title:trim(d.title),detail:trim(d.detail),created:now()});log('돌발상황 부여',d.title)}else if(t==='evaluation-form'){X().evaluations.unshift({id:id(),title:trim(d.title),grade:d.grade,detail:trim(d.detail),action:trim(d.action),owner:trim(d.owner),created:now()});log('훈련 평가',d.title)}else if(t==='stock-form'){let n=trim(d.name),qty=Number(d.qty),old=X().stock.filter(x=>x.name===n).reduce((a,x)=>a+x.qty,0);if(!n||!Number.isSafeInteger(qty)||!qty||old+qty<0)return toast('수량 또는 재고를 확인하세요.');X().stock.push({id:id(),name:n,qty,created:now()});log('구호자원 입출고',n+' '+qty)}else if(t==='staff-form'){X().staff.push({id:id(),name:trim(d.name),booth:d.booth,shift:trim(d.shift)});log('지원인력 배치',d.name)}else if(t==='scan-form'){openScan(d.code);return}render();toast('훈련 기록 저장 완료')},true);
+handleHash=function(){let h=location.hash;if(h==='#register'){mode='resident';page='register';rid=''}else if(h==='#staff'){mode='staff';staffPage='dash'}else if(h.startsWith('#booth=')){let b=decodeURIComponent(h.slice(7));if(ALL.some(x=>x.id===b&&x.enabled!==false)){mode='resident';requestBooth=b;page=getResident(rid)?'request':'register'}}render()};
+window.addEventListener('storage',e=>{if(e.key===NEWKEY&&e.newValue){try{db=enrich(JSON.parse(e.newValue));syncBooths();render()}catch{}}});
+setInterval(()=>{let el=$('#train-clock');if(el&&X().start){let s=Math.max(0,Math.floor((Date.now()-new Date(X().start))/1000));el.textContent='훈련 경과 '+Math.floor(s/60)+'분 '+s%60+'초'}},1000);
+
+/* V1.1.1 — individual demographic registration */
+const GRADE_GROUPS=[['초등학교',6],['중학교',3],['고등학교',3],['대학교',4]];
+const SCHOOL_GRADES=GRADE_GROUPS.flatMap(([school,n])=>Array.from({length:n},(_,i)=>school+' '+(i+1)+'학년'));
+const GRADES=[...SCHOOL_GRADES,'미취학','학교 밖·미재학','기타 재학(5학년 이상 등)','해당 없음','미확인'];
+const gradeOf=r=>GRADES.includes(r.grade)?r.grade:'미확인';
+const gradeOptions=v=>GRADE_GROUPS.map(([school,n])=>`<optgroup label="${school}">${options(Array.from({length:n},(_,i)=>school+' '+(i+1)+'학년'),v)}</optgroup>`).join('')+`<optgroup label="기타">${options(GRADES.slice(16),v)}</optgroup>`;
+const SEXES=['남성','여성','기타·응답하지 않음','미확인'];
+const RELS=['본인','배우자','자녀','부모','형제·자매','조부모','손자녀','기타 동반인','미확인'];
+const AGE_BANDS=['0–5세','6–12세','13–17세','18–29세','30–39세','40–49세','50–59세','60–69세','70–79세','80세 이상','미확인'];
+const dayKR=()=>new Date().toLocaleDateString('sv-SE',{timeZone:'Asia/Seoul'});
+function validBirth(v){if(!/^\d{4}-\d{2}-\d{2}$/.test(v)||v<'1900-01-01'||v>dayKR())return false;let d=new Date(v+'T00:00:00Z');return !isNaN(d)&&d.toISOString().slice(0,10)===v}
+function ageOf(r){if(!validBirth(r.birth||''))return null;let d=dayKR(),a=+d.slice(0,4)-+r.birth.slice(0,4);return a-(d.slice(5)<r.birth.slice(5)?1:0)}
+function ageBand(r){let a=ageOf(r);return a===null?AGE_BANDS[10]:AGE_BANDS[[5,12,17,29,39,49,59,69,79,Infinity].findIndex(x=>a<=x)]}
+function normalizeDemo(x){for(let r of x.residents){r.grade=gradeOf(r);r.birth=validBirth(r.birth||'')?r.birth:'';r.sex=SEXES.includes(r.sex)?r.sex:'미확인';r.phone=typeof r.phone==='string'?r.phone:'';r.phoneState=['직접 연락처','대표 연락처 사용','없음·미확인'].includes(r.phoneState)?r.phoneState:'없음·미확인';r.relation=RELS.includes(r.relation)?r.relation:'미확인'}return x}
+const prevEnrich=enrich;enrich=function(x){return normalizeDemo(prevEnrich(x))};
+const prevSeed=seed;seed=function(){let x=prevSeed();[['1985-04-10','여성','본인'],['2017-08-20','남성','자녀'],['1950-03-15','여성','본인']].forEach(([birth,sex,relation],i)=>Object.assign(x.residents[i],{birth,sex,relation,phone:'',phoneState:'없음·미확인'}));return x};
+normalizeDemo(db); persist(); // Existing records are not assigned invented demographics.
+const prevAdd=addResident;addResident=function(alias,group,area,info){let r=prevAdd(alias,group,area);if(!info&&alias.startsWith('가상 참가자 ')){let ages=[4,9,15,28,48,71,83];let age=ages[(db.seq-1)%ages.length];info={birth:(+dayKR().slice(0,4)-age)+'-01-01',sex:db.seq%2?'여성':'남성',relation:'본인',phone:'',phoneState:'없음·미확인'}}Object.assign(r,info||{birth:'',sex:'미확인',relation:'미확인',phone:'',phoneState:'없음·미확인'});r.grade=gradeOf(r);return r};
+let addFamilyGroup='',nextMember=0;
+function personFields(i,r={},isRep=false,editing=false){let sex=r.sex||'',relation=r.relation||(isRep?'본인':'');let opt=(a,v)=>'<option value="">선택하세요</option>'+options(a,v);return `<fieldset class="person-fields wide" data-person="${i}"><legend>${editing?'개인정보 수정':isRep?'대표 등록자':'동반 가족 '+i}</legend><div class="formgrid"><label><span>이름 (훈련용 가명) *</span><input name="name_${i}" required maxlength="35" value="${esc(r.alias||'')}" autocomplete="off" placeholder="훈련용 이름"></label><label><span>가족관계 *</span><select name="relation_${i}" required>${opt(RELS,relation)}</select></label><label><span>생년월일 *</span><input name="birth_${i}" type="date" min="1900-01-01" max="${dayKR()}" value="${esc(r.birth||'')}" ${r.birth?'required':''}><small><input type="checkbox" name="unknown_${i}" ${editing&&!r.birth?'checked':''}> 생년월일 미확인</small></label><label><span>성별 *</span><select name="sex_${i}" required>${opt(SEXES,sex)}</select></label><label class="wide"><span>현재 학년 / 재학 상태</span><select name="grade_${i}">${gradeOptions(gradeOf(r))}</select><small>실제 재학 학년을 선택하세요. 나이로 추정하지 않습니다. 비재학·미확인 선택 가능.</small></label><label><span>연락 방법 *</span><select name="phoneState_${i}" required>${opt(isRep?['직접 연락처','없음·미확인']:['직접 연락처','대표 연락처 사용','없음·미확인'],r.phoneState||'')}</select></label><label><span>휴대전화 (가상 번호)</span><input name="phone_${i}" type="tel" inputmode="tel" maxlength="25" value="${esc(r.phone||'')}" placeholder="010-0000-0000" autocomplete="off"></label></div>${!isRep&&!editing?`<button type="button" class="small" data-remove-person="${i}">구성원 삭제</button>`:''}</fieldset>`}
+registration=function(){let base=addFamilyGroup&&db.residents.find(r=>r.group===addFamilyGroup);let areas=['미배정','A구역','B구역','C구역'];nextMember=1;return `<section class="card"><h2>${base?'동반 가족 추가':'개인·가족 등록'}</h2><p>구성원별로 정보를 입력하면 개인 등록번호와 공통 세대번호가 부여됩니다.</p>${note('모의훈련 전용입니다. 실제 이름·생년월일·전화번호를 입력하지 마세요. 미확인 또는 휴대전화 없음도 등록할 수 있습니다.')}${form('demographic-form',`<div class="wide">${base?'<p>기존 세대: '+esc(base.group)+'</p>':''}</div>`+`<div class="wide muted">생활구역은 서비스 선택 및 정원 확인 후 배정됩니다.</div>`+`<div class="wide" id="people-fields">${personFields(0,{},!base)}</div><div class="wide flex">${'<button type="button" id="add-person">+ 동반 가족 추가</button>'}<span id="person-count">1명 입력 중</span></div><div class="wide">${note('긴급 위험 시 등록보다 현장 안전요원 또는 119 연락이 우선입니다.','urgent')}</div>`+petRegistrationFields()+submit('개인·가족 등록 완료'))}${btn('돌아가기',mode==='staff'?'staff-nav':'nav',mode==='staff'?'residents':'home')}</section>`};
+function personInfo(f,i){let name=String(f.get('name_'+i)||'').trim(),birth=String(f.get('birth_'+i)||''),unknown=f.has('unknown_'+i),sex=f.get('sex_'+i),relation=f.get('relation_'+i),phoneState=f.get('phoneState_'+i),phone=String(f.get('phone_'+i)||'').trim();if(!name||name.length>35||!SEXES.includes(sex)||!RELS.includes(relation)||(!unknown&&!validBirth(birth))||!['직접 연락처','대표 연락처 사용','없음·미확인'].includes(phoneState))throw Error('이름, 생년월일, 성별, 가족관계, 연락 방법을 확인하세요.');if(phoneState==='직접 연락처'&&!/^\+?[0-9][0-9\s()-]{6,24}$/.test(phone))throw Error('휴대전화 번호를 확인하세요.');let grade=String(f.get('grade_'+i)||'미확인');if(!GRADES.includes(grade))throw Error('학년을 확인하세요.');return {alias:name,birth:unknown?'':birth,sex,relation,grade,phoneState,phone:phoneState==='직접 연락처'?phone:''}}
+function maskPhone(p){return p?p.replace(/\d(?=(?:\D*\d){4})/g,'•'):'—'}
+function contactOf(r){if(r.phoneState==='대표 연락처 사용'){let p=db.residents.find(x=>x.group===r.group&&x.relation==='본인'&&x.phone);return p?'대표 연락처 · '+maskPhone(p.phone):'대표 연락처 미확인'}return r.phoneState==='직접 연락처'?maskPhone(r.phone):'없음·미확인'}
+function ageText(r){let a=ageOf(r);return a===null?'미확인':'만 '+a+'세'}
+function demoTable(a){return `<div class="tablewrap"><table><thead><tr><th>연령대</th>${SEXES.map(s=>`<th>${s}</th>`).join('')}<th>합계</th></tr></thead><tbody>${AGE_BANDS.map(b=>{let z=a.filter(r=>ageBand(r)===b);return `<tr><td>${b}</td>${SEXES.map(s=>`<td>${z.filter(r=>r.sex===s).length}</td>`).join('')}<td>${z.length}</td></tr>`}).join('')}<tr><th>합계</th>${SEXES.map(s=>`<th>${a.filter(r=>r.sex===s).length}</th>`).join('')}<th>${a.length}</th></tr></tbody></table></div>`}
+function demographicPanel(){let a=db.residents.filter(r=>r.state==='체류');return card('현재 체류자 연령대·성별 현황',`<p class="muted">Sphere 2018 · IFRC FDRS 2024 연령 구간 · 만 나이 · 한국 날짜 기준 · 현재 체류 ${a.length}명 (외출·퇴소 제외) · 미확인 별도 집계</p>${demoTable(a)}`)}
+function gradeTable(a){return `<p class="muted">실제 등록 학년 기준 · 연령으로 추정하지 않음 · 미확인 포함 ${a.length}명</p><div class="tablewrap"><table><thead><tr><th>학년·재학 상태</th>${SEXES.map(s=>`<th>${s}</th>`).join('')}<th>합계</th></tr></thead><tbody>${GRADES.map(g=>{let z=a.filter(r=>gradeOf(r)===g);return `<tr><td>${g}</td>${SEXES.map(s=>`<td>${z.filter(r=>r.sex===s).length}</td>`).join('')}<td>${z.length}</td></tr>`}).join('')}<tr><th>합계</th>${SEXES.map(s=>`<th>${a.filter(r=>r.sex===s).length}</th>`).join('')}<th>${a.length}</th></tr></tbody></table></div>`}
+const oldDash=dashboard;dashboard=function(){return oldDash()+demographicPanel()+card('현재 체류자 학년별·성별 현황',gradeTable(db.residents.filter(r=>r.state==='체류')))};const oldReports=reports;reports=function(){return oldReports()+demographicPanel()+card('누적 등록자 연령대·성별',demoTable(db.residents)+`<button type="button" id="demographic-csv">인구현황 CSV (비식별)</button>`)+card('학년별·성별 현황 — 누적 등록',gradeTable(db.residents)+`<button type="button" id="grade-csv">학년·성별 CSV (비식별)</button>`)+card('학년별·성별 현황 — 현재 체류',gradeTable(db.residents.filter(r=>r.state==='체류')))};
+let ageFilter='전체',sexFilter='전체',gradeFilter='전체';residents=function(){let a=db.residents.filter(r=>[r.id,r.alias,r.group,r.area].join(' ').toLowerCase().includes(search.toLowerCase())&&(ageFilter==='전체'||ageBand(r)===ageFilter)&&(sexFilter==='전체'||r.sex===sexFilter)&&(gradeFilter==='전체'||gradeOf(r)===gradeFilter));return card('이재민·세대 관리',`<div class="flex between"><input id="search" aria-label="등록번호·이름·세대 검색" placeholder="등록번호 · 이름 · 세대 검색" value="${esc(search)}">${btn('대리 등록','staff-nav','register','primary')}</div><div class="formgrid"><label><span>연령대</span><select id="age-filter">${options(['전체',...AGE_BANDS],ageFilter)}</select></label><label><span>성별</span><select id="sex-filter">${options(['전체',...SEXES],sexFilter)}</select></label><label><span>학년·재학 상태</span><select id="grade-filter"><option value="전체" ${gradeFilter==='전체'?'selected':''}>전체</option>${gradeOptions(gradeFilter)}</select></label></div><p>검색 결과 ${a.length}명</p><div class="tablewrap"><table><thead><tr><th>등록번호</th><th>이름</th><th>세대</th><th>관계</th><th>생년월일</th><th>만 나이</th><th>성별</th><th>학년</th><th>연락처</th><th>상태</th><th>상세</th></tr></thead><tbody>${a.map(r=>`<tr><td>${esc(r.id)}</td><td>${esc(r.alias)}</td><td>${esc(r.group)}</td><td>${esc(r.relation)}</td><td>${esc(r.birth||'미확인')}</td><td>${ageText(r)}</td><td>${esc(r.sex)}</td><td>${esc(gradeOf(r))}</td><td>${esc(contactOf(r))}</td><td>${status(r.state)}</td><td>${btn('사례 보기','case',r.id,'small')}</td></tr>`).join('')}</tbody></table></div>`)};
+const oldCase=caseView;caseView=function(){let r=getResident(selected);if(!r)return oldCase();let members=db.residents.filter(x=>x.group===r.group);return card('개인 인적사항 · 세대 구성',`<p><b>${esc(r.alias)}</b> · ${esc(r.birth||'생년월일 미확인')} · ${ageText(r)} · ${esc(r.sex)} · ${esc(r.relation)}</p><p>학년·재학 상태: ${esc(gradeOf(r))}</p><p>연락처: ${esc(contactOf(r))}</p>${isAdmin()?`<details><summary>인적사항 수정 / 연락처 확인 (훈련 관리자)</summary>${form('demographic-edit',personFields(0,r,r.relation==='본인',true)+submit('개인정보 수정 저장'))}</details>`:''}<h3>동일 세대 ${members.length}명</h3>${members.map(x=>`<div class="record">${esc(x.alias)} · ${esc(x.relation)} · ${ageText(x)} · ${esc(x.sex)} · ${esc(gradeOf(x))} · ${esc(x.id)} ${btn('사례 보기','case',x.id,'small')}</div>`).join('')}${isAdmin()?'<button type="button" id="add-existing-family">+ 이 세대에 가족 추가</button>':''}`)+oldCase()};
+family=function(){let r=getResident(rid);if(!r)return residentHome();return card('나의 세대 · 훈련용',`<p class="muted">가족의 상담 내용과 연락처는 공개하지 않습니다.</p>${db.residents.filter(x=>x.group===r.group).map(x=>`<div class="record"><b>${esc(x.alias)}</b> · ${esc(x.id)} · ${esc(x.relation)} · ${ageText(x)} · ${esc(x.sex)} · ${esc(gradeOf(x))}</div>`).join('')}<button type="button" id="add-existing-family">+ 동반 가족 추가</button> ${btn('← 홈','nav','home')}`)};
+const prevValid=validBackup;validBackup=function(x){return prevValid(x)&&x.residents.every(r=>(r.grade===undefined||GRADES.includes(r.grade))&&(r.birth===undefined||r.birth===''||validBirth(r.birth))&&(r.sex===undefined||SEXES.includes(r.sex))&&(r.relation===undefined||RELS.includes(r.relation))&&(r.phone===undefined||typeof r.phone==='string')&&(r.phoneState===undefined||['직접 연락처','대표 연락처 사용','없음·미확인'].includes(r.phoneState)))};
+document.addEventListener('click',e=>{let t=e.target.closest('button');if(!t)return;if(t.id==='add-person'){let el=$('#people-fields');if(el.children.length>=30)return toast('한 번에 최대 30명까지 등록할 수 있습니다.');el.insertAdjacentHTML('beforeend',personFields(nextMember++));$('#person-count').textContent=el.children.length+'명 입력 중';return}if(t.dataset.removePerson!==undefined){let p=t.closest('fieldset');let el=$('#people-fields');if(el.children.length<=1)return toast('최소 1명은 입력하세요.');p.remove();$('#person-count').textContent=el.children.length+'명 입력 중';return}if(t.id==='add-existing-family'){let r=getResident(mode==='staff'?selected:rid);if(!r)return;addFamilyGroup=r.group;mode==='staff'?staffNav('register'):navigate('register');return}if(t.id==='grade-csv'){let rows=[['구분','학년·재학 상태',...SEXES,'합계']];for(let [label,a] of [['현재 체류',db.residents.filter(r=>r.state==='체류')],['누적 등록',db.residents]])for(let g of GRADES){let z=a.filter(r=>gradeOf(r)===g);rows.push([label,g,...SEXES.map(s=>z.filter(r=>r.sex===s).length),z.length])}csv('OSR-학년성별-비식별.csv',rows)}if(t.id==='demographic-csv'){let rows=[['구분','연령대',...SEXES,'합계']];for(let [label,a] of [['현재 체류',db.residents.filter(r=>r.state==='체류')],['누적 등록',db.residents]])for(let b of AGE_BANDS){let z=a.filter(r=>ageBand(r)===b);rows.push([label,b,...SEXES.map(s=>z.filter(r=>r.sex===s).length),z.length])}csv('OSR-연령성별-비식별.csv',rows)}if(t.dataset.act==='nav'||t.dataset.act==='staff-nav'||t.dataset.act==='mode')addFamilyGroup=''},true);
+document.addEventListener('change',e=>{let t=e.target;if(t.id==='age-filter'){ageFilter=t.value;render()}else if(t.id==='sex-filter'){sexFilter=t.value;render()}else if(t.id==='grade-filter'){gradeFilter=t.value;render()}else if(t.name?.startsWith('unknown_')){let input=t.form.elements['birth_'+t.name.split('_')[1]];input.disabled=t.checked;if(t.checked)input.value=''}},true);
+document.addEventListener('submit',e=>{let f=e.target;if(!['demographic-form','demographic-edit'].includes(f.id))return;e.preventDefault();e.stopImmediatePropagation();try{let fd=new FormData(f);if(f.id==='demographic-edit'){if(mode!=='staff'||!isAdmin())return;let r=getResident(selected);if(!r)return;let info=personInfo(fd,0);Object.assign(r,info);log('개인정보 정정',r.id);render();return toast('인적사항 수정 완료')}let members=[...f.querySelectorAll('[data-person]')].map(p=>personInfo(fd,p.dataset.person));let g=addFamilyGroup||'H-'+id().slice(0,8);let existing=db.residents.filter(r=>r.group===g);if(!members.length||members.length+existing.length>30)throw Error('세대별 최대 30명까지 등록할 수 있습니다.');if(!existing.length&&members[0].relation!=='본인')throw Error('첫 등록자는 가족관계 본인으로 선택하세요.');if([...existing,...members].filter(r=>r.relation==='본인').length>1)throw Error('한 세대의 대표 등록자는 한 명입니다.');let keys=new Set(existing.map(r=>r.alias+'|'+r.birth));for(let r of members){let k=r.alias+'|'+r.birth;if(keys.has(k))throw Error('같은 세대에 동일 이름·생년월일이 있습니다.');keys.add(k)}let petData=readPets(f,fd);if(petsFor(g).length+petData.length>30)throw Error('세대별 반려동물은 최대 30마리까지 등록할 수 있습니다.');let added=members.map(r=>addResident(r.alias,g,'미배정',r));let guardian=existing.find(r=>r.relation==='본인')||existing[0]||added[0];storePets(petData,g,guardian.id);processIntake(added,g);log('개인·세대 등록',g+' · '+added.length+'명 · 반려동물 '+petData.length+'마리');clearDraft12();let wasAdd=!!addFamilyGroup;addFamilyGroup='';if(mode==='resident'){if(!wasAdd)rid=added[0].id;navigate(wasAdd?'family':location.hash.startsWith('#booth=')?'request':'home')}else{selected=added[0].id;staffNav('case')}toast('등록 완료 · '+added.length+'명 / 반려동물 '+petData.length+'마리')}catch(err){toast(err.message)}},true);
+const prevHash=handleHash;handleHash=function(){addFamilyGroup='';prevHash()};
+
+
+/* V1.2 — companion animal registration and B07 support */
+const PET_TYPES=['개','고양이','조류','토끼·소동물','파충류','어류','기타','미확인'];
+const PET_SEX=['수컷','암컷','미확인'];
+const PET_STATES=['보호자 동반','쉼터 보호 중','외부기관 연계','보호자 인계 완료','퇴소'];
+const PET_CARRIER=['있음','없음','미확인'];
+function ensurePets(x){if(!Array.isArray(x.extra.pets))x.extra.pets=[];return x}
+const petEnrich=enrich;enrich=function(x){return ensurePets(petEnrich(x))};ensurePets(db);persist();
+const petsFor=g=>X().pets.filter(p=>p.group===g);
+const petById=k=>X().pets.find(p=>p.id===k);
+const petActive=p=>!['보호자 인계 완료','퇴소'].includes(p.state);
+const petWrite=()=>canWrite()&&(isAdmin()||staffBooth==='ALL'||staffBooth==='B07');
+let petIndex=0;
+function petFields(i,p={}){return `<fieldset class="person-fields wide" data-pet-index="${i}"><legend>🐾 반려동물 정보</legend><div class="formgrid">${field('이름 (훈련용, 없으면 미확인)','pet_name_'+i,p.name||'','maxlength="35" placeholder="예: 훈련견 초롱"')}${sel('종류 *','pet_type_'+i,PET_TYPES,p.type||'개')}${field('품종 (선택)','pet_breed_'+i,p.breed||'','maxlength="50"')}${sel('성별','pet_sex_'+i,PET_SEX,p.sex||'미확인')}${field('나이 (선택, 세·개월 자유입력)','pet_age_'+i,p.age||'','maxlength="25" placeholder="예: 3세 / 8개월"')}${sel('이동장·케이지','pet_carrier_'+i,PET_CARRIER,p.carrier||'미확인')}${area('보호·지원 필요사항 (선택)','pet_need_'+i,'사료, 물, 임시보호, 진료 연계 등')}</div><button type="button" class="small" data-pet-remove="${i}">반려동물 삭제</button></fieldset>`}
+function petRegistrationFields(){return `<div class="wide pet-section"><h3>🐾 함께 대피한 반려동물 (선택)</h3><p class="muted">반려동물은 한 마리씩 등록합니다. 사람 수에는 포함하지 않습니다.</p><div id="pet-fields"></div><div class="flex"><button type="button" id="pet-add">+ 반려동물 추가</button><span id="pet-count">0마리 입력 중</span></div></div>`}
+function readPets(f,fd){return [...f.querySelectorAll('[data-pet-index]')].map(el=>{let i=el.dataset.petIndex;let v=k=>String(fd.get('pet_'+k+'_'+i)||'').trim();let p={name:v('name')||'미확인',type:v('type'),breed:v('breed'),sex:v('sex'),age:v('age'),carrier:v('carrier'),need:v('need')};if(!PET_TYPES.includes(p.type)||!PET_SEX.includes(p.sex)||!PET_CARRIER.includes(p.carrier)||p.name.length>35||p.breed.length>50||p.age.length>25||p.need.length>600)throw Error('반려동물 입력정보를 확인하세요.');return p})}
+function storePets(a,g,guardian){for(let p of a){X().pets.push({...p,id:'P-'+id(),group:g,guardian,state:'보호자 동반',location:'',created:now(),updated:now(),history:[]})}}
+function petSummary(a=X().pets){return `<div class="grid">${stat(a.length+'마리','누적 반려동물')}${stat(a.filter(p=>p.state==='보호자 동반').length+'마리','보호자 동반')}${stat(a.filter(p=>p.state==='쉼터 보호 중').length+'마리','쉼터 보호 중')}${stat(a.filter(p=>p.state==='외부기관 연계').length+'마리','외부기관 연계')}${stat(a.filter(p=>p.state==='보호자 인계 완료').length+'마리','인계 완료')}</div>`}
+function petTable(a=X().pets){return `<div class="tablewrap"><table><thead><tr><th>종류</th><th>누적 등록</th><th>보호자 동반</th><th>쉼터 보호 중</th><th>외부기관 연계</th><th>인계 완료·퇴소</th></tr></thead><tbody>${PET_TYPES.map(t=>{let b=a.filter(p=>p.type===t);return `<tr><td>${t}</td><td>${b.length}</td>${PET_STATES.slice(0,3).map(st=>`<td>${b.filter(p=>p.state===st).length}</td>`).join('')}<td>${b.filter(p=>!petActive(p)).length}</td></tr>`}).join('')}</tbody></table></div>`}
+function petCard(p,staff=false){let qs=db.requests.filter(q=>q.pet===p.id);return `<div class="record"><div class="flex between"><b>🐾 ${esc(p.name)} · ${esc(p.type)}</b>${pill(p.state)}</div><small>${esc(p.id)} · ${esc(p.breed||'품종 미확인')} · ${esc(p.sex)} · ${esc(p.age||'나이 미확인')}</small><p>이동장: ${esc(p.carrier)} · 보호 위치: ${esc(p.location||'미배정')}</p>${staff?`<p>세대: ${esc(p.group)} · 보호자: ${esc(p.guardian)}</p>`:''}${p.need?`<p>지원 필요: ${esc(p.need)}</p>`:''}${qs.map(q=>`<p>${esc(q.category)} · ${esc(q.status)}${staff&&petWrite()?' '+btn('요청 확인','edit-request',q.id,'small'):''}</p>`).join('')}${!staff||petWrite()?`<details><summary>${staff?'지원 및 보호 관리':'반려동물 지원 요청'}</summary>${form('pet-request-form',`<input type="hidden" name="pet" value="${esc(p.id)}">`+sel('지원 종류','category',['임시 보호','사료·용품','위생 관리','보호자 연계','진료기관 연계'],'임시 보호')+area('요청사항','detail','필요한 지원')+submit('B07 지원 요청'))}${staff?form('pet-update-form',`<input type="hidden" name="pet" value="${esc(p.id)}">`+sel('보호 상태','state',PET_STATES,p.state)+field('보호 위치','location',p.location,'maxlength="80"')+area('처리·인계 기록','memo','인계 대상 및 확인 내용',true)+submit('보호 상태 저장')):''}</details>`:''}${staff&&petWrite()&&p.history.length?`<details><summary>보호·인계 이력 ${p.history.length}건</summary>${p.history.map(h=>`<p>${time(h.created)} · ${esc(h.actor)} · ${esc(h.state)} · ${esc(h.location||'미배정')} · ${esc(h.memo)}</p>`).join('')}</details>`:''}</div>`}
+function petHousehold(r,staff=false){let a=petsFor(r.group);return card('세대 반려동물 · '+a.length+'마리',`<p class="muted">인원 통계와 별도 관리 · 동일 세대 및 보호자 연결</p>${a.map(p=>petCard(p,staff)).join('')||empty('등록된 반려동물이 없습니다.')}${!staff||petWrite()?`<details><summary>+ 반려동물 추가 등록</summary>${form('pet-only-form',petRegistrationFields()+submit('반려동물 등록 완료'))}</details>`:''}`)}
+function petStaffPage(){if(!petWrite())return card('반려동물 관리',petSummary()+petTable()+note('개별 보호기록은 관리자 및 B07 담당자 훈련 화면에서 관리합니다.'));return card('B07 반려동물쉼터 · 보호 관리',petSummary()+`<p class="muted">개별 반려동물의 보호 및 인계 이력과 B07 지원 요청을 관리합니다.</p>`+btn('B07 지원 요청 목록','staff-nav','requests')+X().pets.map(p=>petCard(p,true)).join('')+(X().pets.length?'':empty('등록된 반려동물이 없습니다.')))}
+const petFamily=family;family=function(){let r=getResident(rid);return petFamily()+(r?petHousehold(r):'')};
+const petCase=caseView;caseView=function(){let r=getResident(selected);return petCase()+(r?petHousehold(r,true):'')};
+const petDash=dashboard;dashboard=function(){return petDash()+card('반려동물 보호 현황 (별도 집계)',petSummary()+petTable())};
+const petReports=reports;reports=function(){return petReports()+card('반려동물 보호 현황 (비식별)',petSummary()+petTable()+`<button type="button" id="pet-csv">반려동물 현황 CSV</button>`)};
+const petBoothWork=boothWork;boothWork=function(){return petBoothWork()+((staffBooth==='ALL'||staffBooth==='B07')?petStaffPage():'')};
+const petMetrics=metrics;metrics=function(){return [...petMetrics(),['등록 반려동물',X().pets.length+'마리'],['쉼터 보호 중',X().pets.filter(p=>p.state==='쉼터 보호 중').length+'마리']]};
+const petRequestLine=requestLine;requestLine=function(q,staff=false){let h=petRequestLine(q,staff),p=petById(q.pet);return p?h.replace(/<\/div>$/,`<p>🐾 ${esc(p.name)} · ${esc(p.type)} · ${esc(p.id)}</p></div>`):h};
+const petValid=validBackup;validBackup=function(x){if(!petValid(x))return false;let a=x.extra?.pets;if(a===undefined)return !(x.requests||[]).some(q=>q.pet);if(!Array.isArray(a)||a.length>50000||new Set(a.map(p=>p?.id)).size!==a.length)return false;let people=new Map(x.residents.map(r=>[r.id,r])),pets=new Map(a.map(p=>[p?.id,p]));return a.every(p=>p&&['id','group','guardian','name','breed','age','need','location','created','updated'].every(k=>typeof p[k]==='string')&&p.id.startsWith('P-')&&people.get(p.guardian)?.group===p.group&&PET_TYPES.includes(p.type)&&PET_SEX.includes(p.sex)&&PET_CARRIER.includes(p.carrier)&&PET_STATES.includes(p.state)&&Array.isArray(p.history)&&p.history.every(h=>h&&['created','actor','state','location','memo'].every(k=>typeof h[k]==='string')&&PET_STATES.includes(h.state)))&&x.requests.every(q=>!q.pet||(pets.has(q.pet)&&q.booth==='B07'&&q.resident===pets.get(q.pet).guardian))};
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.id==='pet-add'){let f=b.closest('form'),el=f.querySelector('#pet-fields');if(el.children.length>=30)return toast('최대 30마리까지 입력할 수 있습니다.');el.insertAdjacentHTML('beforeend',petFields(petIndex++));f.querySelector('#pet-count').textContent=el.children.length+'마리 입력 중';return}if(b.dataset.petRemove!==undefined){let f=b.closest('form');b.closest('fieldset').remove();f.querySelector('#pet-count').textContent=f.querySelector('#pet-fields').children.length+'마리 입력 중'}if(b.id==='pet-csv'){let rows=[['종류','누적 등록',...PET_STATES]];for(let t of PET_TYPES){let a=X().pets.filter(p=>p.type===t);rows.push([t,a.length,...PET_STATES.map(st=>a.filter(p=>p.state===st).length)])}csv('OSR-반려동물-비식별.csv',rows)}},true);
+document.addEventListener('submit',e=>{let f=e.target;if(!['pet-only-form','pet-update-form','pet-request-form'].includes(f.id))return;e.preventDefault();e.stopImmediatePropagation();try{let fd=new FormData(f);if(f.id==='pet-only-form'){let r=getResident(mode==='staff'?selected:rid);if(!r||(mode==='staff'&&!petWrite()))throw Error('세대 또는 담당 역할을 확인하세요.');let a=readPets(f,fd);if(!a.length||a.length+petsFor(r.group).length>30)throw Error('반려동물을 추가하세요 (세대별 최대 30마리).');let guardian=db.residents.find(x=>x.group===r.group&&x.relation==='본인')||r;storePets(a,r.group,guardian.id);log('반려동물 추가',r.group+' · '+a.length+'마리');render();return toast('반려동물 등록 완료')}let p=petById(fd.get('pet'));if(!p||(mode==='staff'?!petWrite():getResident(rid)?.group!==p.group))throw Error('반려동물 및 담당 역할을 확인하세요.');if(f.id==='pet-request-form'){if(booth('B07').enabled===false)throw Error('현재 반려동물쉼터가 운영되지 않습니다. 현장 지원팀에 문의하세요.');let category=String(fd.get('category')||''),detail=String(fd.get('detail')||'').trim();if(!category||detail.length>600)throw Error('요청사항을 확인하세요.');let q=addRequest(p.guardian,'B07',category,p.name+' ('+p.type+') · '+(detail||category),'일반');q.pet=p.id;log('반려동물 지원 요청',p.id+' · '+q.id);render();return toast('B07 지원 요청 접수 완료')}if(mode!=='staff'||!petWrite())throw Error('지원팀 담당 역할을 확인하세요.');let state=fd.get('state'),location=String(fd.get('location')||'').trim(),memo=String(fd.get('memo')||'').trim();if(!PET_STATES.includes(state)||!memo||memo.length>600||location.length>80)throw Error('보호 상태 및 인계 기록을 확인하세요.');if(state==='쉼터 보호 중'&&!location)throw Error('쉼터 보호 위치를 입력하세요.');Object.assign(p,{state,location,updated:now()});p.history.unshift({state,location,memo,created:now(),actor:staffName});log('반려동물 보호·인계',p.id+' · '+state);render();toast('보호 상태 저장 완료')}catch(err){toast(err.message)}},true);
+
+/* V1.2 — local training integrated intake, allocation and queue */
+const SERVICE_DEFS=[
+ ['KIT','개인 웰컴키트','kit','C00','구호물품 배부처'],['FAMILY','세대 공용 키트','kit','C00','구호물품 배부처'],['REST','쉼터·휴식 공간','space','C00','생활공간 배정처'],['FOOD','급식·식수','queue','C02','급식소'],['MED','보건의료·복약 지원','queue','C06','보건의료지원실'],['GOODS','의류·위생용품','queue','C03','구호물품 배부처'],['CHILD','영유아·아동 돌봄','queue','B02','아동돌봄쉼터'],['MIND','심리회복 지원','queue','B03','정신보건부스'],['YOUTH','청소년 지원','queue','B04','청소년쉼터'],['ACCESS','이동·장애인 지원','queue','B05','장애인지원부스'],['ELDER','노인 지원','queue','B06','노인지원부스'],['LANG','통역·외국인 지원','queue','B01','글로벌가족센터'],['PET','반려동물 보호','queue','B07','반려동물쉼터'],['POWER','충전·통신 지원','queue','C04','생활지원 데스크'],['REUNION','가족 연락·찾기','queue','C05','행정·복지 데스크'],['ADMIN','행정·복지 지원','queue','C05','행정·복지 데스크'],['OTHER','기타 지원','queue','C00','종합안내 데스크']];
+const NEW_COMMON=[['C01','등록·입퇴소 지원','📝',['등록·입퇴소']],['C02','급식·식수 지원','🍚',['급식·식수','제한식 확인']],['C03','구호물품 지원','📦',['구호물품','웰컴키트']],['C04','시설·생활환경 지원','🏠',['휴식 공간','전력·통신']],['C05','행정·복지 연계','🤝',['가족 연락','행정·복지']],['C06','보건의료지원','✚',['건강 확인','복약·진료 연계']],['C07','상황관리·기관 협력','📋',['상황관리','기관 연계']]];
+const HEALTH_GROUPS=[['condition','기저질환·건강 특이사항',['고혈압','당뇨병','심장·뇌혈관질환','천식·호흡기질환','신장질환·투석','뇌전증','인지기능 저하','면역저하·항암치료','수술 후 관리','기타 질환']],['allergy','알레르기',['식품','의약품','환경','과거 중증 반응','기타']],['treatment','지속 치료',['투석','항암치료','산소치료','진료·처방 연계']],['function','생활·이동 지원',['휠체어·보행 보조','화장실·위생 지원','식사 보조','침상 필요','전력·충전 필요','재대피 이동 보조']],['diet','특수식·영양',['영유아 식품','연식','알레르기 제한식','특수식','문화적 식이 제한']],['care','보호·돌봄',['영유아 돌봄','아동·청소년 보호','고령자 돌봄','임신·수유 지원','보호자 부재']],['language','의사소통',['외국어 통역','수어통역','문자 안내','음성·쉬운 언어']],['mind','심리회복',['상담 요청','조용한 공간','기존 치료기관 연계']]];
+const Q_STATES=['대기','호출','지원 중','보류','완료','취소'];
+function initAllocation(x){let a=x.extra;for(let [id,name,icon,items] of NEW_COMMON)if(!a.booths.some(b=>b.id===id))a.booths.push({id,name,icon,items,enabled:true,location:'현장 확인',team:'',hours:''});if(!a.intake)a.intake={health:{},catalog:SERVICE_DEFS.map(([id,name,type,booth,location])=>({id,name,type,booth,location,enabled:true,stock:type==='kit'?100:0,limit:1,hours:'현장 운영시간 확인'})),tickets:[],spaces:[{id:'A',name:'A 가족 생활구역',capacity:50,feature:'일반',location:'체육관 A구역'},{id:'B',name:'B 개인 생활구역',capacity:40,feature:'일반',location:'체육관 B구역'},{id:'C',name:'C 이동지원 구역',capacity:10,feature:'접근성',location:'접근 가능한 생활구역'},{id:'D',name:'D 안정·휴식 구역',capacity:10,feature:'휴식',location:'조용한 생활구역'}],seq:0,checks:[],plans:[]};return x}
+const beforeIntakeEnrich=enrich;enrich=function(x){return initAllocation(beforeIntakeEnrich(x))};initAllocation(db);syncBooths();persist();
+const I=()=>X().intake;const service=k=>I().catalog.find(s=>s.id===k);const ticket=k=>I().tickets.find(t=>t.id===k);const health=k=>I().health[k]||{status:'미확인',groups:{},meds:[]};const living=r=>r&&!['퇴소','타 대피소 이동'].includes(r.state);const liveTicket=t=>!['완료','취소'].includes(t.state);const tOwner=t=>getResident(t.person);const spaceUsed=k=>I().tickets.filter(t=>t.type==='space'&&t.space===k&&t.state==='배정 완료').reduce((n,t)=>n+db.residents.filter(r=>t.members.includes(r.id)&&living(r)).length,0);const reserved=k=>I().tickets.filter(t=>t.service===k&&t.state==='수령 가능').length;const qtyAvailable=s=>Math.max(0,s.stock-reserved(s.id));const serviceEnabled=s=>!!s&&s.enabled&&booth(s.booth).enabled!==false;const operator=s=>mode==='staff'&&canWrite()&&(isAdmin()||allowed(s.booth));
+function checksHTML(items,name,values=[]){return `<div class="intake-checks">${items.map(v=>`<label class="checktile"><input type="checkbox" name="${esc(name)}" value="${esc(v)}" ${values.includes(v)?'checked':''}> <span>${esc(v)}</span></label>`).join('')}</div>`}
+function healthFields(i,h={status:'미확인',groups:{},meds:[]}){let active=h.status==='제공';return `<details class="intake-health wide" ${active?'open':''}><summary>건강·안전·생활지원 정보 (선택)</summary><p class="muted">가상정보만 입력하세요. 미응답이어도 등록·구호 이용 가능. 상세 건강정보는 별도로 관리합니다.</p>${sel('건강정보 응답','hstatus_'+i,['미확인','제공','특별사항 없음','응답 원하지 않음'],h.status)}<div data-hdetail="${i}" ${active?'':'hidden'}>${HEALTH_GROUPS.map(([k,n,items])=>`<details><summary>${n}</summary>${checksHTML(items,'h_'+k+'_'+i,h.groups?.[k]||[])}${field('상세사항 (선택)','htext_'+k+'_'+i,h.text?.[k]||'','maxlength="250"')}</details>`).join('')}<h4>복용약 및 치료 연속성</h4>${sel('약품 확보 상태','hmedstate_'+i,['미확인','없음','충분','부족','분실·미지참'],h.medstate||'미확인')}<div id="med-list-${i}">${(h.meds||[]).map((m,j)=>medFields(i,j,m)).join('')}</div><button type="button" class="small" data-med-add="${i}">+ 복용약 추가</button><div class="formgrid">${field('다음 치료·진료 일정','hnext_'+i,h.next||'','maxlength="100"')}${field('의료기관 (선택)','hclinic_'+i,h.clinic||'','maxlength="100"')}${field('비상연락 방법 (가상)','hemergency_'+i,h.emergency||'','maxlength="100"')}${field('가족 소재·보호자 확인','hmissing_'+i,h.missing||'','maxlength="120"')}${field('선호 언어','hpreferred_'+i,h.preferred||'','maxlength="50"')}${field('현재 증상·부상·기타 특이사항','hsymptoms_'+i,h.symptoms||'','maxlength="250"')}${field('재대피 지원 필요사항','hevac_'+i,h.evac||'','maxlength="250"')}</div><p class="muted">복약 변경·의료 판단은 의료진에게 연계합니다. 즉각 위험은 119 및 현장 담당자에게 직접 알리세요.</p></div></details>`}
+let medCounter=100;
+function medFields(i,j,m={}){return `<div class="record medrow"><div class="formgrid">${field('약품명','medname_'+i+'_'+j,m.name||'','maxlength="80"')}${field('처방 복용량·시간','meddose_'+i+'_'+j,m.dose||'','maxlength="100"')}${field('마지막·다음 복용 예정','medtime_'+i+'_'+j,m.time||'','maxlength="100"')}${field('잔여 일수 (모르면 공란)','meddays_'+i+'_'+j,m.days??'','type="number" min="0" max="365"')}${sel('보관 조건','medstore_'+i+'_'+j,['일반','냉장','기타·미확인'],m.store||'일반')}</div><button type="button" class="small med-remove">약품 삭제</button></div>`}
+function readHealth(fd,i){let status=String(fd.get('hstatus_'+i)||'미확인');if(!['미확인','제공','특별사항 없음','응답 원하지 않음'].includes(status))throw Error('건강정보 응답을 확인하세요.');let h={status,groups:{},text:{},meds:[],updated:now()};if(status!=='제공')return h;for(let [k,n,a] of HEALTH_GROUPS){h.groups[k]=fd.getAll('h_'+k+'_'+i).filter(v=>a.includes(v));h.text[k]=String(fd.get('htext_'+k+'_'+i)||'').slice(0,250)}for(let k of ['medstate','next','clinic','emergency','missing','preferred','symptoms','evac'])h[k]=String(fd.get('h'+k+'_'+i)||'').slice(0,250);for(let [key,v] of fd.entries())if(key.startsWith('medname_'+i+'_')&&String(v).trim()){let j=key.split('_').pop(),val=k=>String(fd.get('med'+k+'_'+i+'_'+j)||'').slice(0,100);let raw=val('days'),days=raw===''?null:Number(raw);if(days!==null&&(!Number.isInteger(days)||days<0||days>365))throw Error('잔여 복용 일수를 확인하세요.');h.meds.push({name:String(v).slice(0,80),dose:val('dose'),time:val('time'),days,store:val('store')})}return h}
+function suggestServices(h){if(h.status!=='제공')return [];let g=h.groups||{},a=[];if(g.condition?.length||g.allergy?.some(v=>v!=='식품')||g.treatment?.length||h.symptoms||h.meds.length||['부족','분실·미지참'].includes(h.medstate))a.push('MED');if(g.diet?.length||g.allergy?.includes('식품'))a.push('FOOD');if(g.function?.length)a.push('ACCESS');if(g.function?.includes('전력·충전 필요'))a.push('POWER');if(g.care?.includes('영유아 돌봄')||g.care?.includes('아동·청소년 보호'))a.push('CHILD');if(g.care?.includes('고령자 돌봄'))a.push('ELDER');if(g.care?.includes('임신·수유 지원'))a.push('MED');if(g.language?.length||h.preferred)a.push('LANG');if(g.mind?.length)a.push('MIND');if(h.missing)a.push('REUNION');return [...new Set(a)]}
+function serviceFields(i,defaults=[]){return `<details class="wide intake-services" open><summary>지금 필요한 서비스 (복수 선택)</summary><p class="muted">기본 키트는 재고 범위 내 예약되며, 전문부스는 접수 후 대기번호를 발급합니다.</p><div class="intake-checks">${I().catalog.filter(s=>serviceEnabled(s)).map(s=>`<label class="checktile"><input type="checkbox" name="svc_${i}" value="${esc(s.id)}" ${defaults.includes(s.id)?'checked':''}><span>${esc(s.name)}</span></label>`).join('')}</div></details>`}
+const oldPersonFields114=personFields;personFields=function(i,r={},isRep=false,editing=false){let html=oldPersonFields114(i,r,isRep,editing);if(editing)return html;return html.replace('</fieldset>',healthFields(i)+serviceFields(i,isRep?['KIT','FAMILY','REST']:['KIT'])+'</fieldset>')};
+const oldInfo114=personInfo;personInfo=function(f,i){let x=oldInfo114(f,i);if(f.has('hstatus_'+i)){x.intakeHealth=readHealth(f,i);x.intakeServices=f.getAll('svc_'+i).filter(k=>service(k))}return x};
+const oldAdd114=addResident;addResident=function(a,g,z,info){let h=info?.intakeHealth,ss=info?.intakeServices;if(info){info={...info};delete info.intakeHealth;delete info.intakeServices}let r=oldAdd114(a,g,z,info);if(h){I().health[r.id]=h;r.initialServices=ss||[]}return r};
+function newTicket(r,s,{members=[r.id],candidate=false}={}){let group=s.id==='FAMILY'||s.type==='space';let old=I().tickets.find(t=>t.service===s.id&&(group?t.group===r.group:t.person===r.id)&&t.state!=='취소'&&(s.type!=='queue'||liveTicket(t)));if(old)return old;let t={id:'T-'+id(),number:s.id+'-'+String(++I().seq).padStart(3,'0'),service:s.id,type:s.type,person:r.id,group:r.group,members:[...members],state:candidate?'확인 필요':!serviceEnabled(s)?'운영 대기':s.type==='kit'?(qtyAvailable(s)>0?'수령 가능':'재고 대기'):s.type==='space'?'배정 대기':'대기',created:now(),updated:now(),space:'',request:'',log:[]};if(s.type==='queue'&&!candidate&&serviceEnabled(s)){let q=addRequest(r.id,s.booth,s.name,'초기 서비스 접수 · '+s.name,'일반');t.request=q.id}I().tickets.push(t);return t}
+function allocateSpace(t,preferred=''){let s=service(t.service);if(!serviceEnabled(s))return false;let people=db.residents.filter(r=>r.group===t.group&&living(r));let count=people.length;if(!count)return false;let access=people.some(r=>health(r.id).groups?.function?.some(v=>['휠체어·보행 보조','재대피 이동 보조','침상 필요','전력·충전 필요'].includes(v)));let quiet=people.some(r=>health(r.id).groups?.mind?.includes('조용한 공간'));if(!preferred&&(access||quiet)){t.state='배정 확인 필요';return false}let z=I().spaces.find(z=>(preferred?z.id===preferred:z.feature==='일반'&&(! (count>1)||z.id!=='B'))&&z.capacity-spaceUsed(z.id)+(t.space===z.id&&t.state==='배정 완료'?t.members.filter(k=>living(getResident(k))).length:0)>=count);if(!z)return false;t.space=z.id;t.members=people.map(r=>r.id);t.state='배정 완료';t.updated=now();people.forEach(r=>r.area=z.name);return true}
+function processIntake(added,g){let people=db.residents.filter(r=>r.group===g&&living(r)),rep=people.find(r=>r.relation==='본인')||added[0];for(let r of added){let picked=r.initialServices||[];for(let k of picked){let s=service(k);if(!s)continue;let t=newTicket(s.type==='space'||k==='FAMILY'?rep:r,s,{members:s.type==='space'?people.map(p=>p.id):[r.id]});if(s.type==='space'&&t.state!=='배정 완료')allocateSpace(t)}for(let k of suggestServices(health(r.id)))if(!picked.includes(k)&&service(k))newTicket(r,service(k),{candidate:true});delete r.initialServices}if(petsFor(g).length&&!I().tickets.some(t=>t.group===g&&t.service==='PET'&&liveTicket(t)))newTicket(rep,service('PET'),{candidate:true});let t=I().tickets.find(t=>t.group===g&&t.type==='space'&&t.state==='배정 완료');if(t&&people.some(p=>!t.members.includes(p.id))){let old=t.members.slice();if(!allocateSpace(t,t.space)){for(let p of people.filter(p=>!old.includes(p.id)))p.area='미배정';t.log.push({at:now(),actor:'시스템',action:'추가 가족 공간 재확인 필요'});}}persist()}
+function queueWait(s){return I().tickets.filter(t=>t.type==='queue'&&t.state==='대기'&&service(t.service)?.booth===s.booth&&serviceEnabled(service(t.service))).sort((a,b)=>a.created.localeCompare(b.created)||a.number.localeCompare(b.number))}
+function busy(t){return I().tickets.some(x=>x.person===t.person&&x.id!==t.id&&['호출','지원 중'].includes(x.state))}
+function queuePosition(t){let s=service(t.service);return queueWait(s).findIndex(x=>x.id===t.id)+1}
+function auditT(t,action){t.updated=now();t.log.push({at:t.updated,actor:mode==='staff'?staffName:'훈련 이재민',action});log('서비스 '+action,t.number)}
+function confirmCandidate(t){let s=service(t.service);if(!serviceEnabled(s)){t.state='운영 대기';return}t.state='대기';if(!t.request)t.request=addRequest(t.person,s.booth,s.name,'초기 서비스 확인 · '+s.name,'일반').id}
+function setQ(t,action){let s=service(t.service),q=db.requests.find(q=>q.id===t.request);if(!operator(s))throw Error('담당 부스를 확인하세요.');if(action==='확인'){if(t.state!=='확인 필요'&&t.state!=='운영 대기')throw Error('상태 확인');confirmCandidate(t)}else if(action==='호출'){if(t.state!=='대기'||!serviceEnabled(s)||busy(t)||!living(tOwner(t)))throw Error('현재 호출할 수 없습니다. 다른 서비스 이용 중이거나 운영 중지 상태를 확인하세요.');let active=I().tickets.filter(x=>service(x.service)?.booth===s.booth&&['호출','지원 중'].includes(x.state)).length;let limit=Math.max(1,...I().catalog.filter(x=>x.booth===s.booth).map(x=>x.limit));if(active>=limit)throw Error('현재 동시지원 정원이 찼습니다.');let next=queueWait(s).find(x=>!busy(x)&&living(tOwner(x)));if(next?.id!==t.id)throw Error('먼저 대기한 이용자를 호출하세요.');t.state='호출';if(q){q.status='배정';q.assignee=q.assignee||staffName;q.updated=now()}}else if(action==='시작'){if(t.state!=='호출')throw Error('호출 먼저 진행하세요.');t.state='지원 중';if(q)Object.assign(q,{status:'지원 중',assignee:q.assignee||staffName,updated:now()})}else if(action==='보류'){if(!['호출','대기'].includes(t.state))throw Error('호출 또는 대기 상태만 보류 가능합니다.');t.state='보류';if(q)q.status='보류'}else if(action==='재대기'){if(t.state!=='보류')throw Error('보류 상태만 재대기 가능합니다.');t.state='대기';t.created=now();if(q){q.status='접수';q.updated=now()}}else if(action==='완료'){if(t.state!=='지원 중')throw Error('지원 시작 후 완료하세요.');if(!q)throw Error('연결 요청을 확인하세요.');db.records.push({id:id(),resident:t.person,booth:s.booth,kind:'지원',category:s.name,detail:'서비스 제공 확인 (훈련)',publicNote:s.name+' 이용 완료',request:q.id,actor:staffName,created:now()});Object.assign(q,{status:'완료',assignee:q.assignee||staffName,updated:now()});t.state='완료'}else if(action==='취소'){if(!['대기','보류','확인 필요','운영 대기'].includes(t.state))throw Error('진행 중인 서비스는 담당자와 확인하세요.');t.state='취소';if(q){q.status='보류';q.updated=now()}}auditT(t,action)}
+function serviceCard(t,staff=false){let s=service(t.service);if(!s)return '';let position=t.state==='대기'?queuePosition(t):0,loc=s.location||booth(s.booth).location||'현장 확인';let z=I().spaces.find(z=>z.id===t.space);let acts='';if(staff&&operator(s)){if(t.type==='kit'){if(t.state==='수령 가능')acts+=btn('실물 지급 확인','i-action',t.id+'|지급','primary');if(['재고 대기','운영 대기'].includes(t.state))acts+=btn('재고 재확인','i-action',t.id+'|예약');if(t.state==='수령 가능')acts+=btn('예약 취소','i-action',t.id+'|예약 취소')}else if(t.type==='space'){if(t.state!=='배정 완료'&&t.state!=='취소'||t.state==='배정 완료')acts+=form('i-space-assign',`<input type="hidden" name="tid" value="${esc(t.id)}">`+sel('공간 선택','space',I().spaces.map(z=>z.id),t.space)+submit('정원 확인 · 배정/변경'));if(t.state==='배정 완료')acts+=btn('공간 해제','i-action',t.id+'|해제')}else{let a={'확인 필요':['확인','취소'],'운영 대기':['확인','취소'],'대기':['호출','보류','취소'],'호출':['시작','보류'],'지원 중':['완료'],'보류':['재대기','취소']}[t.state]||[];acts+=a.map(k=>btn(k,'i-action',t.id+'|'+k,k==='호출'||k==='완료'?'primary':'small')).join(' ')}}else if(!staff&&t.person===rid&&t.state==='확인 필요')acts=btn('이 서비스 신청','i-confirm',t.id,'primary');return `<div class="service-ticket ${t.state==='호출'?'called':''}"><div class="flex between"><b>${esc(s.name)}</b>${pill(t.state,t.state==='호출'?'hot':['완료','지급 완료','배정 완료','수령 가능'].includes(t.state)?'good':'warn')}</div><div class="ticket-number">${esc(t.number)} ${position?' · 대기 '+position+'번째':''}</div><p>${esc(z?z.name+' · '+z.location:loc)}${staff?' · '+esc(t.person):''}</p><small>${esc(s.hours||'운영시간 현장 확인')}</small>${t.state==='호출'?note('지금 해당 장소로 이동해 주세요. 이동이 어려우면 현장 지원팀에 도움을 요청하세요.'):''}${t.type==='space'&&t.state==='배정 완료'?`<small>${t.members.filter(k=>living(getResident(k))).length}명 배정 · ${db.residents.filter(r=>r.group===t.group&&living(r)&&!t.members.includes(r.id)).length}명 추가 배정 확인 필요</small>`:''}${t.state==='운영 대기'||!serviceEnabled(s)&&liveTicket(t)?'<p class="muted">운영 상태를 확인해 주세요. 현장 안내 우선.</p>':''}<div class="flex quickbar">${acts}</div></div>`}
+function ageExtra114(){let a=db.residents.filter(r=>r.state==='체류');let bands=[['아동 (0–17세)',0,17],['청소년 (9–24세)',9,24],['청년 (19–34세)',19,34],['65세 이상',65,150]];let row=(name,z)=>`<tr><td>${esc(name)}</td>${SEXES.map(s=>`<td>${z.filter(r=>r.sex===s).length}</td>`).join('')}<td>${z.length}</td></tr>`;let table=rows=>`<div class="tablewrap"><table><tr><th>연령</th>${SEXES.map(s=>`<th>${esc(s)}</th>`).join('')}<th>합계</th></tr>${rows}</table></div>`;return card('보조 연령통계 · 현재 체류',`<details><summary>국내 지원대상 참고 구간 (중복 집계)</summary><p>개별 법령의 연령 참고 구간이며 지원 자격을 확정하지 않습니다. 합계 산출 금지.</p>${table(bands.map(([n,l,u])=>row(n,a.filter(r=>ageOf(r)!==null&&ageOf(r)>=l&&ageOf(r)<=u))).join(''))}</details><details><summary>일반 인구통계 · 5세 및 10세 단위</summary>${[5,10].map(step=>`<h4>${step}세 단위</h4>${table(Array.from({length:100/step},(_,i)=>row(i*step+'–'+(i*step+step-1)+'세',a.filter(r=>ageOf(r)!==null&&ageOf(r)>=i*step&&ageOf(r)<i*step+step))).join('')+row('100세 이상',a.filter(r=>ageOf(r)!==null&&ageOf(r)>=100))+row('미확인',a.filter(r=>ageOf(r)===null)))}`).join('')}</details><p class="muted">기본 통계: Sphere Handbook 2018 · IFRC FDRS User Guide 2024, p.11. 국내 구호 법정 보고서식 아님.</p>`)}
+function residentServices(){let r=getResident(rid);if(!r)return '';let a=I().tickets.filter(t=>t.person===rid||((t.type==='space'||t.service==='FAMILY')&&t.group===r.group));let next=a.find(t=>t.state==='호출')||a.find(t=>t.state==='수령 가능'&&serviceEnabled(service(t.service)))||a.find(t=>t.state==='배정 완료');let familyKits=I().tickets.filter(t=>t.group===r.group&&t.service==='KIT'&&t.person!==rid);return card('나의 맞춤형 서비스 이용권',`<p class="muted">개인 서비스 및 세대 공용 서비스 · 호출은 이 화면에서 확인 · 훈련용</p>${next?note('다음 행동 안내: '+service(next.service).name+' · '+(I().spaces.find(z=>z.id===next.space)?.location||service(next.service).location)+' · '+next.state):note('현장 안내에 따라 이동하고 서비스 요청 상태를 확인하세요.')}${familyKits.length&&r.relation==='본인'?`<p class="muted">동반 가족 개인키트: 총 ${familyKits.length}건 · 지급 완료 ${familyKits.filter(t=>t.state==='지급 완료').length}건 (개인 건강정보 비표시)</p>`:''}${a.length?a.sort((a,b)=>(b.state==='호출')-(a.state==='호출')).map(t=>serviceCard(t)).join(''):empty('아직 배정된 서비스가 없습니다.')}${form('i-more',serviceFields('more')+submit('추가 서비스 신청'))}<div class="flex">${btn('이용권 인쇄','x-print')}${btn('나의 건강·지원정보','i-health-open')}</div>`)}
+function demandSummary(){let a=db.residents.filter(r=>r.state==='체류'),h=a.map(r=>health(r.id));return `<div class="grid">${stat(h.filter(x=>x.status==='미확인').length,'초기정보 미확인')}${stat(h.filter(x=>['부족','분실·미지참'].includes(x.medstate)).length,'복용약 확보 확인')}${stat(h.filter(x=>x.groups?.allergy?.length).length,'알레르기 정보')}${stat(h.filter(x=>x.groups?.function?.length).length,'생활·이동지원')}${stat(h.filter(x=>x.groups?.care?.length).length,'돌봄 필요')}${stat(h.filter(x=>x.groups?.diet?.length).length,'특수식 필요')}</div>`}
+function operationsPage(){let a=I().tickets.filter(t=>operator(service(t.service)));let stage=['확인 필요','운영 대기','재고 대기','수령 가능','배정 대기','배정 확인 필요','대기','호출','지원 중','보류','완료','지급 완료','배정 완료','취소'];return card('통합 접수 · 배정 · 호출',note('훈련 모드 · 실제 개인정보를 입력하지 마세요. 긴급 의료 위험은 일반 대기열을 우회하여 즉시 현장 의료인력 및 119에 연계합니다.','urgent')+`<div class="grid">${stat(a.filter(t=>t.state==='대기').length,'대기')}${stat(a.filter(t=>t.state==='호출').length,'호출')}${stat(a.filter(t=>t.state==='수령 가능').length,'키트 미수령')}${stat(a.filter(t=>['배정 대기','배정 확인 필요'].includes(t.state)).length,'공간 미배정 요청')}${stat(db.residents.filter(r=>r.state==='체류'&&!a.some(t=>t.type==='space'&&t.state==='배정 완료'&&t.members.includes(r.id))).length,'공간 배정 미확인 인원')}</div>${form('i-staff-more',`<label><span>대리접수 대상</span><select name="person" required>${ropts('')}</select></label>`+serviceFields('more')+submit('지원팀 대리접수'))}<label>상태 필터<select id="i-filter">${options(['전체',...stage],intakeFilter)}</select></label>${a.filter(t=>intakeFilter==='전체'||t.state===intakeFilter).sort((x,y)=>x.created.localeCompare(y.created)).map(t=>serviceCard(t,true)).join('')||empty('해당 서비스 기록이 없습니다.')}`)}
+let intakeFilter='전체';
+function supplyPage(){return card('서비스 공급환경 · 관리자 설정',!isAdmin()?note('관리자 역할에서 설정하세요.'):I().catalog.map(s=>`<details class="record"><summary>${esc(s.id)} · ${esc(s.name)} · ${serviceEnabled(s)?'운영':'중지'} ${s.type==='kit'?' · 잔여 '+s.stock+' / 예약 '+reserved(s.id):''}</summary>${form('i-supply',`<input type="hidden" name="sid" value="${esc(s.id)}">`+field('서비스 제공 위치','location',s.location,'required maxlength="80"')+field('운영시간 안내','hours',s.hours,'maxlength="80"')+sel('운영 상태','enabled',['운영','중지'],s.enabled?'운영':'중지')+(s.type==='kit'?field('현재 실제 재고(예약 포함)','stock',s.stock,'type="number" min="0" max="100000" required'):s.type==='queue'?field('부스 동시 지원 가능 인원','limit',s.limit,'type="number" min="1" max="100" required'):'')+submit('공급환경 저장'))}</details>`).join(''))+card('쉼터 공간 관리',`<div class="grid">${I().spaces.map(z=>stat(spaceUsed(z.id)+' / '+z.capacity+'명',z.name)).join('')}</div>${isAdmin()?I().spaces.map(z=>`<details class="record"><summary>${esc(z.name)} · ${esc(z.feature)}</summary>${form('i-zone',`<input type="hidden" name="zid" value="${esc(z.id)}">`+field('구역명','name',z.name,'required maxlength="80"')+field('수용 정원','capacity',z.capacity,'type="number" min="0" max="10000" required')+field('위치','location',z.location,'maxlength="80"')+sel('공간 특성','feature',['일반','접근성','휴식','기타'],z.feature)+submit('공간 저장'))}</details>`).join(''):''}`)}
+function intakeDashboard(){let a=I().tickets;return card('초기 서비스 수요·공급',`<div class="grid">${stat(a.filter(t=>t.state==='수령 가능').length,'미수령 예약')}${stat(a.filter(t=>t.state==='재고 대기').length,'재고 부족 대기')}${stat(a.filter(t=>['배정 대기','배정 확인 필요'].includes(t.state)).length,'공간 미배정 요청')}${stat(db.residents.filter(r=>r.state==='체류'&&!a.some(t=>t.type==='space'&&t.state==='배정 완료'&&t.members.includes(r.id))).length,'공간 배정 미확인 인원')}${stat(a.filter(t=>t.state==='대기').length,'부스 대기')}${stat(a.filter(t=>t.state==='확인 필요').length,'지원 후보 확인')}${stat(a.filter(t=>t.state==='대기'&&Date.now()-Date.parse(t.created)>X().sla*60000).length,'장기 대기')}</div><div class="flex quickbar">${btn('통합 접수·배정','staff-nav','allocation','primary')}${btn('공급환경 설정','staff-nav','supply')}${btn('호출 전광판','staff-nav','callboard')}</div>`)+card('건강·생활지원 수요 (중복 가능 · 비식별)',demandSummary())}
+function callboard(){return card('호출 전광판 · 번호만 표시',`<div class="grid">${I().tickets.filter(t=>t.state==='호출').map(t=>`<div class="stat"><strong>${esc(t.number)}</strong>${esc(service(t.service).location)}</div>`).join('')||empty('호출 대기 중')}</div><p class="muted">이름·건강정보 미표시 · 현재 브라우저 훈련 데이터</p>`)}
+function healthPanel(r,staff=false){let h=health(r.id);let can=staff?isAdmin()||staffBooth==='C06':r.id===rid;let content=`<p>초기 정보 응답: ${esc(h.status)}</p>`;if(can){content+=form('i-health-edit',`<input type="hidden" name="person" value="${esc(r.id)}">`+healthFields('edit',h)+submit('건강·지원정보 저장'));content+=card('일일 상태 확인 및 재대피 계획',form('i-check',`<input type="hidden" name="person" value="${esc(r.id)}">`+sel('기록 구분','type',['일일 상태 확인','재대피 지원계획','퇴소·사후관리'])+area('확인 내용','memo','훈련 내용',true)+submit('기록 저장'))+I().checks.filter(x=>x.person===r.id).map(x=>`<div class="record"><b>${esc(x.type)}</b><p>${esc(x.memo)}</p><small>${time(x.created)}</small></div>`).join(''))}else{content+=note('상세 건강정보는 제한된 훈련 역할에서만 표시됩니다.');let allowedGroups=staffBooth==='C02'?['diet']:staffBooth==='B05'?['function','language']:staffBooth==='B01'?['language']:staffBooth==='B03'?['mind']:['care'];for(let k of allowedGroups)if(h.groups?.[k]?.length)content+=`<p>${esc(h.groups[k].join(' · '))}</p>`}return card('개인별 건강·안전·복지 프로파일',content)}
+const oldHome114=residentHome;residentHome=function(){let h=oldHome114(),r=getResident(rid);return r?h.replace('</section>', '</section>'+residentServices()):h};
+const oldCase114=caseView;caseView=function(){let h=oldCase114(),r=getResident(selected);return h+(r?healthPanel(r,true)+card('개인 서비스 배정',I().tickets.filter(t=>t.person===r.id||t.group===r.group&&t.type==='space').filter(t=>operator(service(t.service))).map(t=>serviceCard(t,true)).join('')||empty()):'')};
+const oldWall114=wall;wall=function(){return oldWall114()+callboard()};
+const oldDash114=dashboard;dashboard=function(){return intakeDashboard()+oldDash114()+ageExtra114()};const oldBooth114=boothWork;boothWork=function(){return card('접수·대기·호출',I().tickets.filter(t=>t.type==='queue'&&operator(service(t.service))).map(t=>serviceCard(t,true)).join('')||empty())+oldBooth114()};const oldReports114=reports;reports=function(){return oldReports114()+ageExtra114()+card('서비스 배정 집계 (비식별)',I().catalog.map(s=>`<p>${esc(s.name)} · 접수 ${I().tickets.filter(t=>t.service===s.id).length}건 · 완료 ${I().tickets.filter(t=>t.service===s.id&&['완료','지급 완료','배정 완료'].includes(t.state)).length}건</p>`).join('')+`<button id="i-csv" type="button">서비스 통계 CSV</button>`)};
+menus.splice(1,0,['allocation','통합 접수·배정'],['supply','서비스·쉼터 설정'],['callboard','호출 전광판']);
+const priorRender114=render;render=function(){// Existing request workflows remain linked to tickets.
+ for(let t of I().tickets){if(t.type==='queue'&&t.request&&liveTicket(t)){let q=db.requests.find(q=>q.id===t.request);if(q?.status==='완료'){t.state='완료';t.updated=q.updated;persist();}}}
+ priorRender114();if(mode==='resident'&&page==='i-health'&&getResident(rid))$('#app').innerHTML=`<div class="residentwrap">${btn('← 홈','nav','home','small')}${healthPanel(getResident(rid))}</div>`;};
+// All state mutations run synchronously in one browser; server transaction and authorization still required.
+document.addEventListener('change',e=>{let t=e.target;if(t.name?.startsWith('hstatus_')){let i=t.name.slice(8);let d=t.closest('details').querySelector('[data-hdetail="'+i+'"]');if(d)d.hidden=t.value!=='제공'}if(t.id==='i-filter'){intakeFilter=t.value;render()}},true);
+document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let a=b.dataset.act,v=b.dataset.val;if(b.dataset.medAdd!==undefined){let i=b.dataset.medAdd;let list=b.closest('details.intake-health').querySelector('[id="med-list-'+i+'"]');if(list.children.length<20)list.insertAdjacentHTML('beforeend',medFields(i,medCounter++));return}if(b.classList.contains('med-remove')){b.closest('.medrow').remove();return}if(a==='edit-request'){let qt=I().tickets.find(t=>t.request===v&&t.type==='queue');if(qt&&mode==='staff'&&operator(service(qt.service))){e.stopImmediatePropagation();staffNav('allocation');return}}if(b.id==='i-csv'){csv('OSR-서비스-비식별.csv',[['서비스','총 접수','완료','대기'],...I().catalog.map(s=>{let a=I().tickets.filter(t=>t.service===s.id);return [s.name,a.length,a.filter(t=>['완료','지급 완료','배정 완료'].includes(t.state)).length,a.filter(t=>liveTicket(t)&&!['지급 완료','배정 완료'].includes(t.state)).length]})]);return}if(!a?.startsWith('i-'))return;e.stopImmediatePropagation();try{if(a==='i-health-open'){navigate('i-health');return}let [k,action]=v.split('|'),t=ticket(k);if(!t)throw Error('이용권을 확인하세요.');let s=service(t.service);if(a==='i-confirm'){if(mode!=='resident'||t.person!==rid||t.state!=='확인 필요')throw Error('본인 서비스만 확인 가능합니다.');confirmCandidate(t);auditT(t,'신청 확인')}else if(a==='i-action'){if(!operator(s))throw Error('담당 역할 확인');if(t.type==='queue')setQ(t,action);else if(t.type==='kit'){if(action==='지급'){if(t.state!=='수령 가능'||s.stock<=0||!serviceEnabled(s))throw Error('지급 가능 상태와 재고를 확인하세요.');s.stock--;t.state='지급 완료'}else if(action==='예약'){if(!['재고 대기','운영 대기'].includes(t.state))throw Error('대기 상태 확인');t.state=!serviceEnabled(s)?'운영 대기':qtyAvailable(s)>0?'수령 가능':'재고 대기'}else if(action==='예약 취소'){if(t.state!=='수령 가능')throw Error('예약 상태 확인');t.state='취소'}auditT(t,action)}else if(t.type==='space'&&action==='해제'){if(t.state!=='배정 완료')throw Error('배정 상태 확인');t.members.forEach(k=>{let r=getResident(k);if(r)r.area='미배정'});t.state='취소';t.space='';auditT(t,action)}}render();toast('처리 완료')}catch(err){toast(err.message)}},true);
+document.addEventListener('submit',e=>{let f=e.target;if(!f.id.startsWith('i-'))return;e.preventDefault();e.stopImmediatePropagation();try{let fd=new FormData(f),d=Object.fromEntries(fd);if(f.id==='i-more'||f.id==='i-staff-more'){let r=getResident(f.id==='i-more'?rid:d.person);if(!r||!living(r)||f.id==='i-staff-more'&&(mode!=='staff'||!canWrite()))throw Error('접수 대상 확인');let rep=db.residents.find(p=>p.group===r.group&&p.relation==='본인')||r;for(let k of fd.getAll('svc_more')){let s=service(k);if(!s||f.id==='i-staff-more'&&!operator(s))continue;let t=newTicket(s.id==='FAMILY'||s.type==='space'?rep:r,s);if(t.state==='확인 필요')confirmCandidate(t);if(s.type==='space'&&t.state!=='배정 완료')allocateSpace(t)}log('추가 서비스 접수',r.id)}else if(f.id==='i-supply'){if(mode!=='staff'||!isAdmin())throw Error('관리자 역할 확인');let s=service(d.sid);if(!s)throw Error('서비스 확인');let stock=Number(d.stock),limit=Number(d.limit);if(s.type==='kit'&&(!Number.isInteger(stock)||stock<reserved(s.id)))throw Error('예약 수량보다 재고를 낮출 수 없습니다.');if(s.type==='queue'&&(!Number.isInteger(limit)||limit<1||limit>100))throw Error('동시 정원 확인');s.location=d.location.trim();s.hours=d.hours;s.enabled=d.enabled==='운영';if(s.type==='kit')s.stock=stock;if(s.type==='queue')I().catalog.filter(x=>x.booth===s.booth).forEach(x=>x.limit=limit);log('공급환경 설정',s.id)}else if(f.id==='i-zone'){if(mode!=='staff'||!isAdmin())throw Error('관리자 역할 확인');let z=I().spaces.find(z=>z.id===d.zid),cap=Number(d.capacity);if(!z||!Number.isInteger(cap)||cap<spaceUsed(z.id))throw Error('현재 배정 인원보다 정원을 낮출 수 없습니다.');Object.assign(z,{name:d.name,capacity:cap,location:d.location,feature:d.feature});log('공간 설정',z.id)}else if(f.id==='i-space-assign'){let t=ticket(d.tid);if(!t||!operator(service(t.service))||!allocateSpace(t,d.space))throw Error('공간 정원 또는 운영상태를 확인하세요.');auditT(t,'배정 확인')}else if(f.id==='i-health-edit'||f.id==='i-check'){let r=getResident(d.person);if(!r||!(mode==='resident'?r.id===rid:canWrite()&&(isAdmin()||staffBooth==='C06')))throw Error('열람·수정 역할 확인');if(f.id==='i-health-edit'){I().health[r.id]=readHealth(fd,'edit');for(let k of suggestServices(health(r.id)))newTicket(r,service(k),{candidate:true});log('건강정보 정정',r.id)}else{if(!d.memo.trim())throw Error('확인 내용 입력');I().checks.push({id:id(),person:r.id,type:d.type,memo:d.memo.slice(0,600),created:now()});log('상태·사후관리 확인',r.id)}}render();toast('저장 완료')}catch(err){toast(err.message)}},true);
+const priorValid114=validBackup;validBackup=function(x){if(!priorValid114(x))return false;let a=x.extra?.intake;if(a===undefined)return true;try{let people=new Set(x.residents.map(r=>r.id)),q=new Set(x.requests.map(r=>r.id)),bs=new Set(x.extra.booths.map(b=>b.id));return Number.isSafeInteger(a.seq)&&a.seq>=0&&Array.isArray(a.catalog)&&new Set(a.catalog.map(s=>s.id)).size===a.catalog.length&&SERVICE_DEFS.every(d=>a.catalog.some(s=>s.id===d[0]))&&a.catalog.every(s=>bs.has(s.booth)&&['kit','space','queue'].includes(s.type)&&Number.isSafeInteger(s.stock)&&s.stock>=0&&Number.isSafeInteger(s.limit)&&s.limit>=1)&&Array.isArray(a.spaces)&&new Set(a.spaces.map(z=>z.id)).size===a.spaces.length&&a.spaces.every(z=>Number.isSafeInteger(z.capacity)&&z.capacity>=0)&&Array.isArray(a.tickets)&&new Set(a.tickets.map(t=>t.id)).size===a.tickets.length&&new Set(a.tickets.map(t=>t.number)).size===a.tickets.length&&a.tickets.every(t=>people.has(t.person)&&Array.isArray(t.members)&&t.members.every(k=>people.has(k))&&a.catalog.some(s=>s.id===t.service&&s.type===t.type)&&(!t.request||q.has(t.request))&&(!t.space||a.spaces.some(z=>z.id===t.space))&&Array.isArray(t.log))&&a.catalog.every(s=>a.tickets.filter(t=>t.service===s.id&&t.state==='수령 가능').length<=s.stock)&&a.health&&typeof a.health==='object'&&Object.keys(a.health).every(k=>people.has(k))&&Array.isArray(a.checks)&&a.checks.every(c=>people.has(c.person));}catch{return false}};
+
+/* V1.2: unified workflow, progressive intake, local training only */
+const V12GROUPS=[['통합 상황관리',['dash','inbox','alerts','daily','callboard']],['이재민 통합관리',['residents','register','pets','search12']],['서비스 운영관리',['booth','scan','allocation','requests','quick','consult','support','referrals']],['자원 및 공간관리',['resources','supply']],['조직 및 인력관리',['handoff']],['재난안전 및 보호관리',['safety12']],['통계 및 평가관리',['reports','scenario']],['시스템 운영관리',['notice','settings']]];
+const V12LABEL={inbox:'통합 업무처리함',daily:'운영일지',search12:'개인·세대·반려동물 검색',safety12:'재대피 인원 확인'};
+let inboxFilter='미해결',inboxSearch='',inboxBooth='ALL',search12='',draftStep=0,selectedWork='',v12Draft=null;
+function localNav(){return V12GROUPS.map(([name,keys],i)=>`<details class="navgroup" ${keys.includes(staffPage)||i===0?'open':''}><summary>${esc(name)}</summary>${keys.map(k=>btn(V12LABEL[k]||menus.find(m=>m[0]===k)?.[1]||k,'staff-nav',k,k===staffPage?'on':'')).join('')}</details>`).join('')}
+function ticketDone(t){return ['완료','지급 완료','배정 완료','취소'].includes(t.state)}
+function requestFor(t){return db.requests.find(q=>q.id===t.request)}
+const oldOpen12=openReq;openReq=q=>!q.cancelled&&oldOpen12(q);
+function syncWork12(){let changed=false;for(let q of db.requests){let t=I().tickets.find(t=>t.request===q.id);if(t){if(q.cancelled&&t.state!=='취소'){t.state='취소';changed=true}continue}if(!openReq(q)||!getResident(q.resident)||!booth(q.booth)||!ALL.some(b=>b.id===q.booth))continue;let s=I().catalog.find(s=>s.type==='queue'&&s.booth===q.booth&&s.name===q.category)||I().catalog.find(s=>s.type==='queue'&&s.booth===q.booth);if(!s){s={id:'Q-'+q.booth,name:booth(q.booth).name+' 접수',type:'queue',booth:q.booth,location:booth(q.booth).location||'현장 확인',hours:booth(q.booth).hours||'현장 확인',enabled:true,stock:0,limit:1};I().catalog.push(s)}let r=getResident(q.resident);let state=q.status==='지원 중'?'지원 중':q.status==='보류'?'보류':serviceEnabled(s)?'대기':'운영 대기';I().tickets.push({id:'T-'+id(),number:s.id+'-'+String(++I().seq).padStart(3,'0'),service:s.id,type:'queue',person:r.id,group:r.group,members:[r.id],state,created:q.created,updated:q.updated,space:'',request:q.id,log:[],legacy:true});changed=true}if(changed)persist()}
+function visibleWork(){return I().tickets.filter(t=>service(t.service)&&operator(service(t.service)))}
+function workName(t){return requestFor(t)?.category||service(t.service)?.name||'서비스'}
+function late12(t){return !ticketDone(t)&&Date.now()-Date.parse(t.created)>X().sla*60000}
+function workMatch(t,f){return f==='전체'||f==='미해결'&&!ticketDone(t)||f==='완료'&&ticketDone(t)&&t.state!=='취소'||f==='긴급'&&!ticketDone(t)&&requestFor(t)?.priority==='긴급'||f==='지연'&&late12(t)||f==='미수령'&&['수령 가능','재고 대기','운영 대기'].includes(t.state)&&t.type==='kit'||f==='미배정'&&t.type==='space'&&!ticketDone(t)||f==='확인 필요'&&['확인 필요','운영 대기','보류','재고 대기','배정 확인 필요'].includes(t.state)||t.state===f}
+function workOrder(a,b){const rank=t=>requestFor(t)?.priority==='긴급'?0:requestFor(t)?.priority==='우선'?1:late12(t)?2:3;return rank(a)-rank(b)||a.created.localeCompare(b.created)}
+function estimate12(t){if(t.state!=='대기')return '';let s=service(t.service);let durations=I().tickets.filter(x=>x.type==='queue'&&service(x.service)?.booth===s.booth&&x.state==='완료').map(x=>{let a=x.log.find(l=>l.action==='시작'),b=x.log.find(l=>l.action==='완료');return a&&b?(Date.parse(b.at)-Date.parse(a.at))/60000:NaN}).filter(n=>Number.isFinite(n)&&n>0.1&&n<=480).sort((a,b)=>a-b);if(durations.length<3)return ' · 예상시간 자료 부족';let med=durations[Math.floor(durations.length/2)],pos=queuePosition(t);return ' · 약 '+Math.max(1,Math.ceil(med*Math.max(1,pos)/Math.max(1,s.limit)))+'분 (완료 '+durations.length+'건 기준 참고)'}
+function workRow(t){let q=requestFor(t),s=service(t.service),r=getResident(t.person);return `<div class="workrow"><div><b>${esc(workName(t))}</b> ${pill(t.state,ticketDone(t)?'good':late12(t)?'hot':'warn')}${q?.priority==='긴급'?pill('긴급 확인','hot'):''}<p class="muted">${esc(t.number)} · ${esc(r?.alias||t.person)} · ${esc(t.person)} · ${esc(booth(s.booth).name)}</p><small>${esc(q?.assignee||'담당 미배정')} · ${time(t.created)}${t.state==='대기'?' · 대기 '+queuePosition(t)+'번째'+estimate12(t):''}</small></div>${btn('업무 열기','v12-work',t.id,'small primary')}</div>`}
+const oldRequestLine12=requestLine;requestLine=function(q,staff=false){if(q.cancelled)return `<div class="record"><b>${esc(q.category)}</b> ${pill('취소')}<p>${esc(q.detail)}</p><small>${esc(q.resident)} · ${time(q.updated)}</small></div>`;return oldRequestLine12(q,staff)};
+function workDetail(t){let q=requestFor(t),s=service(t.service);return card('선택 업무 · '+workName(t),`<div class="flex">${btn('이재민 사례','case',t.person)}${btn('목록으로','v12-closework')}</div>${q?`<p>${esc(q.detail||q.category)}</p><p>${priority(q.priority)} · ${esc(q.assignee||'담당 미배정')}</p>${form('v12-assign',`<input type="hidden" name="tid" value="${esc(t.id)}">`+field('담당자','assignee',q.assignee||staffName,'required maxlength="40"')+sel('우선 확인','priority',['일반','우선','긴급'],q.priority)+field('동반 필요 보호자 등록번호 (선택)','guardian',t.guardian||'','maxlength="35"')+submit('담당·우선 확인 저장'))}`:''}${serviceCard(t,true)}${t.state==='지원 중'&&q?form('v12-finish',`<input type="hidden" name="tid" value="${esc(t.id)}">`+area('실제 제공한 지원 (훈련)','detail','지원 내용',true)+area('이재민 공개 안내 (민감정보 제외)','publicNote','다음 행동 안내')+submit('기록 및 지원 완료')):''}${q?`<details><summary>추가 상담·지원기록 및 연계</summary><div class="flex">${btn('상담·지원기록','x-quick-linked',q.id)}${btn('타 부스 연계','x-referral',t.person)}</div></details>`:''}`)}
+function inbox12(onlyBooth=false){let a=visibleWork().filter(t=>!onlyBooth||staffBooth==='ALL'||service(t.service).booth===staffBooth);let s=inboxSearch.trim().toLowerCase();let filtered=a.filter(t=>workMatch(t,inboxFilter)&&(inboxBooth==='ALL'||service(t.service).booth===inboxBooth)&&(!s||[t.number,t.person,t.group,getResident(t.person)?.alias,workName(t)].join(' ').toLowerCase().includes(s))).sort(workOrder);let t=selectedWork&&a.find(t=>t.id===selectedWork);return card(onlyBooth?'나의 부스 · 원스톱 업무':'통합 업무처리함',`<div class="grid">${['미해결','대기','지원 중','확인 필요','지연','완료'].map(f=>`<button class="stat kpi" data-act="v12-filter" data-val="${f}"><strong>${a.filter(t=>workMatch(t,f)).length}</strong><small>${f}</small></button>`).join('')}</div><div class="flex quickbar">${btn('QR·등록번호 확인','staff-nav','scan','primary')}${btn('대리접수','staff-nav','allocation')}${btn('교대 인계','staff-nav','handoff')}</div>${form('v12-filterform',field('번호·대상자·서비스 검색','query',inboxSearch)+sel('상태','filter',['전체','미해결','긴급','지연','확인 필요','미수령','미배정','대기','호출','지원 중','완료'],inboxFilter)+`<label><span>부스</span><select name="booth">${bopts(inboxBooth,true)}</select></label>`+submit('검색·필터 적용'))}${onlyBooth?btn('다음 호출 가능 대상','v12-next','','primary'):''}<p class="muted">${filtered.length}건 · 일반 요청과 서비스 접수를 연결한 업무 목록 (중복 집계 방지)</p>${t?workDetail(t):''}${filtered.slice(0,200).map(workRow).join('')||empty('해당 업무 없음')}${filtered.length>200?note('200건까지 표시합니다. 검색·부스 필터로 범위를 줄이세요.'):''}`)}
+function omission12(){let a=I().tickets,people=db.residents.filter(r=>r.state==='체류');return [{name:'키트 수령 확인',f:'미수령',n:a.filter(t=>workMatch(t,'미수령')).length},{name:'개인 키트 신청 여부 확인',f:'kitpersons',n:people.filter(r=>!a.some(t=>t.person===r.id&&t.service==='KIT'&&t.state!=='취소')).length},{name:'초기 지원정보 미확인',f:'healthpersons',n:people.filter(r=>health(r.id).status==='미확인').length},{name:'생활공간 배정 확인',f:'미배정',n:people.filter(r=>!a.some(t=>t.type==='space'&&t.state==='배정 완료'&&t.members.includes(r.id))).length},{name:'지원 후보·운영 대기 확인',f:'확인 필요',n:a.filter(t=>workMatch(t,'확인 필요')).length},{name:'목표시간 초과',f:'지연',n:a.filter(late12).length},{name:'긴급 요청 현장 확인',f:'긴급',n:a.filter(t=>workMatch(t,'긴급')).length},{name:'퇴소·이동 미해결',f:'exit',n:a.filter(t=>!ticketDone(t)&&!living(getResident(t.person))).length}]}
+function dashboard12(){let a=visibleWork(),all=isAdmin()||staffBooth==='ALL';return `<section class="card welcome"><div><span class="tag">OSR RE:CARE V1.2 · TRAINING</span><h2>재난복지 통합 상황실</h2><p>${esc(db.event)} · ${esc(db.shelter)}</p><small>단일 브라우저 모의훈련 · 현장 확인 우선</small></div>${calmArt()}</section>`+card('운영 현황',`<div class="grid">${stat(db.residents.length,'누적 등록')}${stat(db.residents.filter(r=>r.state==='체류').length,'현재 체류')}${stat(new Set(db.residents.filter(living).map(r=>r.group)).size,'현재 등록 세대')}${stat(X().pets.filter(petActive).length,'반려동물 보호대상')}${stat(a.filter(t=>!ticketDone(t)).length,'미해결 업무')}${stat(a.filter(t=>t.state==='지원 중').length,'지원 중')}</div>`)+card('즉시 확인해야 할 업무',all?omission12().map(x=>`<button class="workrow alertlink" data-act="v12-filter" data-val="${x.f}"><span>${esc(x.name)}</span><strong>${x.n}</strong><small>확인 →</small></button>`).join(''):a.filter(t=>!ticketDone(t)).sort(workOrder).slice(0,8).map(workRow).join('')||empty())+card('부스별 대기·지원 현황',`<div class="booths">${ALL.filter(b=>allowed(b.id)).map(b=>{let z=a.filter(t=>service(t.service).booth===b.id);return `<button class="booth" data-act="v12-booth" data-val="${b.id}"><b>${esc(b.name)}</b><small>대기 ${z.filter(t=>t.state==='대기').length} · 지원 중 ${z.filter(t=>t.state==='지원 중').length} · 미해결 ${z.filter(t=>!ticketDone(t)).length}</small></button>`}).join('')}</div>`)+card('자원 가용현황',`<div class="grid">${I().catalog.filter(s=>s.type==='kit').map(s=>stat(qtyAvailable(s),s.name+' 추가 예약 가능')).join('')}${I().spaces.map(z=>stat(z.capacity-spaceUsed(z.id),z.name+' 잔여 정원')).join('')}</div><div class="flex quickbar">${btn('공급환경 설정','staff-nav','supply')}${btn('호출 전광판','staff-nav','callboard')}${btn('통계·보고서','staff-nav','reports')}</div>`)}
+function omissionsPage12(kind){let a=I().tickets;let rows=kind==='exit'?a.filter(t=>!ticketDone(t)&&!living(getResident(t.person))):[];if(kind==='exit')return card('퇴소·이동 미해결 업무',rows.map(workRow).join('')||empty());return card(kind==='kitpersons'?'개인 키트 신청 여부 확인':kind==='healthpersons'?'초기 지원정보 미확인 (응답 강제 아님)':'공간 배정 확인 대상',db.residents.filter(r=>r.state==='체류'&&(kind==='kitpersons'?!a.some(t=>t.person===r.id&&t.service==='KIT'&&t.state!=='취소'):kind==='healthpersons'?health(r.id).status==='미확인':!a.some(t=>t.type==='space'&&t.state==='배정 완료'&&t.members.includes(r.id)))).map(r=>`<div class="workrow"><b>${esc(r.id)} · ${esc(r.alias)}</b>${btn('사례 열기','case',r.id)}${btn('대리접수','staff-nav','allocation')}</div>`).join('')||empty('미배정 확인 대상 없음'))}
+function daily12(){return card('자동 운영일지 · 최근 200건',`<p class="muted">훈련 활동 기록을 시간순으로 집계합니다. 실제 감사로그가 아닙니다.</p><div class="flex">${btn('CSV 저장','v12-dailycsv')}${btn('인쇄','x-print')}</div>${db.logs.slice(0,200).map(x=>`<div class="record"><b>${esc(x.action)}</b><p>${esc(x.note)}</p><small>${time(x.created)} · ${esc(x.actor)}</small></div>`).join('')||empty()}`)}
+function searchPage12(){let term=search12.trim().toLowerCase();let people=db.residents.filter(r=>term&&[r.id,r.alias,r.group,r.area,isAdmin()?r.phone:''].join(' ').toLowerCase().includes(term));let pets=X().pets.filter(p=>term&&[p.id,p.name,p.group,p.guardian].join(' ').toLowerCase().includes(term));return card('개인·세대·반려동물 통합검색',form('v12-search',field('번호·이름·세대·연락처(관리자)','query',search12,'required')+submit('검색'))+`<p>개인 ${people.length}명 · 반려동물 ${pets.length}마리</p>`+people.map(r=>`<div class="workrow"><div><b>${esc(r.alias)} · ${esc(r.id)}</b><small>${esc(r.group)} · ${esc(r.state)}</small></div>${btn('사례','case',r.id)}</div>`).join('')+pets.map(p=>`<div class="workrow"><div><b>🐾 ${esc(p.name)} · ${esc(p.id)}</b><small>${esc(p.group)} · ${esc(p.state)}</small></div>${btn('보호자 사례','case',p.guardian)}</div>`).join(''))}
+function safety12(){let ev=X().evac12;let a=ev?ev.people:[];return card('비상 재대피 · 인원 확인 (훈련)',note('실제 비상 시 현장 경보, 대피 지시 및 직접 인원 확인을 우선합니다.','urgent')+(!ev?btn('재대피 훈련 시작','v12-evacstart','','primary'):`<div class="grid">${stat(a.length,'시작 시 체류')}${stat(a.filter(p=>p.safe).length,'안전 확인')}${stat(a.filter(p=>!p.safe).length,'미확인')}</div><p>${time(ev.started)} · ${ev.closed?'종료':'진행 중'}</p>${a.map(p=>`<div class="workrow"><div><b>${esc(p.id)} · ${esc(getResident(p.id)?.alias||'')}</b><small>${esc(p.area)} · ${p.safe?'확인 완료':'직접 확인 필요'}</small></div>${ev.closed?'':btn(p.safe?'확인 취소':'안전 확인','v12-evaccheck',p.id,'small')}</div>`).join('')}${ev.closed?btn('새 훈련 시작','v12-evacstart'):btn('훈련 종료','v12-evacend')}`))}
+const oldBusy12=busy;busy=function(t){if(oldBusy12(t))return true;let people=new Set([t.person,t.guardian].filter(Boolean));return I().tickets.some(x=>x.id!==t.id&&['호출','지원 중'].includes(x.state)&&[x.person,x.guardian].some(p=>p&&people.has(p)))};
+const oldQueue12=queueWait;queueWait=function(s){return oldQueue12(s).sort(workOrder)};
+const oldSetQ12=setQ;setQ=function(t,action){oldSetQ12(t,action);let q=requestFor(t);if(action==='취소'&&q){q.cancelled=true;q.updated=now();persist()}if(action==='재대기'&&q){q.cancelled=false;persist()}};
+const oldServiceCard12=serviceCard;serviceCard=function(t,staff=false){let html=oldServiceCard12(t,staff);if(t.state==='대기')html+=`<p class="muted">${esc(estimate12(t).replace(/^ · /,''))}</p>`;if(!staff&&t.person===rid&&t.type==='queue'&&['대기','확인 필요','운영 대기','보류','호출'].includes(t.state)){html+=`<div class="flex quickbar">${btn(t.state==='호출'?'방문 곤란 · 재대기 요청':'신청 취소','v12-rescancel',t.id,'small')}</div>`}return html};
+function residentBar12(){return `<nav class="resident-bottom" aria-label="이재민 메뉴">${[['home','⌂ 홈'],['service12','＋ 지원'],['identity','▣ 이용권'],['family','♧ 가족'],['notices','● 알림']].map(([k,n])=>btn(n,'nav',k,page===k?'on':'')).join('')}</nav>`}
+function myHome12(){let r=getResident(rid);if(!r)return oldHome114();let a=I().tickets.filter(t=>t.person===rid||((t.type==='space'||t.service==='FAMILY')&&t.group===r.group));let next=a.find(t=>t.state==='호출')||a.find(t=>t.state==='수령 가능'&&serviceEnabled(service(t.service)))||a.find(t=>t.state==='배정 완료');return `<div class="residentwrap"><section class="card welcome"><div><span class="tag">함께하는 안전한 회복</span><h2>안전한 곳에 오셨습니다.</h2><p>${esc(r.alias)} · ${esc(r.id)} · ${esc(db.shelter)}</p></div>${calmArt()}</section>`+card('지금 해야 할 일',next?oldServiceCard12(next)+btn('전체 서비스 확인','nav','service12','primary'):note('아직 호출된 서비스가 없습니다. 현장 안내를 확인하세요.')+btn('필요한 지원 신청','nav','service12','primary'))+card('나의 이용 현황',`<div class="grid">${stat(a.filter(t=>t.state==='수령 가능').length,'수령 가능')}${stat(a.filter(t=>t.state==='대기').length,'부스 대기')}${stat(a.filter(t=>t.state==='호출').length,'호출')}${stat(a.filter(t=>ticketDone(t)&&t.state!=='취소').length,'완료·배정')}</div><div class="flex quickbar">${btn('나의 인식표','nav','identity')}${btn('지원 이력','nav','history')}${btn('생활 안내','nav','guide')}${btn(X().large?'기본 글씨':'큰 글씨','x-large')}${btn('건강정보 보완','i-health-open')}${btn('고대비','v12-contrast')}${btn('음성 안내','v12-speak',next?service(next.service).name+' '+next.state+' '+service(next.service).location:'현장 안내를 확인해 주세요.')}</div>`)+note('긴급 위험은 현장 안전요원 또는 119에 직접 알리세요.','urgent')+'</div>'}
+const case12old=caseView;caseView=function(){let r=getResident(selected);if(!r)return case12old();let a=I().tickets.filter(t=>t.person===r.id&&operator(service(t.service)));let timeline=[...a.flatMap(t=>t.log.map(l=>({at:l.at,what:workName(t)+' · '+l.action}))),...scope(db.records.filter(z=>z.resident===r.id)).map(z=>({at:z.created,what:z.kind+' · '+z.category}))].sort((a,b)=>b.at.localeCompare(a.at));return card('사례 요약 · '+r.id,`<div class="grid">${stat(a.filter(t=>!ticketDone(t)).length,'미해결 서비스')}${stat(a.filter(t=>ticketDone(t)&&t.state!=='취소').length,'완료·배정')}${stat(db.residents.filter(x=>x.group===r.group).length,'세대 인원')}</div><div class="flex">${btn('통합 업무처리함','v12-person',r.id,'primary')}${btn('이용권·공간 관리','staff-nav','allocation')}</div><details><summary>통합 지원 타임라인 (${timeline.length}건)</summary>${timeline.slice(0,100).map(z=>`<div class="record">${time(z.at)} · ${esc(z.what)}</div>`).join('')||empty()}</details>`)+case12old()};
+/* Progressive intake: all values stay in same form; no detailed health data saved in draft. */
+function wizard12(f){if(!f)return;f.querySelectorAll('.person-fields[data-person]').forEach(p=>{p.querySelector('.formgrid').hidden=draftStep!==0;let legend=p.querySelector('legend');if(!legend.dataset.original)legend.dataset.original=legend.textContent;let nm=p.querySelector('[name="name_'+p.dataset.person+'"]')?.value;legend.textContent=legend.dataset.original+(draftStep===1&&nm?' · '+nm:'');p.querySelectorAll('.intake-health,.intake-services').forEach(x=>x.hidden=draftStep!==1);p.hidden=draftStep===2;p.querySelector('[data-remove-person]')?.toggleAttribute('hidden',draftStep!==0)});f.querySelector('.pet-section').hidden=draftStep!==0;f.querySelector('#add-person').parentElement.hidden=draftStep!==0;let buttons=f.querySelector('#wizard12');if(!buttons){let el=document.createElement('div');el.id='wizard12';el.className='wide';f.prepend(el);buttons=el}buttons.innerHTML=`<div class="steps12">${['기본 등록','필요한 도움','등록 확인'].map((x,i)=>`<span class="${draftStep===i?'current':''}">${i+1}. ${x}</span>`).join('')}</div><p>${['본인·가족·반려동물 기본정보를 입력하세요.','필요한 서비스만 선택하고 건강정보는 선택적으로 보완하세요.','입력한 인원과 서비스 확인 후 등록을 완료하세요.'][draftStep]}</p>`;let bar=f.querySelector('#wizard12bar');if(!bar){bar=document.createElement('div');bar.id='wizard12bar';bar.className='wide';f.append(bar)}bar.innerHTML=`${draftStep===2?`<div class="notice">등록 ${f.querySelectorAll('[data-person]').length}명 · 반려동물 ${f.querySelectorAll('[data-pet-index]').length}마리 · 선택 서비스 ${f.querySelectorAll('input[name^="svc_"]:checked').length}건 (중복 배정은 확인 후 조정)</div>${[...f.querySelectorAll('[data-person]')].map(p=>`<div class="record"><b>${esc(p.querySelector('input[name^=name_]').value)}</b><p>${[...p.querySelectorAll('input[name^=svc_]:checked')].map(x=>esc(service(x.value)?.name||x.value)).join(' · ')||'선택 서비스 없음'}</p></div>`).join('')}`:''}<div class="flex">${draftStep>0?btn('이전','v12-prev'):''}${draftStep<2?btn('다음 단계','v12-nextstep','','primary'):''}${btn('기본정보 임시저장','v12-draft')}${btn('임시저장 삭제','v12-cleardraft')}</div>`;let submit=f.querySelector('button:not([type])');if(submit){submit.parentElement.hidden=draftStep!==2;f.insertBefore(bar,submit.parentElement)}}
+function saveDraft12(f){let allowed=/^(name|relation|birth|unknown|sex|grade|phoneState|phone|svc|pet_)_/;let entries=[...new FormData(f)].filter(([k])=>allowed.test(k)||k.startsWith('pet_'));v12Draft={group:addFamilyGroup||'',mode,people:[...f.querySelectorAll('[data-person]')].map(p=>Number(p.dataset.person)),pets:[...f.querySelectorAll('[data-pet-index]')].map(p=>Number(p.dataset.petIndex)),entries,step:draftStep};try{sessionStorage.setItem('osr-v12-draft',JSON.stringify(v12Draft))}catch{}return v12Draft}
+function clearDraft12(){v12Draft=null;try{sessionStorage.removeItem('osr-v12-draft')}catch{}}
+try{v12Draft=JSON.parse(sessionStorage.getItem('osr-v12-draft')||'null')}catch{}
+function restoreDraft12(f){let d=v12Draft;if(!d||d.group!==(addFamilyGroup||'')||d.mode!==mode||!Array.isArray(d.people)||!Array.isArray(d.pets))return;let ps=d.people.filter(i=>Number.isSafeInteger(i)&&i>=0).slice(0,30),pets=d.pets.filter(i=>Number.isSafeInteger(i)&&i>=0).slice(0,30);if(!ps.length)return;f.querySelector('#people-fields').innerHTML=ps.map((i,j)=>personFields(i,{},j===0&&!addFamilyGroup)).join('');nextMember=Math.max(...ps)+1;f.querySelector('#pet-fields').innerHTML=pets.map(i=>petFields(i)).join('');petIndex=Math.max(0,...pets)+1;f.querySelector('#person-count').textContent=ps.length+'명 입력 중';f.querySelector('#pet-count').textContent=pets.length+'마리 입력 중';let map=new Map;for(let [k,v] of d.entries||[]){if(!map.has(k))map.set(k,[]);map.get(k).push(v)}for(let x of f.elements){if(!x.name)continue;let vals=map.get(x.name)||[];if(x.type==='checkbox'){if(x.name.startsWith('svc_')||x.name.startsWith('unknown_'))x.checked=vals.includes(x.value)}else if(vals.length)x.value=vals[0]}for(let x of f.querySelectorAll('input[name^="unknown_"]:checked'))f.elements['birth_'+x.name.split('_')[1]].disabled=true;draftStep=0;}
+const oldRender12=render;render=function(){syncWork12();oldRender12();if(mode==='resident'){if(getResident(rid)&&page==='home')$('#app').innerHTML=myHome12();if(getResident(rid)&&page==='notices')$('#app').innerHTML=`<div class="residentwrap">${card('나의 서비스 알림',I().tickets.filter(t=>t.person===rid&&['호출','수령 가능','확인 필요','보류','운영 대기'].includes(t.state)).map(t=>oldServiceCard12(t)).join('')||empty('현재 서비스 알림 없음'))}${notices()}</div>`;if(getResident(rid)&&page==='service12')$('#app').innerHTML=`<div class="residentwrap">${residentServices()}${btn('상세 요청 작성','nav','request')}${btn('지원이력','nav','history')}</div>`;if(getResident(rid)&&page!=='register')$('#app').insertAdjacentHTML('beforeend',residentBar12())}else if(!wallMode&&!['옵저버','평가위원'].includes(role)){let nav=$('#app .side');if(nav){nav.innerHTML=`<div class="navlabel">${esc(role)} · ${esc(staffBooth==='ALL'?'전체 부스':booth(staffBooth).name)}</div>`+localNav();let main=nav.nextElementSibling;if(staffPage==='dash')main.innerHTML=dashboard12();if(staffPage==='inbox')main.innerHTML=inbox12();if(staffPage==='booth')main.innerHTML=inbox12(true);if(staffPage==='alerts')main.innerHTML=inbox12();if(staffPage==='daily')main.innerHTML=daily12();if(staffPage==='search12')main.innerHTML=searchPage12();if(staffPage==='safety12')main.innerHTML=safety12();if(staffPage==='omissions12')main.innerHTML=omissionsPage12(inboxFilter)}}let f=$('#demographic-form');if(f){draftStep=0;restoreDraft12(f);wizard12(f)}document.body.classList.toggle('contrast12',!!X().contrast12)};
+function openInbox12(f='미해결'){inboxFilter=f;inboxSearch='';inboxBooth='ALL';selectedWork='';staffNav(['exit','spacepersons','kitpersons','healthpersons'].includes(f)?'omissions12':'inbox')}
+// Intercept original linked-request navigation so a single ticket is opened, not the entire allocation page.
+// This listener uses window capture before existing document listeners.
+window.addEventListener('click',e=>{let b=e.target.closest?.('button');if(!b)return;let a=b.dataset.act,v=b.dataset.val,f=b.closest('#demographic-form');if(f&&['add-person','pet-add'].includes(b.id)||f&&(b.dataset.removePerson!==undefined||b.dataset.petRemove!==undefined)){setTimeout(()=>wizard12(f),0);return}if(a==='edit-request'&&mode==='staff'){let t=I().tickets.find(t=>t.request===v);if(t&&operator(service(t.service))){e.stopImmediatePropagation();selectedWork=t.id;inboxFilter='전체';inboxBooth='ALL';inboxSearch='';staffNav('inbox');return}}if(!a?.startsWith('v12-'))return;e.stopImmediatePropagation();try{switch(a){case 'v12-filter':openInbox12(v==='미배정'&&staffPage==='dash'?'spacepersons':v);break;case 'v12-booth':openInbox12();inboxBooth=v;render();break;case 'v12-work':selectedWork=v;render();break;case 'v12-closework':selectedWork='';render();break;case 'v12-person':openInbox12();inboxSearch=v;render();break;case 'v12-next':{let list=visibleWork().filter(t=>t.type==='queue'&&t.state==='대기'&&serviceEnabled(service(t.service))&&!busy(t)&&living(tOwner(t))).sort(workOrder);let t=list.find(t=>{let s=service(t.service),active=I().tickets.filter(x=>service(x.service)?.booth===s.booth&&['호출','지원 중'].includes(x.state)).length;return active<s.limit&&queueWait(s).find(x=>!busy(x)&&living(tOwner(x)))?.id===t.id});if(!t)throw Error('호출 가능한 대기자가 없습니다.');setQ(t,'호출');selectedWork=t.id;render();break}case 'v12-dailycsv':csv('OSR-운영일지-훈련.csv',[['시각','업무','기록','담당'],...db.logs.map(x=>[x.created,x.action,x.note,x.actor])]);break;case 'v12-contrast':X().contrast12=!X().contrast12;persist();render();break;case 'v12-speak':if(!window.speechSynthesis)throw Error('이 브라우저는 음성 안내를 지원하지 않습니다.');let u=new SpeechSynthesisUtterance(v);u.lang='ko-KR';speechSynthesis.cancel();speechSynthesis.speak(u);break;case 'v12-rescancel':{let t=ticket(v);if(!t||mode!=='resident'||t.person!==rid||t.type!=='queue'||!['대기','확인 필요','운영 대기','보류','호출'].includes(t.state))throw Error('신청 상태 확인');if(!confirm(t.state==='호출'?'호출을 보류할까요?':'신청을 취소할까요?'))return;let q=requestFor(t);if(t.state==='호출'){t.state='보류';if(q)q.status='보류'}else{t.state='취소';if(q){q.status='보류';q.cancelled=true}}if(q)q.updated=now();auditT(t,t.state);render();break}case 'v12-draft':if(f){saveDraft12(f);toast('기본정보·서비스만 임시저장했습니다. 건강정보는 저장하지 않습니다.')}break;case 'v12-cleardraft':clearDraft12();toast('임시저장 삭제');break;case 'v12-nextstep':if(!f)return;if(draftStep===0){let fd=new FormData(f);for(let p of f.querySelectorAll('[data-person]'))personInfo(fd,p.dataset.person);readPets(f,fd)}draftStep=Math.min(2,draftStep+1);wizard12(f);window.scrollTo({top:0,behavior:'smooth'});break;case 'v12-prev':draftStep=Math.max(0,draftStep-1);wizard12(f);break;case 'v12-evacstart':if(!isAdmin())throw Error('관리자 역할 필요');if(!confirm('현재 체류자 기준으로 재대피 모의훈련을 시작할까요?'))return;X().evac12={started:now(),closed:false,people:db.residents.filter(r=>r.state==='체류').map(r=>({id:r.id,area:r.area,safe:false}))};log('재대피 훈련 시작',X().evac12.people.length+'명');render();break;case 'v12-evaccheck':if(!isAdmin()||X().evac12?.closed)throw Error('관리자·진행 상태 확인');let p=X().evac12?.people.find(p=>p.id===v);if(p){p.safe=!p.safe;log('재대피 안전 확인',v+' · '+(p.safe?'확인':'취소'));render()}break;case 'v12-evacend':if(!isAdmin()||!X().evac12)throw Error('관리자 역할 필요');if(!confirm('미확인 인원까지 기록한 상태로 훈련을 종료할까요?'))return;X().evac12.closed=true;log('재대피 훈련 종료','미확인 '+X().evac12.people.filter(p=>!p.safe).length+'명');render();break}}catch(err){toast(err.message)}},true);
+window.addEventListener('submit',e=>{let f=e.target;if(f.id==='demographic-form'){if(draftStep!==2){e.preventDefault();e.stopImmediatePropagation();toast('단계별 등록을 완료하세요.');return}return}if(!f.id.startsWith('v12-'))return;e.preventDefault();e.stopImmediatePropagation();try{let d=Object.fromEntries(new FormData(f));if(f.id==='v12-filterform'){inboxFilter=d.filter;inboxSearch=d.query;inboxBooth=d.booth;selectedWork='';render()}else if(f.id==='v12-search'){search12=d.query;render()}else{let t=ticket(d.tid),q=t&&requestFor(t);if(!q||!operator(service(t.service)))throw Error('업무 및 담당 역할 확인');if(f.id==='v12-assign'){if(!d.assignee.trim()||!['일반','우선','긴급'].includes(d.priority))throw Error('담당자·우선 확인');let guard=d.guardian.trim();if(guard&&(!getResident(guard)||getResident(guard).group!==t.group||guard===t.person))throw Error('동일 세대의 다른 보호자 번호를 입력하세요.');t.guardian=guard;q.assignee=d.assignee.trim();q.priority=d.priority;q.updated=now();auditT(t,'담당·우선 확인')}else if(f.id==='v12-finish'){if(!d.detail.trim())throw Error('지원내용 입력');setQ(t,'완료');let r=db.records.at(-1);if(r?.request===q.id){r.detail=d.detail.trim().slice(0,600);r.publicNote=d.publicNote.trim().slice(0,600)}persist()}render();toast('업무 저장 완료')}}catch(err){toast(err.message)}},true);
+
+window.addEventListener("hashchange",handleHash);handleHash();
+</script></body></html>
