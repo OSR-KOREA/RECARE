@@ -29,3 +29,6 @@ with sync_playwright() as p:
 server.shutdown()
 with open("recare-accessibility.json","w",encoding="utf-8") as f: json.dump(results,f,ensure_ascii=False,indent=2)
 print("Audited",len(results),"view combinations; rule findings:",sum(len(r["violations"]) for r in results))
+
+if any(r['violations'] for r in results):
+    raise SystemExit('Accessibility rule violations detected; inspect JSON artifact.')
