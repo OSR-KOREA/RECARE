@@ -77,6 +77,7 @@ with sync_playwright() as p:
     page.locator("#resident-login input[name=rid]").fill("A-0001")
     page.locator("#resident-login").evaluate("(f)=>f.requestSubmit()")
     result=page.evaluate("""()=>{const s=I().catalog.find(s=>s.type==='queue'&&serviceEnabled(s)&&!I().tickets.some(t=>service(t.service)?.booth===s.booth&&['대기','호출','지원 중'].includes(t.state)));if(!s)throw Error('no isolated queue service');return s.id}""")
+    page.locator('#app [data-act="nav"][data-val="service12"]:visible').first.click()
     form=page.locator("#i-more")
     form.locator('input[name="svc_more"][value="'+result+'"]').check()
     form.evaluate("(f)=>f.requestSubmit()")
@@ -89,6 +90,25 @@ with sync_playwright() as p:
     page.reload()
     assert page.evaluate("""tid=>ticket(tid)?.state==='완료'""",tid)
     print("PASS service_queue_completion")
+    page.close()
+    page=browser.new_page()
+    page.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base+"/") else r.abort())
+    page.goto(base+"/")
+    result=page.evaluate("""()=>{const r=getResident('A-0001'),s=service('KIT');s.stock=reserved(s.id);const t=newTicket(r,s);const duplicate=newTicket(r,s);const space=I().catalog.find(s=>s.type==='space');const z=I().spaces[0];z.capacity=0;const st=newTicket(r,space);const denied=!allocateSpace(st,z.id);return {kit:t.state,duplicate:t.id===duplicate.id,spaceDenied:denied}}""")
+    assert result=={"kit":"재고 대기","duplicate":True,"spaceDenied":True},result
+    print("PASS resource_capacity_and_duplicate")
+    page.close()
+    page=browser.new_page()
+    page.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base+"/") else r.abort())
+    page.goto(base+"/")
+    result=page.evaluate("""()=>{const x=JSON.parse(JSON.stringify(db));const valid=validBackup(x);x.residents.push({...x.residents[0]});return {valid,duplicateRejected:!validBackup(x),formulaEscaped:csvCell('=1+1').startsWith('"'+String.fromCharCode(39))}}""")
+    assert all(result.values()),result
+    with page.expect_download() as d:
+        page.evaluate("download('qa-training.json',JSON.stringify(db),'application/json')")
+    import json
+    data=json.loads(d.value.path().read_text(encoding="utf-8"))
+    assert len(data["residents"])==3
+    print("PASS backup_validation_and_download")
     page.close()
     browser.close()
 server.shutdown()
