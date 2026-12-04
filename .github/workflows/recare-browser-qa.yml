@@ -24,3 +24,13 @@ jobs:
           python -m pip install playwright==1.51.0
           python -m playwright install --with-deps chromium
       - run: python tools/qa-browser.py
+      - name: Install accessibility audit dependency
+        run: npm install --prefix "$RUNNER_TEMP/recare-axe" --no-audit --no-fund axe-core@4.10.3
+      - name: Audit resident and staff accessibility
+        run: AXE_JS="$RUNNER_TEMP/recare-axe/node_modules/axe-core/axe.min.js" python tools/qa-accessibility.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recare-accessibility
+          path: recare-accessibility.json
+          retention-days: 7
