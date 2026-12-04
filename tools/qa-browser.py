@@ -110,5 +110,36 @@ with sync_playwright() as p:
     assert len(data["residents"])==3
     print("PASS backup_validation_and_download")
     page.close()
+    page=browser.new_page()
+    page.route("**/*",lambda r:r.continue_() if r.request.url.startswith(base+"/") else r.abort())
+    page.goto(base+"/")
+    page.locator("#tab-staff").click()
+    page.evaluate("staffNav('settings')")
+    restore=page.locator("#restore-file")
+    original=page.evaluate("JSON.stringify(db)")
+    invalid=json.loads(original)
+    invalid["residents"].append(invalid["residents"][0])
+    restore.set_input_files({"name":"invalid.json","mimeType":"application/json","buffer":json.dumps(invalid).encode()})
+    page.locator('[data-act="x-restore"]').click()
+    expect(page.locator("#toast")).to_contain_text("복원 거부")
+    assert page.evaluate("JSON.stringify(db)")==original
+    valid=json.loads(original)
+    valid["event"]="QA 복원 가상 훈련"
+    restore.set_input_files({"name":"valid.json","mimeType":"application/json","buffer":json.dumps(valid).encode()})
+    page.once("dialog",lambda d:d.accept())
+    page.locator('[data-act="x-restore"]').click()
+    expect(page.locator("#toast")).to_contain_text("복원 완료")
+    page.reload()
+    assert page.evaluate("db.event")=="QA 복원 가상 훈련"
+    page.locator("#tab-staff").click()
+    page.evaluate("staffNav('reports')")
+    with page.expect_download() as d:
+        page.locator('[data-act="x-report-csv"]:visible').first.click()
+    assert "QA 복원 가상 훈련" in d.value.path().read_text(encoding="utf-8-sig")
+    with page.expect_download() as d:
+        page.locator('[data-act="export-csv"]:visible').first.click()
+    assert "등록번호" in d.value.path().read_text(encoding="utf-8-sig")
+    print("PASS restore_ui_and_report_csv")
+    page.close()
     browser.close()
 server.shutdown()
